@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "project_id": "AN_V1_ZH_TW",
+  "repository": "t14210184/Nikaya-Early-Buddhism",
+  "migration_date": "2026-12-06",
+  "origin": {
+    "repository": "t14210184/The-Naked-Dhamma",
+    "constitution_commit": "0af636a5c8568f57b92e08a09915f8cbd8d277bb",
+    "constitution_blob": "f6f685a5d8e24ff799fa60863927943cd3063d1c",
+    "translation_contract_commit": "6d35d776e841e9f1af8815862414dde3fdbeabea",
+    "legacy_pr": 13,
+    "legacy_branch": "work/anguttara-plain-zh-tw-vol1",
+    "legacy_site_pr": 10
+  },
+  "inherited_files": [
+    {
+      "origin_path": "docs/anguttara-vol1/AGENTS.md",
+      "origin_blob": "0186beff866608d9acc88ad866303b38df51cf71",
+      "local_path": "AGENTS.md",
+      "mode": "ADAPTED_LOCAL_GOVERNANCE_OR_MANIFEST"
+    },
+    {
+      "origin_path": "docs/anguttara-vol1/SPEC.md",
+      "origin_blob": "65b5e5efb649dae90123c7cc6780f057bfd7270c",
+      "local_path": "SPEC.md",
+      "mode": "ADAPTED_LOCAL_GOVERNANCE_OR_MANIFEST"
+    },
+    {
+      "origin_path": "docs/anguttara-vol1/EXECUTION_PLAN.md",
+      "origin_blob": "82eaff9bf3f804db285be83e568d8b0b6ff94cd9",
+      "local_path": "EXECUTION_PLAN.md",
+      "mode": "ADAPTED_LOCAL_GOVERNANCE_OR_MANIFEST"
+    },
+    {
+      "origin_path": "docs/anguttara-vol1/DOSSIER_AND_QA.md",
+      "origin_blob": "844e9f763a2c1473e8ad77f82e283f97bc20c5b9",
+      "local_path": "DOSSIER_AND_QA.md",
+      "mode": "ADAPTED_LOCAL_GOVERNANCE_OR_MANIFEST"
+    },
+    {
+      "origin_path": "docs/anguttara-vol1/input-manifest.json",
+      "origin_blob": "a040744e9dd437d5153b26b33f4a70d120a50f8d",
+      "local_path": "input-manifest.json",
+      "mode": "ADAPTED_LOCAL_GOVERNANCE_OR_MANIFEST"
+    },
+    {
+      "origin_path": "docs/anguttara-vol1/inventory.tsv",
+      "origin_blob": "f206efb943868a51bf5cce59159ba4cda6d043de",
+      "local_path": "inventory.tsv",
+      "mode": "EXACT_BYTES"
+    },
+    {
+      "origin_path": "docs/anguttara-vol1/seed-cases.tsv",
+      "origin_blob": "30485d24a6ed1a4948650b8f04f1e7f425180542",
+      "local_path": "seed-cases.tsv",
+      "mode": "EXACT_BYTES"
+    }
+  ],
+  "constitution": {
+    "archive": "inheritance/CONSTITUTION_R9_original.md",
+    "original_blob": "f6f685a5d8e24ff799fa60863927943cd3063d1c",
+    "local": "CONSTITUTION.md",
+    "changes": "Articles 1–6 copied exactly; scope clarification after article 6; local entry and no-dependency governance mapped in article 7; no relaxation"
+  },
+  "excluded_imports": [
+    "old website tree",
+    "site deployment scripts",
+    "old tasks and 885/277 denominators",
+    "old CI runs as local results",
+    "restricted PDF and modern translations"
+  ],
+  "status": "MIGRATED_RESEARCH_CONTRACT_NOT_RELEASE"
+}

@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "project_id": "AN_V1_ZH_TW",
+  "contract": "AN-V1.1",
+  "created": "2026-12-06",
+  "mode": "RESEARCH_ONLY_NO_RELEASE",
+  "source": {
+    "title": "巴利語佛經譯注：增支部（一）修訂本",
+    "author": "關則富（Tse-fu Kuan）",
+    "revision_preface_date": "2026-06-27",
+    "year": 2026,
+    "provided_filename": "巴利語佛經譯注增支部（一）(1).pdf",
+    "sha256": "cbef3e6a8aceca709ba0eaf56dc9887a1c7de8ed408a4453905cb2cf06a64c02",
+    "bytes": 2267451,
+    "pages": 310,
+    "access": "OWNER_PROVIDED_LOCAL_REFERENCE_ONLY",
+    "rights": "No redistribution permission established; do not commit original PDF or modern translation; independently retrieve ancient primary texts and verify rights.",
+    "author_posting_candidate": "https://www.academia.edu/169416529/",
+    "posting_bytes_verified": false,
+    "numbering": "Bodhi-style per-nipata labels as documented on PDF p32; local edition crosswalk required",
+    "regions": [
+      {
+        "kind": "preface_intro_method",
+        "pages": [
+          1,
+          34
+        ]
+      },
+      {
+        "kind": "sutta_inventory",
+        "collection": 1,
+        "pages": [
+          35,
+          87
+        ],
+        "book_labels": [
+          1,
+          627
+        ]
+      },
+      {
+        "kind": "sutta_inventory",
+        "collection": 2,
+        "pages": [
+          88,
+          138
+        ],
+        "book_labels": [
+          1,
+          479
+        ]
+      },
+      {
+        "kind": "sutta_inventory",
+        "collection": 3,
+        "pages": [
+          139,
+          298
+        ],
+        "book_labels": [
+          1,
+          352
+        ]
+      },
+      {
+        "kind": "bibliography",
+        "pages": [
+          299,
+          310
+        ]
+      }
+    ],
+    "label_count": 1458,
+    "numbering_warning": "Book label positions, not distinct suttas or eligible content. PDF p87,138,297-298 expressly document different divisions/expansion."
+  },
+  "upstream_initial_snapshot": {
+    "issue": 11,
+    "pr": 10,
+    "head_ref": "feature/history-v2-evidence-museum",
+    "head_sha": "0af636a5c8568f57b92e08a09915f8cbd8d277bb",
+    "base_ref": "main",
+    "constitution_blob": "f6f685a5d8e24ff799fa60863927943cd3063d1c",
+    "agents_blob": "3735022903866f66f05d6dacef6524c4a790dba0",
+    "construction_blob": "3a3ac24aee0fe985b4bba4718b98ae4e173897dc",
+    "work_progress_blob": "8000aa2dfd6cfca287e16a6e10976bfab2b58adf",
+    "ledger_blob": "95502c1a92e594c2751087d437bb46a3f44ec887",
+    "claims_blob": "b2668676a208c6763c8f6b6da57fc85c1231dfb5",
+    "evidence_blob": "1943a9e3d786e38c294722e606f6070f05525cc4",
+    "ci_run": 47580931194,
+    "product_jobs": "9/9 success",
+    "sync_jobs": "2/2 success",
+    "stage": "SCOPE_TRANSITION",
+    "preview_sha": "78d35fa935f188dcb2e67803ec04312470a05e70",
+    "preview_files": 46,
+    "preview_https_verified": false,
+    "note": "Historical provenance only. No original-site live CI, PR, task, or deployment dependency. All current work is local to the new repository."
+  },
+  "branch": {
+    "mode": "LOCAL_ACTIVE_WORKSTREAM",
+    "authority": "https://github.com/t14210184/Nikaya-Early-Buddhism/issues/1",
+    "release": false,
+    "public_site_changes": false
+  },
+  "inventory": {
+    "rows": 1458,
+    "state": "PROVISIONAL_NUMBERING_SKELETON",
+    "note": "Individual page mapping, canonical IDs, research, translation, independent review and publication eligibility remain unverified."
+  },
+  "migration": {
+    "date": "2026-12-06",
+    "repository": "t14210184/Nikaya-Early-Buddhism",
+    "project_id": "AN_V1_ZH_TW",
+    "permanent_issue": "https://github.com/t14210184/Nikaya-Early-Buddhism/issues/1",
+    "original_workspace_snapshot": "6d35d776e841e9f1af8815862414dde3fdbeabea",
+    "old_repo": "t14210184/The-Naked-Dhamma",
+    "previous_branch": {
+      "name": "work/anguttara-plain-zh-tw-vol1",
+      "base_at_creation": "0af636a5c8568f57b92e08a09915f8cbd8d277bb",
+      "expected_pr_base": "feature/history-v2-evidence-museum",
+      "release": false,
+      "public_site_changes": false
+    },
+    "legacy_snapshot_is_reference_only": true
+  }
+}

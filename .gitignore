@@ -1,0 +1,10 @@
+# Do not commit source PDFs, restricted originals or credentials.
+*.pdf
+*.epub
+*.zip
+.env
+.env.*
+node_modules/
+local-inputs/
+restricted-sources/
+qa-local/
