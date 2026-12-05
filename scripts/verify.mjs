@@ -34,7 +34,8 @@ function checkBootstrap(inventory,manifest,original,local,provenance,seedCases,r
   return {...r,seed_cases:seeds.length};
 }
 function selfTest(inventory){
- const lines=inventory.replace(/\r?\n$/,"").split(/\r?\n/);const mutate=(column,value)=>{const c=lines.slice(),r=c[1].split("\t");r[column]=value;c[1]=r.join("\t");return c.join("\n")+"\n"};
+ // Reset mutable fields to the original valid structural skeleton; later real research does not invalidate fixtures.
+ const lines=inventory.replace(/\r?\n$/,"").split(/\r?\n/).map((line,i)=>{if(i===0)return line;const r=line.split("\t");return [...r.slice(0,4),"","","","","","","","NOT_MAPPED","NOT_STARTED","NOT_STARTED","NOT_RUN","PENDING","","","",""].join("\t")});const mutate=(column,value)=>{const c=lines.slice(),r=c[1].split("\t");r[column]=value;c[1]=r.join("\t");return c.join("\n")+"\n"};
  let n=0; const reject=(input,code)=>{let error;try{checkInventory(input)}catch(e){error=e.message}if(error!==code)throw Error(`NEGATIVE_TEST ${code} got ${error}`);n++};
  reject([...lines.slice(0,2),lines[1],...lines.slice(3)].join("\n")+"\n","INVENTORY_DUPLICATE");
  reject(lines.slice(0,-1).join("\n")+"\n","INVENTORY_COVERAGE");
