@@ -22,5 +22,9 @@ jobs:
         run: node scripts/verify.mjs --inventory
       - name: Run structural rejection tests
         run: node scripts/verify.mjs --self-test
+      - name: Validate six research-only drafts, rendering and negative fixtures
+        run: node scripts/verify-pilot.mjs --candidate
+      - name: Re-fetch fixed ancient texts and verify passage hashes
+        run: node scripts/verify-pilot.mjs --refresh
       - name: State limits (no release or academic acceptance)
-        run: echo "STRUCTURAL ONLY. Source, admission, render, independent academic review and human/device acceptance are NOT_RUN. Release locked."
+        run: echo "BOOTSTRAP + NARROW PILOT DRAFT ONLY. Exhaustive research, full source/admission/render gates, independent academic review and human/device acceptance remain NOT_RUN. Release locked."
