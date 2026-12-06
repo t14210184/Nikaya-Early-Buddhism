@@ -31,14 +31,14 @@ Q 對每個 CORE unit 直接讀固定原文及前後文，逐段比較兩條獨�
 Critical：虛構原文、錯經或錯段、無獨立見證即CORE、後期污染、漏掉主要因果/否定/限制、將待查發布、權利侵害。Major：故事核心遺失、含混詞義造成理解錯誤、差異未標或無法回查。Minor：不影響語義的標點、排版、風格。Critical/Major 零未修復才可 ACCEPTED；minor 記錄並修正。任何 AI 自評不得替代獨立 reviewer 實際讀回。不存在實際獨立 reviewer 就保留 NEEDS_INDEPENDENT_REVIEW。
 
 ## 3. Deterministic QA 需求（首批實作 scripts/verify.mjs 或同等可執行工具）
-本次僅制定契約，以下命令是接手者必須實作並記錄的介面，不宣稱已存在或通過。建議標準 Node/Python、避免新增依賴。驗證器讀真正資料，不只查字詞、數量；來源可機讀時按指定固定版本實際對比段落。離線檢查已取合法原文快照/可回讀 hash；線上 refresh 另測，禁止因離線就虛報 source checked。工具應失敗回傳非零與精確 error code，測試每一條負例的特定錯誤。
+本庫初始化已實作 --bootstrap、--inventory、--self-test（結構基線及清冊負例），實際CI依同SHA讀回。--sources、--admission、--render 仍須以首批真實案卷實作；目前明確非零退出，不能宣稱已通過。以下為後續完整驗收的強制介面。建議標準 Node/Python、避免新增依賴。驗證器讀真正資料，不只查字詞、數量；來源可機讀時按指定固定版本實際對比段落。離線檢查已取合法原文快照/可回讀 hash；線上 refresh 另測，禁止因離線就虛報 source checked。工具應失敗回傳非零與精確 error code，測試每一條負例的特定錯誤。
 - coverage：索引 1..627、1..479、1..352 主鍵唯一且全覆蓋；MAPPED 映射、頁碼、群 ID 合法；每個案卷/書號/來源/段/審查雙向可追溯；重複文本不重計；未核骨架可驗為骨架但不能通過 release-candidate coverage。
 - source：固定原文段落對比、hash、實際版本/anchor、語種；別名指向須由原文驗證；禁止摘要作 verbatim、錯經錯段、後期來源、無權利大段複製。記錄未取、source quote_mode、核對範圍。
 - admission：每個 CORE unit 至少兩條合格不同 transmission_key 且有獨立性理由、實讀實質對應；有來源 ID 不代表支持，實質語義仍由 Q 判定。PENDING/EXCLUDED/EXTERNAL 不得成經文主線；研究層僅依憲法允許材料及權利。
 - translation：所有 reader_zh 對應 unit ID/語義/來源，完整 story_structure、repetition_mapping，未接受稿及待查不得冒充 accepted；生成頁逐段與正規資料一致，無 JS/JS 搜尋結果、索引、下載版均不能洩漏未入選文字。
 - re-generation：同資料重建輸出完全一致；無重複錨點、死鏈、錯誤返回、不同版本讀本混用；讀者能直接定位研究對讀，再返回原文閱讀位置。資料輸出 UTF-8，不以外部網路為閱讀必要條件。
 - negative tests：從「已完整合格的真實 fixture」僅改一個值或一段（非故意漏無關欄位），確認預期錯誤碼：改一字原文、改 source locator、改為別經原文、保留同源兩譯冒充獨立、只見目錄冒充實讀、把單本獨有故事或不相應教義標 CORE、把後期注釋注入、篡改 PDF 編號映射/少一書號、漏掉否定或重要條件/對話/數目、將 PENDING 去標籤寫入正文、偽造省略展開、未審稿改 accepted、改稿後沿用審查 hash、禁止權利材料出現在發布包。語意缺漏不能僅以機器黑名單保證，另由 Q 使用這些實際變異稿作盲審。每例須為特定原因被拒絕；保留合法正例可通過。
-- 執行命令約定：接手者建立後記錄 node scripts/verify.mjs --inventory、--sources、--admission、--render、--self-test（或實際等價指令）；在未實作前列 NOT_RUN。首次可只實作 pilot 所需最小範圍，逐步擴大，不為增加測試數而空轉。
+- 執行命令約定：接手者建立後記錄 node scripts/verify.mjs --inventory、--sources、--admission、--render、--self-test（或實際等價指令）；在未實作前列 NOT_RUN。從已實作的結構基線接續，首批完成 pilot 實質原典與准入檢查後逐步擴大，不為增加測試數而空轉。
 - 本庫獨立 CI 應驗證真實清冊、來源准入、審查、生成與負例；不繼承原網站九項專用 QA、Pages 或同步腳本，也不將其成功計入本案。基礎骨架與完整研究／產品驗收分開，未實作的 gate 一律 NOT_RUN 或明確拒絕。專用 CI 使用 pull_request、push、只讀最小權限，不部署、不使用 secrets；任何合併、正式出版、真人及真機批准仍保留。提交後讀 actual jobs；CI 未觸發不得視為PASS。
 
 ## 4. 閱讀產品驗收

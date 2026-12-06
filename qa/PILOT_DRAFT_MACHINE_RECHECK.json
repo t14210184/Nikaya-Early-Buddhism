@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "scope": "PILOT_DRAFT_ONLY",
+  "reviewed_commit": "2368e781dd0fa6ddb54454a3c3528d56124983c9",
+  "reviewer_role": "author_session_machine_recheck_NOT_independent_Q",
+  "date": "2026-12-06",
+  "actual_connector_source_refresh": {
+    "source_files": 10,
+    "passage_hash_matches": 194,
+    "pali_body_segments_covered": 568,
+    "all_six_dossiers": true,
+    "method": "GitHub fixed commit/paths, tool-returned blob SHA comparison, recompute exact normalized passage SHA256; code-mode source recheck, not native Node workflow run."
+  },
+  "offline_candidate_checks": [
+    {
+      "id": "ANV1-P01",
+      "units": 14,
+      "core": 12,
+      "pending": 2,
+      "links": 26,
+      "checked": 0,
+      "pali_covered": 113
+    },
+    {
+      "id": "ANV1-P02",
+      "units": 12,
+      "core": 8,
+      "pending": 4,
+      "links": 23,
+      "checked": 0,
+      "pali_covered": 50
+    },
+    {
+      "id": "ANV1-P03",
+      "units": 21,
+      "core": 19,
+      "pending": 2,
+      "links": 55,
+      "checked": 0,
+      "pali_covered": 228
+    },
+    {
+      "id": "ANV1-P04",
+      "units": 10,
+      "core": 8,
+      "pending": 2,
+      "links": 19,
+      "checked": 0,
+      "pali_covered": 48
+    },
+    {
+      "id": "ANV1-P05",
+      "units": 8,
+      "core": 7,
+      "pending": 1,
+      "links": 15,
+      "checked": 0,
+      "pali_covered": 25
+    },
+    {
+      "id": "ANV1-P06",
+      "units": 15,
+      "core": 12,
+      "pending": 3,
+      "links": 56,
+      "checked": 0,
+      "pali_covered": 104
+    }
+  ],
+  "negative_candidate_checks": [
+    "SOURCE_LOCATOR",
+    "CORE_INDEPENDENCE",
+    "CORE_INDEPENDENCE",
+    "WITNESS_SCOPE",
+    "PENDING_LEAK",
+    "REVIEW_LOCK",
+    "REVIEW_LOCK",
+    "MAPPING_DRIFT",
+    "RENDER_DRIFT"
+  ],
+  "limits": "No fully qualified positive academic fixture exists; negatives on actual structurally valid research draft only. Semantic mutations, exhaustive search, independent review, human and device acceptance NOT_RUN. Full gates stay locked."
+}

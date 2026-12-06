@@ -1,0 +1,1081 @@
+{
+  "schema": 1,
+  "group_id": "ANV1-P01",
+  "book_ids": [
+    "PDF-AN3.61"
+  ],
+  "title_editorial_zh": "如果一切早已注定，還需要努力嗎？",
+  "canonical_mappings": [
+    {
+      "book_id": "PDF-AN3.61",
+      "pdf_start": 200,
+      "pdf_end": 203,
+      "vagga": "Mahāvagga",
+      "within_vagga_number": 1,
+      "pts_locator": "AN i 173–178",
+      "root_ids": [
+        "an3.61",
+        "ma13"
+      ],
+      "division": "原書編號與SC UID首尾相應；PTS頁碼為原書標示，未讀實體PTS本。",
+      "mapping_basis": "持有人Library version 1，讀PDF p200–203正文首尾及下一經標題；原始bytes無法materialize，未重算PDF SHA。",
+      "incipit_anchor": "an3.61:1.1",
+      "ending_anchor": "an3.61:17.6"
+    }
+  ],
+  "search_log": [
+    {
+      "date": "2026-12-06",
+      "database": "suttacentral/bilara-data",
+      "query": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json",
+      "result": "固定版本古經正文已讀；來源只存指標及hash。",
+      "access": "FULLTEXT_CHECKED",
+      "next_step": "其他校本、梵藏犍陀羅、律及反證通道待查"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "cbeta-git/xml-p5",
+      "query": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml",
+      "result": "固定版本古經正文已讀；來源只存指標及hash。",
+      "access": "FULLTEXT_CHECKED",
+      "next_step": "其他校本、梵藏犍陀羅、律及反證通道待查"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "持有人Library",
+      "query": "原書p200–203",
+      "result": "正文位置實讀；原始bytes未取得",
+      "access": "PAGE_TEXT_CHECKED_RAW_BYTES_BLOCKED",
+      "next_step": "重算PDF SHA及版面複核"
+    }
+  ],
+  "existing_r9_refs": [],
+  "rights": "公開Git只存原典指標、來源hash、獨立生成白話。無原書現代譯文、腳註或全文原典快照。",
+  "work_status": {
+    "research": "ALIGNING",
+    "translation": "DRAFT",
+    "review": "NEEDS_INDEPENDENT_REVIEW",
+    "publication": "RESEARCH_ONLY_NO_RELEASE",
+    "search_channels_complete": false
+  },
+  "witnesses": [
+    {
+      "witness_id": "AN3.61",
+      "source_kind": "SUTTA",
+      "title": "Titthāyatanasutta",
+      "canonical_id": "an3.61",
+      "language": "pli",
+      "collection": "Aṅguttara Nikāya, Mahāvagga",
+      "edition": "SuttaCentral Mahāsaṅgīti root",
+      "publisher_or_repo": "suttacentral/bilara-data",
+      "version_commit_or_edition": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "blob_or_hash": "d94e0f3f5526f4f4b838cbb5713a11c0adb19c7d",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json",
+      "locator_start": "an3.61:1.1",
+      "locator_end": "an3.61:17.6",
+      "transmission_key": "theravada-pali",
+      "transmission_basis": "巴利尼柯耶上座部傳承；不是漢譯的現代譯本。共同祖源不明，非獨立目擊。",
+      "independence_status": "CONFIRMED",
+      "access": "FULLTEXT_CHECKED",
+      "extent": "讀回固定JSON含經首、正文、尾段與品末標記。",
+      "rights": "REFERENCE_ONLY：僅保存定位、雜湊和自譯，不再散布電子原典或現代譯文。",
+      "source_retrieved_at": "2026-12-06",
+      "quote_mode": "REFERENCE_ONLY",
+      "normalization": "各段依JSON鍵次序直接串接原字串，保留空格，UTF-8 SHA-256；不展開省略。",
+      "source_segment_ids": [
+        "an3.61:0.1",
+        "an3.61:0.2",
+        "an3.61:0.3",
+        "an3.61:1.1",
+        "an3.61:1.2",
+        "an3.61:1.3",
+        "an3.61:1.4",
+        "an3.61:1.5",
+        "an3.61:1.6",
+        "an3.61:1.7",
+        "an3.61:1.8",
+        "an3.61:2.1",
+        "an3.61:2.2",
+        "an3.61:2.3",
+        "an3.61:2.4",
+        "an3.61:2.5",
+        "an3.61:2.6",
+        "an3.61:2.7",
+        "an3.61:3.1",
+        "an3.61:3.2",
+        "an3.61:3.3",
+        "an3.61:4.1",
+        "an3.61:4.2",
+        "an3.61:4.3",
+        "an3.61:4.4",
+        "an3.61:4.5",
+        "an3.61:4.6",
+        "an3.61:4.7",
+        "an3.61:5.1",
+        "an3.61:5.2",
+        "an3.61:5.3",
+        "an3.61:6.1",
+        "an3.61:6.2",
+        "an3.61:6.3",
+        "an3.61:6.4",
+        "an3.61:6.5",
+        "an3.61:6.6",
+        "an3.61:6.7",
+        "an3.61:7.1",
+        "an3.61:7.2",
+        "an3.61:7.3",
+        "an3.61:8.1",
+        "an3.61:9.1",
+        "an3.61:9.2",
+        "an3.61:9.3",
+        "an3.61:9.4",
+        "an3.61:9.5",
+        "an3.61:9.6",
+        "an3.61:10.1",
+        "an3.61:10.2",
+        "an3.61:10.3",
+        "an3.61:10.4",
+        "an3.61:10.5",
+        "an3.61:10.6",
+        "an3.61:10.7",
+        "an3.61:11.1",
+        "an3.61:11.2",
+        "an3.61:11.3",
+        "an3.61:11.4",
+        "an3.61:11.5",
+        "an3.61:11.6",
+        "an3.61:11.7",
+        "an3.61:12.1",
+        "an3.61:12.2",
+        "an3.61:12.3",
+        "an3.61:12.4",
+        "an3.61:12.5",
+        "an3.61:12.6",
+        "an3.61:12.7",
+        "an3.61:12.8",
+        "an3.61:12.9",
+        "an3.61:12.10",
+        "an3.61:12.11",
+        "an3.61:13.1",
+        "an3.61:13.2",
+        "an3.61:13.3",
+        "an3.61:13.4",
+        "an3.61:13.5",
+        "an3.61:13.6",
+        "an3.61:14.1",
+        "an3.61:14.2",
+        "an3.61:14.3",
+        "an3.61:15.1",
+        "an3.61:15.2",
+        "an3.61:15.3",
+        "an3.61:15.4",
+        "an3.61:15.5",
+        "an3.61:15.6",
+        "an3.61:15.7",
+        "an3.61:15.8",
+        "an3.61:15.9",
+        "an3.61:15.10",
+        "an3.61:15.11",
+        "an3.61:15.12",
+        "an3.61:15.13",
+        "an3.61:15.14",
+        "an3.61:16.1",
+        "an3.61:16.2",
+        "an3.61:16.3",
+        "an3.61:16.4",
+        "an3.61:16.5",
+        "an3.61:16.6",
+        "an3.61:16.7",
+        "an3.61:16.8",
+        "an3.61:16.9",
+        "an3.61:16.10",
+        "an3.61:16.11",
+        "an3.61:16.12",
+        "an3.61:16.13",
+        "an3.61:16.14",
+        "an3.61:17.1",
+        "an3.61:17.2",
+        "an3.61:17.3",
+        "an3.61:17.4",
+        "an3.61:17.5",
+        "an3.61:17.6",
+        "an3.61:17.7"
+      ]
+    },
+    {
+      "witness_id": "MA13",
+      "source_kind": "SUTTA",
+      "title": "中阿含第13經 度經",
+      "canonical_id": "ma13",
+      "language": "lzh",
+      "collection": "中阿含經 T01 no.26",
+      "edition": "CBETA xml-p5 Taishō 正文",
+      "publisher_or_repo": "cbeta-git/xml-p5",
+      "version_commit_or_edition": "1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70",
+      "blob_or_hash": "c61671843a4c839c6ee61869eee69341ced8cab9",
+      "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml",
+      "locator_start": "T01.0435a24",
+      "locator_end": "T01.0436a10",
+      "transmission_key": "sarvastivada-related",
+      "transmission_basis": "中阿含漢譯通常歸說一切有部系，與巴利上座部傳承有別；不推定逐字歷史原話。",
+      "independence_status": "CONFIRMED",
+      "access": "FULLTEXT_CHECKED",
+      "extent": "固定XML從經首到經末，下一經起始為排他界；讀正文，不取校注與現代說明。",
+      "rights": "REFERENCE_ONLY：只存定位、雜湊與新自譯，不複製XML或校注。",
+      "source_retrieved_at": "2026-12-06",
+      "quote_mode": "REFERENCE_ONLY",
+      "normalization": "由起始lb至排他終止lb，刪除note、cb:mulu、head及XML標籤與換行，不改正文文字或標點；UTF-8 SHA-256。行可能跨句，語義支持以段落自譯界定。",
+      "source_segment_ids": [
+        "0435a24",
+        "0436a11"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ANV1-P01-U01",
+      "order": 1,
+      "claim_precise_zh": "兩經共同列出三種因果主張：過去所作、主宰造作、無因無緣。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:1.1,an3.61:1.2,an3.61:1.3,an3.61:1.4,an3.61:1.5,an3.61:1.6,an3.61:1.7,an3.61:1.8",
+          "source_segment_ids": [
+            "an3.61:1.1",
+            "an3.61:1.2",
+            "an3.61:1.3",
+            "an3.61:1.4",
+            "an3.61:1.5",
+            "an3.61:1.6",
+            "an3.61:1.7",
+            "an3.61:1.8"
+          ],
+          "comparison_hash_sha256": "bad3c174ee96bbb67d6300feaa8bdaabd628b99dc74ccd3097791638f63b01e2",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "三種外道立場被智者追問到底，落入不作為：任何苦樂或中性感受皆由先業、主宰創造或無因無緣。",
+          "relation": "SUBSTANTIAL",
+          "support": "兩經共同列出三種因果主張：過去所作、主宰造作、無因無緣。",
+          "negative_or_missing": "巴利主張範圍是苦、樂、不苦不樂的感受；漢譯是一切所為。"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435a26–0435b04(exclusive)",
+          "source_segment_ids": [
+            "0435a26",
+            "0435b04"
+          ],
+          "comparison_hash_sha256": "62cf180794e5d5767b64bb01db045e274cac65806c4abbd02082abfebf4357f1",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "三種立論即使熟習宣說也無益：一切所為由宿命造、尊祐造或無因無緣。",
+          "relation": "SUBSTANTIAL",
+          "support": "兩經共同列出三種因果主張：過去所作、主宰造作、無因無緣。",
+          "negative_or_missing": "巴利主張範圍是苦、樂、不苦不樂的感受；漢譯是一切所為。"
+        }
+      ],
+      "common_scope": "兩經共同列出三種因果主張：過去所作、主宰造作、無因無緣。",
+      "variants": "巴利主張範圍是苦、樂、不苦不樂的感受；漢譯是一切所為。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "佛陀說，有三種說法值得仔細檢驗：有人把一切都歸於過去所做的事，有人歸於主宰者的安排，也有人認為沒有原因、沒有條件。",
+      "translation_notes": "共同稿用歸因方式，不混同感受與行為。",
+      "source_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:1.1,an3.61:1.2,an3.61:1.3,an3.61:1.4,an3.61:1.5,an3.61:1.6,an3.61:1.7,an3.61:1.8",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435a26–0435b04(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P01-U02",
+      "order": 2,
+      "claim_precise_zh": "第一種主張使行為善惡皆歸於過去；不辨應作與不應作，不再欲求努力。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:2.1,an3.61:2.2,an3.61:2.3,an3.61:2.4,an3.61:2.5,an3.61:2.6,an3.61:2.7,an3.61:3.1,an3.61:3.2,an3.61:3.3",
+          "source_segment_ids": [
+            "an3.61:2.1",
+            "an3.61:2.2",
+            "an3.61:2.3",
+            "an3.61:2.4",
+            "an3.61:2.5",
+            "an3.61:2.6",
+            "an3.61:2.7",
+            "an3.61:3.1",
+            "an3.61:3.2",
+            "an3.61:3.3"
+          ],
+          "comparison_hash_sha256": "0aa14599d5d52d51854e8c6ab6572e8ca140b4ef0c1979b7c6fbcdc280e39df4",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "佛問是否一切感受來自先前所作；對方承認。則殺生、不與取、非梵行、妄語、離間、粗話、無益話、貪求、惡意、邪見也都因先業。倚此為要便無欲與努力分辨應否作，失念無防護，無如法沙門之說。",
+          "relation": "SUBSTANTIAL",
+          "support": "第一種主張使行為善惡皆歸於過去；不辨應作與不應作，不再欲求努力。",
+          "negative_or_missing": "巴利非梵行、漢譯邪淫及善惡明細有別；不主張自由意志哲學。"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435b04–0435b15(exclusive)",
+          "source_segment_ids": [
+            "0435b04",
+            "0435b15"
+          ],
+          "comparison_hash_sha256": "cb9ff47f667b6c44b87522a9c1523fb9a26d9fb563992d747c2dd9a3435e3e75",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "佛訪問第一類，對方承認一切所為宿命造；殺生、不與取、邪淫、妄言乃至邪見亦由此。於作、不作無欲無方便；不能如實知，失念失智而無可教。",
+          "relation": "SUBSTANTIAL",
+          "support": "第一種主張使行為善惡皆歸於過去；不辨應作與不應作，不再欲求努力。",
+          "negative_or_missing": "巴利非梵行、漢譯邪淫及善惡明細有別；不主張自由意志哲學。"
+        }
+      ],
+      "common_scope": "第一種主張使行為善惡皆歸於過去；不辨應作與不應作，不再欲求努力。",
+      "variants": "巴利非梵行、漢譯邪淫及善惡明細有別；不主張自由意志哲學。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "佛陀問第一種主張者：你們真是這樣認為嗎？對方承認。他指出：依這個說法，殺生、拿不屬於自己的東西、說謊等行為也都成了過去所作的結果。如果一切都這樣解釋，對於什麼該做、什麼不該做，就沒有想做的意願和努力。",
+      "translation_notes": "共同稿列明確重合例項，其餘保留來源自譯。",
+      "source_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:2.1,an3.61:2.2,an3.61:2.3,an3.61:2.4,an3.61:2.5,an3.61:2.6,an3.61:2.7,an3.61:3.1,an3.61:3.2,an3.61:3.3",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435b04–0435b15(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P01-U03",
+      "order": 3,
+      "claim_precise_zh": "第二種主張同樣被反問：若善惡皆主宰造作，就沒有區分應作、不應作的努力。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:4.1,an3.61:4.2,an3.61:4.3,an3.61:4.4,an3.61:4.5,an3.61:4.6,an3.61:4.7,an3.61:5.1,an3.61:5.2,an3.61:5.3",
+          "source_segment_ids": [
+            "an3.61:4.1",
+            "an3.61:4.2",
+            "an3.61:4.3",
+            "an3.61:4.4",
+            "an3.61:4.5",
+            "an3.61:4.6",
+            "an3.61:4.7",
+            "an3.61:5.1",
+            "an3.61:5.2",
+            "an3.61:5.3"
+          ],
+          "comparison_hash_sha256": "ccb3385018b48c645006e60294c81d718d2b89746bafa02dab1b374fb657e582",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第二類承認所感皆由主宰創造，則所列十種不善行也由此；倚此無欲、無努力，失念無防護，第二反駁。",
+          "relation": "SUBSTANTIAL",
+          "support": "第二種主張同樣被反問：若善惡皆主宰造作，就沒有區分應作、不應作的努力。",
+          "negative_or_missing": "不同語本歸因對象同類，但前提範圍不同。"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435b15–0435b27(exclusive)",
+          "source_segment_ids": [
+            "0435b15",
+            "0435b27"
+          ],
+          "comparison_hash_sha256": "53825e8a27d0ec3e79bbd19fb63ef54081649836fcfa23984b706b9919042ba2",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第二類承認所為皆尊祐造，則殺生等亦然；作不作無欲無方便，不知則失念失智。",
+          "relation": "SUBSTANTIAL",
+          "support": "第二種主張同樣被反問：若善惡皆主宰造作，就沒有區分應作、不應作的努力。",
+          "negative_or_missing": "不同語本歸因對象同類，但前提範圍不同。"
+        }
+      ],
+      "common_scope": "第二種主張同樣被反問：若善惡皆主宰造作，就沒有區分應作、不應作的努力。",
+      "variants": "不同語本歸因對象同類，但前提範圍不同。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "對於認為一切由主宰者造成的人，佛陀也這樣追問：如果殺生、偷取別人的東西、說謊等都歸給主宰者，那麼人又如何對該做、不該做的事起意並努力？",
+      "translation_notes": "不將古代主宰神概念套到任何現代宗教。",
+      "source_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:4.1,an3.61:4.2,an3.61:4.3,an3.61:4.4,an3.61:4.5,an3.61:4.6,an3.61:4.7,an3.61:5.1,an3.61:5.2,an3.61:5.3",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435b15–0435b27(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P01-U04",
+      "order": 4,
+      "claim_precise_zh": "第三種無因無緣的主張遭同型反駁。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:6.1,an3.61:6.2,an3.61:6.3,an3.61:6.4,an3.61:6.5,an3.61:6.6,an3.61:6.7,an3.61:7.1,an3.61:7.2,an3.61:7.3,an3.61:8.1",
+          "source_segment_ids": [
+            "an3.61:6.1",
+            "an3.61:6.2",
+            "an3.61:6.3",
+            "an3.61:6.4",
+            "an3.61:6.5",
+            "an3.61:6.6",
+            "an3.61:6.7",
+            "an3.61:7.1",
+            "an3.61:7.2",
+            "an3.61:7.3",
+            "an3.61:8.1"
+          ],
+          "comparison_hash_sha256": "3b8346b14eb38cf1c6f6c4103d570ec5e6159d9b0a70153fe594906476d55f63",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第三類承認所感無因無緣；殺生乃至邪見亦無因無緣（中略）。倚此無欲與努力，失念無防護。三立場追究到底皆落入不作為。",
+          "relation": "SUBSTANTIAL",
+          "support": "第三種無因無緣的主張遭同型反駁。",
+          "negative_or_missing": "巴利結論akiriya；漢譯無益、無可教。巴利第三不善清單省略。"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435b27–0435c10(exclusive)",
+          "source_segment_ids": [
+            "0435b27",
+            "0435c10"
+          ],
+          "comparison_hash_sha256": "2413f37db07e672afa0d660fd2e7a7ef592e7e9229ea97ffd8d3ccd550a55c7c",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第三類承認所為無因無緣，則不善行亦無因無緣。作不作無欲無方便，不知則失念失智。",
+          "relation": "SUBSTANTIAL",
+          "support": "第三種無因無緣的主張遭同型反駁。",
+          "negative_or_missing": "巴利結論akiriya；漢譯無益、無可教。巴利第三不善清單省略。"
+        }
+      ],
+      "common_scope": "第三種無因無緣的主張遭同型反駁。",
+      "variants": "巴利結論akiriya；漢譯無益、無可教。巴利第三不善清單省略。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "對於認為一切都沒有原因與條件的人，佛陀同樣追問：若連不善的行為也毫無原因，又如何生起改善行為的意願，努力分辨什麼該做、什麼不該做？這三種主張都不能成為放棄實踐的理由。",
+      "translation_notes": "最後一句是共同論證的白話結合，非原經逐字。",
+      "source_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:6.1,an3.61:6.2,an3.61:6.3,an3.61:6.4,an3.61:6.5,an3.61:6.6,an3.61:6.7,an3.61:7.1,an3.61:7.2,an3.61:7.3,an3.61:8.1",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435b27–0435c10(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P01-U05",
+      "order": 5,
+      "claim_precise_zh": "佛陀轉向自己所教六界、六處等內容。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:9.1,an3.61:9.2,an3.61:9.3,an3.61:9.4,an3.61:9.5,an3.61:9.6",
+          "source_segment_ids": [
+            "an3.61:9.1",
+            "an3.61:9.2",
+            "an3.61:9.3",
+            "an3.61:9.4",
+            "an3.61:9.5",
+            "an3.61:9.6"
+          ],
+          "comparison_hash_sha256": "601a2bb32f1d34f6a39f563fdd2212660261771cc86b0eb6fe29253dfc481adc",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "自己所教不受智者譴責：六界、六觸處、十八意行、四諦。",
+          "relation": "SUBSTANTIAL",
+          "support": "佛陀轉向自己所教六界、六處等內容。",
+          "negative_or_missing": "巴利列六界、六觸處、十八意行、四諦；漢譯先六處、後六界再說苦諦。"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435c09–0435c23(exclusive)",
+          "source_segment_ids": [
+            "0435c09",
+            "0435c23"
+          ],
+          "comparison_hash_sha256": "cb31f100f049107f9225c5100137c5bbaeb5844725842158548d56b010b6c260",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "佛所自知自覺之法，無能斥伏污染；說六處、六界。",
+          "relation": "SUBSTANTIAL",
+          "support": "佛陀轉向自己所教六界、六處等內容。",
+          "negative_or_missing": "巴利列六界、六觸處、十八意行、四諦；漢譯先六處、後六界再說苦諦。"
+        }
+      ],
+      "common_scope": "佛陀轉向自己所教六界、六處等內容。",
+      "variants": "巴利列六界、六觸處、十八意行、四諦；漢譯先六處、後六界再說苦諦。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "佛陀接著提出自己的教法，談到六種要素、六個感知的門徑，以及如何了解苦。",
+      "translation_notes": "不把巴利列舉十八意行硬補入漢譯。",
+      "source_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:9.1,an3.61:9.2,an3.61:9.3,an3.61:9.4,an3.61:9.5,an3.61:9.6",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435c09–0435c23(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P01-U06",
+      "order": 6,
+      "claim_precise_zh": "六界名目相應。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:10.1,an3.61:10.2,an3.61:10.3,an3.61:10.4,an3.61:10.5,an3.61:10.6,an3.61:10.7",
+          "source_segment_ids": [
+            "an3.61:10.1",
+            "an3.61:10.2",
+            "an3.61:10.3",
+            "an3.61:10.4",
+            "an3.61:10.5",
+            "an3.61:10.6",
+            "an3.61:10.7"
+          ],
+          "comparison_hash_sha256": "4f36720c4a0de120f7f85bd05e71e5a86c4798c1615615defbb6c18c52ea2743",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "六界是地、水、火、風、空、識。",
+          "relation": "SUBSTANTIAL",
+          "support": "六界名目相應。",
+          "negative_or_missing": "不等於現代化學元素。"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435c21–0435c23(exclusive)",
+          "source_segment_ids": [
+            "0435c21",
+            "0435c23"
+          ],
+          "comparison_hash_sha256": "62f010d080afbe35681c6dfa7b823f65cf64caca670cdcacd0678daed795cd5d",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "六界：地、水、火、風、空、識。",
+          "relation": "SUBSTANTIAL",
+          "support": "六界名目相應。",
+          "negative_or_missing": "不等於現代化學元素。"
+        }
+      ],
+      "common_scope": "六界名目相應。",
+      "variants": "不等於現代化學元素。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "經文所說的六種要素，是地、水、火、風、空間，以及識知。",
+      "translation_notes": "界按經文字面列名，不添後代理論。",
+      "source_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:10.1,an3.61:10.2,an3.61:10.3,an3.61:10.4,an3.61:10.5,an3.61:10.6,an3.61:10.7",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435c21–0435c23(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P01-U07",
+      "order": 7,
+      "claim_precise_zh": "六處名目相應。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:11.1,an3.61:11.2,an3.61:11.3,an3.61:11.4,an3.61:11.5,an3.61:11.6,an3.61:11.7",
+          "source_segment_ids": [
+            "an3.61:11.1",
+            "an3.61:11.2",
+            "an3.61:11.3",
+            "an3.61:11.4",
+            "an3.61:11.5",
+            "an3.61:11.6",
+            "an3.61:11.7"
+          ],
+          "comparison_hash_sha256": "ba3dec474569974bb927687cb03d4735f1d20118748fc64f0483813c6a1653f4",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "眼、耳、鼻、舌、身、意是六觸處。",
+          "relation": "SUBSTANTIAL",
+          "support": "六處名目相應。",
+          "negative_or_missing": "巴利明稱六觸處，漢譯六處。"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435c18–0435c21(exclusive)",
+          "source_segment_ids": [
+            "0435c18",
+            "0435c21"
+          ],
+          "comparison_hash_sha256": "820363c9817d84bf000c7dc6820b29228823c12804c8fb2caa74f90b0a8d7326",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "六處是眼耳鼻舌身意。",
+          "relation": "SUBSTANTIAL",
+          "support": "六處名目相應。",
+          "negative_or_missing": "巴利明稱六觸處，漢譯六處。"
+        }
+      ],
+      "common_scope": "六處名目相應。",
+      "variants": "巴利明稱六觸處，漢譯六處。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "六個感知的門徑，是眼、耳、鼻、舌、身體和心意。",
+      "translation_notes": "保留名目共同範圍。",
+      "source_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:11.1,an3.61:11.2,an3.61:11.3,an3.61:11.4,an3.61:11.5,an3.61:11.6,an3.61:11.7",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435c18–0435c21(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P01-U08",
+      "order": 8,
+      "claim_precise_zh": "十八意行為巴利獨列。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:12.1,an3.61:12.2,an3.61:12.3,an3.61:12.4,an3.61:12.5,an3.61:12.6,an3.61:12.7,an3.61:12.8,an3.61:12.9,an3.61:12.10,an3.61:12.11",
+          "source_segment_ids": [
+            "an3.61:12.1",
+            "an3.61:12.2",
+            "an3.61:12.3",
+            "an3.61:12.4",
+            "an3.61:12.5",
+            "an3.61:12.6",
+            "an3.61:12.7",
+            "an3.61:12.8",
+            "an3.61:12.9",
+            "an3.61:12.10",
+            "an3.61:12.11"
+          ],
+          "comparison_hash_sha256": "fd9c7cff80965fcada9b318a7df84319572d98ebec433bba5e64a1547dd81706",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "六門分別巡察喜、憂、平等感受所依的對象，合十八意行。中間四門原文省略。",
+          "relation": "SINGLE",
+          "support": "十八意行為巴利獨列。",
+          "negative_or_missing": "MA13未見對應列舉。"
+        }
+      ],
+      "common_scope": "",
+      "variants": "MA13未見對應列舉。",
+      "independence_evidence": "未確認共同語義或僅一傳承。",
+      "scope_status": "PENDING",
+      "scope_reason": "不得進共同候選。",
+      "reader_zh": null,
+      "translation_notes": "不補作共同段。",
+      "source_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:12.1,an3.61:12.2,an3.61:12.3,an3.61:12.4,an3.61:12.5,an3.61:12.6,an3.61:12.7,an3.61:12.8,an3.61:12.9,an3.61:12.10,an3.61:12.11",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P01-U09",
+      "order": 9,
+      "claim_precise_zh": "由六界與入胎、六處、接觸、感受展開四諦。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:13.1,an3.61:13.2,an3.61:13.3,an3.61:13.4,an3.61:13.5,an3.61:13.6",
+          "source_segment_ids": [
+            "an3.61:13.1",
+            "an3.61:13.2",
+            "an3.61:13.3",
+            "an3.61:13.4",
+            "an3.61:13.5",
+            "an3.61:13.6"
+          ],
+          "comparison_hash_sha256": "8f9a495427b5fae1941ff2a68d280e0b7952c106b5ab45d1394b7c7abd453f33",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "依六界入胎；入胎有名色，名色緣六處，六處緣觸，觸緣受。對有感受者施設四諦。",
+          "relation": "SUBSTANTIAL",
+          "support": "由六界與入胎、六處、接觸、感受展開四諦。",
+          "negative_or_missing": "巴利入胎後列名色，再六處；漢譯六界合則入胎、因六界有六處，未列名色。"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435c23–0435c26(exclusive)",
+          "source_segment_ids": [
+            "0435c23",
+            "0435c26"
+          ],
+          "comparison_hash_sha256": "3884f377d038740f38463a49f77182d18f21d06ca1c515565a508a6b8bced0c7",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "六界合入母胎；六界因緣有六處，六處有觸，觸有受；有覺者知四諦如真。",
+          "relation": "SUBSTANTIAL",
+          "support": "由六界與入胎、六處、接觸、感受展開四諦。",
+          "negative_or_missing": "巴利入胎後列名色，再六處；漢譯六界合則入胎、因六界有六處，未列名色。"
+        }
+      ],
+      "common_scope": "由六界與入胎、六處、接觸、感受展開四諦。",
+      "variants": "巴利入胎後列名色，再六處；漢譯六界合則入胎、因六界有六處，未列名色。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "經文從生命的形成談起，指出感知有其條件：有感知的門徑，才有接觸；有接觸，才有感受。從感受進一步理解苦、苦如何產生、苦如何止息，以及通往止息的道路。",
+      "translation_notes": "不擴張成相同完整緣起鏈。",
+      "source_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:13.1,an3.61:13.2,an3.61:13.3,an3.61:13.4,an3.61:13.5,an3.61:13.6",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435c23–0435c26(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P01-U10",
+      "order": 10,
+      "claim_precise_zh": "苦諦的共同例項。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:14.1,an3.61:14.2,an3.61:14.3",
+          "source_segment_ids": [
+            "an3.61:14.1",
+            "an3.61:14.2",
+            "an3.61:14.3"
+          ],
+          "comparison_hash_sha256": "4f453714d41e8aaf8f8767bc50a9f312bb2eb808ea53ed325560ea7f9050da68",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "生老、（省略）、死、愁悲苦憂惱、怨憎會、愛別離、求不得；總之五取蘊苦。",
+          "relation": "SUBSTANTIAL",
+          "support": "苦諦的共同例項。",
+          "negative_or_missing": "漢譯明有病苦；巴利病位原文省略標記，另有憂悲等列舉。"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435c26–0435c29(exclusive)",
+          "source_segment_ids": [
+            "0435c26",
+            "0435c29"
+          ],
+          "comparison_hash_sha256": "03b31bc6084390fb4f0a0449c8c06e32444f933a044a40a3f142b1daeff6353f",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "生老病死、怨憎會、愛別離、求不得，略五盛陰苦。",
+          "relation": "SUBSTANTIAL",
+          "support": "苦諦的共同例項。",
+          "negative_or_missing": "漢譯明有病苦；巴利病位原文省略標記，另有憂悲等列舉。"
+        }
+      ],
+      "common_scope": "苦諦的共同例項。",
+      "variants": "漢譯明有病苦；巴利病位原文省略標記，另有憂悲等列舉。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "出生、衰老、死亡，遇到不喜歡的人事、與所愛分離、想要卻得不到，都是苦。概括來說，執取的五類身心經驗也是苦。",
+      "translation_notes": "五取蘊不展開為本經未列的五項。",
+      "source_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:14.1,an3.61:14.2,an3.61:14.3",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435c26–0435c29(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P01-U11",
+      "order": 11,
+      "claim_precise_zh": "欲求與苦的產生相關。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:15.1,an3.61:15.2,an3.61:15.3,an3.61:15.4,an3.61:15.5,an3.61:15.6,an3.61:15.7,an3.61:15.8,an3.61:15.9,an3.61:15.10,an3.61:15.11,an3.61:15.12,an3.61:15.13,an3.61:15.14",
+          "source_segment_ids": [
+            "an3.61:15.1",
+            "an3.61:15.2",
+            "an3.61:15.3",
+            "an3.61:15.4",
+            "an3.61:15.5",
+            "an3.61:15.6",
+            "an3.61:15.7",
+            "an3.61:15.8",
+            "an3.61:15.9",
+            "an3.61:15.10",
+            "an3.61:15.11",
+            "an3.61:15.12",
+            "an3.61:15.13",
+            "an3.61:15.14"
+          ],
+          "comparison_hash_sha256": "792c3d25eed191f9b2efc68f843c439819380153e1c6047fc282db30a13268aa",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "無明緣行，行緣識，識緣名色，名色緣六處，六處緣觸，觸緣受，受緣愛，愛緣取，取緣有，有緣生，生緣老死及諸苦；為全苦聚生起。",
+          "relation": "SUBSTANTIAL",
+          "support": "欲求與苦的產生相關。",
+          "negative_or_missing": "巴利為無明至老死十二支；漢譯為愛、喜欲及求後有。兩種苦集公式不可視為全文相同。"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435c29–0436a02(exclusive)",
+          "source_segment_ids": [
+            "0435c29",
+            "0436a02"
+          ],
+          "comparison_hash_sha256": "90626ae2f728e468fdc2d2b2f212d8ff4e51d2cc70e1d0542d9c067b2a97ce1e",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "愛受未來存在，伴隨喜欲，追求種種存在，即苦習。",
+          "relation": "SUBSTANTIAL",
+          "support": "欲求與苦的產生相關。",
+          "negative_or_missing": "巴利為無明至老死十二支；漢譯為愛、喜欲及求後有。兩種苦集公式不可視為全文相同。"
+        }
+      ],
+      "common_scope": "欲求與苦的產生相關。",
+      "variants": "巴利為無明至老死十二支；漢譯為愛、喜欲及求後有。兩種苦集公式不可視為全文相同。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "苦的產生不是無因無緣；渴求是其中重要的條件。",
+      "translation_notes": "共同稿只取渴求導向苦的有限因果。",
+      "source_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:15.1,an3.61:15.2,an3.61:15.3,an3.61:15.4,an3.61:15.5,an3.61:15.6,an3.61:15.7,an3.61:15.8,an3.61:15.9,an3.61:15.10,an3.61:15.11,an3.61:15.12,an3.61:15.13,an3.61:15.14",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0435c29–0436a02(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P01-U12",
+      "order": 12,
+      "claim_precise_zh": "渴求止息與苦止息相關。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:16.1,an3.61:16.2,an3.61:16.3,an3.61:16.4,an3.61:16.5,an3.61:16.6,an3.61:16.7,an3.61:16.8,an3.61:16.9,an3.61:16.10,an3.61:16.11,an3.61:16.12,an3.61:16.13,an3.61:16.14",
+          "source_segment_ids": [
+            "an3.61:16.1",
+            "an3.61:16.2",
+            "an3.61:16.3",
+            "an3.61:16.4",
+            "an3.61:16.5",
+            "an3.61:16.6",
+            "an3.61:16.7",
+            "an3.61:16.8",
+            "an3.61:16.9",
+            "an3.61:16.10",
+            "an3.61:16.11",
+            "an3.61:16.12",
+            "an3.61:16.13",
+            "an3.61:16.14"
+          ],
+          "comparison_hash_sha256": "62e2504dce2d162bd0ff3c9b7aac8d6ad5d02f18633d7110fedaad582a3310f4",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "無明無餘離貪滅，依次行、識、名色、六處、觸、受、愛、取、有、生、老死愁悲等苦滅，為全苦聚止息。",
+          "relation": "SUBSTANTIAL",
+          "support": "渴求止息與苦止息相關。",
+          "negative_or_missing": "巴利十二支還滅；漢譯專說愛的無餘斷捨滅。"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0436a02–0436a04(exclusive)",
+          "source_segment_ids": [
+            "0436a02",
+            "0436a04"
+          ],
+          "comparison_hash_sha256": "40bfb384b052829c2a4ddff3709f0843e286829d77228d93dd78c87f8bb19525",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "對求未來有、伴喜欲之愛，無餘斷捨、離欲、止息，是苦滅。",
+          "relation": "SUBSTANTIAL",
+          "support": "渴求止息與苦止息相關。",
+          "negative_or_missing": "巴利十二支還滅；漢譯專說愛的無餘斷捨滅。"
+        }
+      ],
+      "common_scope": "渴求止息與苦止息相關。",
+      "variants": "巴利十二支還滅；漢譯專說愛的無餘斷捨滅。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "當這樣的渴求止息，苦也朝向止息。",
+      "translation_notes": "不把一時壓抑欲望當成全部解脫。",
+      "source_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:16.1,an3.61:16.2,an3.61:16.3,an3.61:16.4,an3.61:16.5,an3.61:16.6,an3.61:16.7,an3.61:16.8,an3.61:16.9,an3.61:16.10,an3.61:16.11,an3.61:16.12,an3.61:16.13,an3.61:16.14",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0436a02–0436a04(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P01-U13",
+      "order": 13,
+      "claim_precise_zh": "八支聖道為苦滅之道。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:17.1,an3.61:17.2,an3.61:17.3,an3.61:17.4,an3.61:17.5,an3.61:17.6",
+          "source_segment_ids": [
+            "an3.61:17.1",
+            "an3.61:17.2",
+            "an3.61:17.3",
+            "an3.61:17.4",
+            "an3.61:17.5",
+            "an3.61:17.6"
+          ],
+          "comparison_hash_sha256": "24de58942b9a1324fca1913b8146bf700054b910d2b68bb6cfda59307131863b",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "苦滅道為正見、正思惟、正語、正業、正命、正努力、正念、正定；四諦為不受智者譴責之教。",
+          "relation": "SUBSTANTIAL",
+          "support": "八支聖道為苦滅之道。",
+          "negative_or_missing": "巴利完整列八項；漢譯正見乃至正定，未逐項現列。"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0436a04–0436a06(exclusive)",
+          "source_segment_ids": [
+            "0436a04",
+            "0436a06"
+          ],
+          "comparison_hash_sha256": "b7be3e98649d4ec0ae1d4b9fcc8822db8b8981fe202c45d828c22a47855a6671",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "八支聖道，正見乃至正定，是苦滅道。",
+          "relation": "SUBSTANTIAL",
+          "support": "八支聖道為苦滅之道。",
+          "negative_or_missing": "巴利完整列八項；漢譯正見乃至正定，未逐項現列。"
+        }
+      ],
+      "common_scope": "八支聖道為苦滅之道。",
+      "variants": "巴利完整列八項；漢譯正見乃至正定，未逐項現列。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "通往苦止息的實踐道路，是八個面向的聖道，從正確的見解到正確的定。",
+      "translation_notes": "不把漢譯省略冒充完整逐字八項。",
+      "source_links": [
+        {
+          "witness_id": "AN3.61",
+          "locator": "an3.61:17.1,an3.61:17.2,an3.61:17.3,an3.61:17.4,an3.61:17.5,an3.61:17.6",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.61_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0436a04–0436a06(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P01-U14",
+      "order": 14,
+      "claim_precise_zh": "漢譯另有四諦的四項實踐與解脫結尾。",
+      "witness_links": [
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0436a06–0436a11(exclusive)",
+          "source_segment_ids": [
+            "0436a06",
+            "0436a11"
+          ],
+          "comparison_hash_sha256": "01a372e3946077134ebca4edc5f2b8abc509ba3466715e5072b02d411ef7483d",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "當如實知苦、斷苦習、證苦滅、修苦滅道；如此漏盡、諸結解除，正智達苦際。眾比丘歡喜。",
+          "relation": "SINGLE",
+          "support": "漢譯另有四諦的四項實踐與解脫結尾。",
+          "negative_or_missing": "巴利本經未具同一結尾。"
+        }
+      ],
+      "common_scope": "",
+      "variants": "巴利本經未具同一結尾。",
+      "independence_evidence": "未確認共同語義或僅一傳承。",
+      "scope_status": "PENDING",
+      "scope_reason": "不得進共同候選。",
+      "reader_zh": null,
+      "translation_notes": "保留漢譯獨有。",
+      "source_links": [
+        {
+          "witness_id": "MA13",
+          "locator": "T01.0436a06–0436a11(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    }
+  ],
+  "story_structure": {
+    "speaker": "佛陀向比丘說",
+    "sequence": [
+      "U01 三種因果主張",
+      "U02–U04 分別問答",
+      "U05–U08 六界、六處及差異",
+      "U09–U13 苦與止息"
+    ],
+    "pali_order": "三說→六界→六觸處→十八意行→四諦",
+    "chinese_order": "三說→六處→六界→四諦",
+    "exclusive_scene": "漢譯舍衛國祇園及末尾四諦實踐勸誡不移作巴利共同正文"
+  },
+  "repetition_mapping": [
+    {
+      "source": "an3.61:6.7",
+      "status": "SOURCE_ELLIPSIS_NOT_EXPANDED",
+      "note": "僅依現存首尾及前兩式，不補作逐字第三式。"
+    }
+  ],
+  "reviews": [],
+  "coverage": {
+    "pali_body_segments": 113,
+    "pali_body_segments_covered": 113,
+    "paratext_separate": "0.*、經末編號另列；非共同正文。",
+    "chinese_body_extent": "T01.0435a24–T01.0436a10；全文已讀；跨行語句有重疊，Q須確認精確界線。"
+  }
+}

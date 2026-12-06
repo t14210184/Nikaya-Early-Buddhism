@@ -1,0 +1,30 @@
+name: AN-V1 Independent structural QA
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bootstrap-structure:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify independent constitution and source inventory baseline
+        run: node scripts/verify.mjs --bootstrap
+      - name: Verify 1458 book-label positions
+        run: node scripts/verify.mjs --inventory
+      - name: Run structural rejection tests
+        run: node scripts/verify.mjs --self-test
+      - name: Validate six research-only drafts, rendering and negative fixtures
+        run: node scripts/verify-pilot.mjs --candidate
+      - name: Re-fetch fixed ancient texts and verify passage hashes
+        run: node scripts/verify-pilot.mjs --refresh
+      - name: State limits (no release or academic acceptance)
+        run: echo "BOOTSTRAP + NARROW PILOT DRAFT ONLY. Exhaustive research, full source/admission/render gates, independent academic review and human/device acceptance remain NOT_RUN. Release locked."

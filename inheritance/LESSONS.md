@@ -1,7 +1,7 @@
 # 開發經驗傳承與防復發（第275批固定基準）
 
 固定原庫來源（僅歷史參考，非當前派工）：
-- [最高內容憲法] (同目錄原文已完整保存；blob f6f685a5d8e24ff799fa60863927943cd3063d1c)
+- [最高內容憲法](CONSTITUTION_R9_original.md)（同目錄原文已完整保存；blob f6f685a5d8e24ff799fa60863927943cd3063d1c）
 - [R9施工規格與275批歷史](https://github.com/t14210184/The-Naked-Dhamma/blob/0af636a5c8568f57b92e08a09915f8cbd8d277bb/docs/CONSTRUCTION_R9.md)，blob 3a3ac24aee0fe985b4bba4718b98ae4e173897dc
 - [續接契約](https://github.com/t14210184/The-Naked-Dhamma/blob/0af636a5c8568f57b92e08a09915f8cbd8d277bb/docs/WORK_PROGRESS.md)，blob 8000aa2dfd6cfca287e16a6e10976bfab2b58adf
 - [原第275批](https://github.com/t14210184/The-Naked-Dhamma/commit/0af636a5c8568f57b92e08a09915f8cbd8d277bb)；歷史9產品及2同步成功只作經驗，不計本庫通過。
@@ -19,4 +19,4 @@
 | 研究與公開發布混淆 | 本庫無部署；研究候選非正式接受，發布批准與原庫分離；公開Git注意權利 |
 | 繼承網站整套工單與CI造成走錯方向 | 本庫獨立入口、分支、清冊、專用驗證器；不搬網站/部署/不相關底稿 |
 
-本文件承接具體流程教訓，而非承接原網站的待辦或完成率。依本庫憲法、SPEC、EXECUTION_PLAN、DOSSIER_AND_QA 執行；相關原典見後續本庫固定歷史研究索引，不能把舊網站摘要當合格新譯文。
+本文件承接具體流程教訓，而非承接原網站的待辦或完成率。依本庫憲法、SPEC、EXECUTION_PLAN、DOSSIER_AND_QA 執行；相關原典見 [本庫固定歷史研究索引](relevant-r9-research.json)，不能把舊網站摘要當合格新譯文。

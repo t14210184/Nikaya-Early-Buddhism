@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "origin_repo": "t14210184/The-Naked-Dhamma",
+  "origin_commit": "0af636a5c8568f57b92e08a09915f8cbd8d277bb",
+  "claim_registry": {
+    "path": "scripts/data/claims-registry.mjs",
+    "blob": "b2668676a208c6763c8f6b6da57fc85c1231dfb5"
+  },
+  "evidence_registry": {
+    "path": "scripts/data/evidence-registry.mjs",
+    "blob": "1943a9e3d786e38c294722e606f6070f05525cc4"
+  },
+  "note": "Selected relevant historical R9 research records, not new primary verification or accepted translation. Read original fixed source passages and recheck independence, edition crosswalk, and variants. No external live workflow dependency.",
+  "claims": [
+    {
+      "id": "C04-001-R9-01",
+      "statement": "伽藍人面對互相貶斥的宗教說法，兩傳本共同以貪瞋癡所引出的傷害、不作惡、慈悲喜捨及四種安穩作教誡。",
+      "differences": "AN 3.65:3–4承認疑惑有理由，列十項理由；MA 16 T01.438c12–18說莫生疑惑、未能確知後世及有罪無罪，無此十項。巴利5–41反覆問善不善、智者讚毀、苦樂；漢譯438c18–439a28另述飲酒、身口意清淨業、離非梵行及含此世彼世的正見。兩本第二安穩分別重現生安樂及智者稱譽；第四巴利假如作惡無惡果仍兩面清淨，漢譯承接不作惡、慈愍、不諍、無濁歡悅，沒有明列同一假設。",
+      "limitations": "經文倫理與宗教推理不是一般命題真偽的科學判準，不證實或否定來世，也不保證不作惡者不遇疾病、災害或他人傷害。十項清單此次只見巴利，增省先後與其他見證待查。六箱案例為現代虛構，不是古經歷史或實驗結果。",
+      "witness_ids": [
+        "E07-AN3.65",
+        "E07-MA16"
+      ],
+      "status_in_old_project": "CORE",
+      "status_in_this_project": "PENDING_RECHECK"
+    },
+    {
+      "id": "C00-008-R9-01",
+      "statement": "布施不能壟斷：兩本否認只能供養佛陀及其弟子；阻礙施予妨礙施者與受者，受者戒行也有意義。",
+      "differences": "AN 3.57:1.1–2.9來客婆蹉異學，指出三種障礙：施者福、受者利、妨害者自身先受損；《雜阿含》95 T02.26a05–21來客生聞婆羅門，明列障施者施、障受者利。巴利3.2–5.4的水溝或排水處、五蓋與五無學蘊，漢譯26a21–26作淨地、持犯戒之別並加入婆羅門認同；兩本牛譬、各種出身與宗教性結果共有，末偈措辭不同。漢譯26b16–17另記來客歡喜作禮離去，巴利沒有相應散文結尾。",
+      "limitations": "宗教果益不是捐款報酬率。不以外貌、職銜推定證悟，不替機構背書；餘食譬喻不是現代餵野生動物或處理廚餘指示。互動只呈現物資可否交付，不計功德。",
+      "witness_ids": [
+        "E00-AN3.57",
+        "E00-SA95"
+      ],
+      "status_in_old_project": "CORE",
+      "status_in_this_project": "PENDING_RECHECK"
+    },
+    {
+      "id": "C00-011-R9-01",
+      "statement": "同一份鹽，為什麼放進少水與大水會不同？",
+      "differences": "AN3.100:1.2、1.4與18.2、18.4區分原樣受與按應受性質受其果，MA11 T01.433a14–17的兩句「隨人所作業則受其報」字面相同，卻分別接不得盡苦與便得盡苦；不替漢譯補入巴利措辭。AN3.100:1.5–3.3明列同樣微小不善行、心身修習與有限／廣大狀態；MA11 433a17–b12未用相同的微小一詞，另列壽命短長。巴利用鹽塊，漢譯一兩鹽。巴利先欠款、後取羊；漢譯先取羊、後欠款。取羊的對應尤異：AN3.100:13.3–17.3先窮人被羊主制裁，再富人或王臣被請求歸還，接地獄／現法受報；MA11 433b13–c08先王臣奪貧者羊、羊主求還，接地獄，後貧者竊王臣羊遭收縛，接現法。兩本的欠款金額、角色與語句分開保留。MA11 434a09說現法受善惡業報輕微。",
+      "limitations": "古經的鹽水譬喻不是業力的物理模型；不以水量或濃度換算功德，不把捐款說成取消既有傷害或法律責任。不用古代財勢不平等的譬喻合理化特權。圖解的現代濃度僅用來比較相同鹽量在不同水量下的數學結果，不是測量河水、味覺或飲水安全。",
+      "witness_ids": [
+        "E00-AN3.100",
+        "E00-MA11"
+      ],
+      "status_in_old_project": "CORE",
+      "status_in_this_project": "PENDING_RECHECK"
+    }
+  ],
+  "witnesses": [
+    {
+      "claim_id": "C04-001-R9-01",
+      "id": "E07-AN3.65",
+      "text_key": "AN3.65",
+      "title": "《增支部》AN 3.65 Kesamuttisutta",
+      "source_kind": "SUTTA",
+      "source_qualification": "EARLY_TEXT",
+      "access_in_old_project": "PRIMARY_CHECKED",
+      "transmission_key": "theravada-pali",
+      "transmission_label": "巴利上座部傳承",
+      "language": "巴利文",
+      "locator": "AN 3.65:1–53；3–4疑惑與十項、5–41倫理問答、42四無量、43–46四安穩、48–53重述與歸依",
+      "version": "SuttaCentral bilara-data published root/pli/ms/sutta/an/an3/an3.65_root-pli-ms.json blob 23f0f597f2dffc3c0b8362cb8b631e6f8ad4e630，2026-12-02 實讀",
+      "url": "https://suttacentral.net/an3.65/pli/ms",
+      "rights": "古代正文短引、定位及自撰白話，不重製現代譯文或註釋",
+      "support": "多師互貶、貪瞋癡與四類傷害、智者讚毀、慈悲喜捨與四安穩。",
+      "independence": "與漢譯《中阿含》屬不同早期傳承，非同一現代譯本；共同祖源細節未定，非獨立目擊。",
+      "source_blob": null,
+      "original_status_only": true
+    },
+    {
+      "claim_id": "C04-001-R9-01",
+      "id": "E07-MA16",
+      "text_key": "MA16",
+      "title": "《中阿含》第16經〈伽藍經〉",
+      "source_kind": "SUTTA",
+      "source_qualification": "EARLY_TEXT",
+      "access_in_old_project": "PRIMARY_CHECKED",
+      "transmission_key": "sarvastivada-related",
+      "transmission_label": "《中阿含》說一切有部系傳承（通行文獻歸屬）",
+      "language": "漢譯",
+      "locator": "T01 no.26, 438b14–439c21；c07–24多師與三根、438c24–439a28清淨業、439a28–b07四無量、439b08–26四安隱、b26–c21重述與歸依",
+      "version": "CBETA xml-p5 8ebac86d00719479db5777dc6cd77ba111c3067a T/T01/T01n0026.xml，blob b663ce5abbfe76d84586569652780369f59a85af，2026-12-02 實讀指定段",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T01n0026_p0438b14",
+      "rights": "古代正文短引、定位及自撰白話，不重製現代譯文或註釋",
+      "support": "多師爭論、貪恚癡、不作惡、四無量及四安隱；第二、第四保留異文。",
+      "independence": "不同早期傳承見證，非巴利現代譯本；不由漢譯年代推定原句年代。",
+      "source_blob": null,
+      "original_status_only": true
+    },
+    {
+      "claim_id": "C00-008-R9-01",
+      "id": "E00-AN3.57",
+      "text_key": "AN3.57",
+      "title": "《增支部》AN3.57〈婆蹉經〉",
+      "source_kind": "SUTTA",
+      "source_qualification": "EARLY_TEXT",
+      "access_in_old_project": "PRIMARY_CHECKED",
+      "transmission_key": "theravada-pali",
+      "transmission_label": "巴利上座部傳承",
+      "language": "巴利文",
+      "locator": "AN3.57:1–14",
+      "version": "SuttaCentral bilara-data published root/pli/ms/sutta/an/an3/an3.57_root-pli-ms.json，blob bbea80159f0c0f3cc10b16570a5746e2a8c32acf，2026-12-02實讀指定段",
+      "url": "https://suttacentral.net/an3.57/pli/ms",
+      "rights": "古代經藏正文定位及自撰白話；不重製現代譯文或註疏",
+      "support": "1.1–2.9否認排他布施與三障；3.2–3.5有意使生物維生的洗器水及持戒者果益；4.1–5.4五蓋與五無學蘊；6.1–14.4牛譬、出身、戒德及宗教性果益。",
+      "independence": "兩種不同早期傳承，並非同一現代譯本；共同祖源未定，非兩份目擊記錄。",
+      "source_blob": null,
+      "original_status_only": true
+    },
+    {
+      "claim_id": "C00-008-R9-01",
+      "id": "E00-SA95",
+      "text_key": "SA95",
+      "title": "《雜阿含》第95經",
+      "source_kind": "SUTTA",
+      "source_qualification": "EARLY_TEXT",
+      "access_in_old_project": "PRIMARY_CHECKED",
+      "transmission_key": "sarvastivada-related",
+      "transmission_label": "《雜阿含》說一切有部系傳承（通行文獻歸屬）",
+      "language": "漢譯",
+      "locator": "T02 no.99, 26a05–b17",
+      "version": "CBETA xml-p5 8ebac86d00719479db5777dc6cd77ba111c3067a T/T02/T02n0099.xml，blob 58d4a3c83f5a7053d90f160559bff90bdffbe09f，2026-12-02實讀指定段",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T02n0099_p0026a05",
+      "rights": "古代經藏正文定位及自撰白話；不重製現代譯文或註疏",
+      "support": "26a05–21求證、否認排他布施與二障；26a21–26淨地洗器餘食、持犯戒差別及來客認同；26a27–b15牛譬、出身、戒德與宗教性果益；26b16–17歡喜作禮離去。",
+      "independence": "兩種不同早期傳承，並非同一現代譯本；共同祖源未定，非兩份目擊記錄。",
+      "source_blob": null,
+      "original_status_only": true
+    },
+    {
+      "claim_id": "C00-011-R9-01",
+      "id": "E00-AN3.100",
+      "text_key": "AN3.100",
+      "title": "《增支部》AN 3.100〈鹽塊經〉",
+      "source_kind": "SUTTA",
+      "source_qualification": "EARLY_TEXT",
+      "access_in_old_project": "PRIMARY_CHECKED",
+      "transmission_key": "theravada-pali",
+      "transmission_label": "巴利上座部傳承",
+      "language": "巴利文",
+      "locator": "AN 3.100:1–7、8–18",
+      "version": "SuttaCentral bilara-data published root/pli/ms/sutta/an/an3/an3.100_root-pli-ms.json，blob 40402d907916869f15db56d5328314158df2ccfb，2026-12-02實讀指定段",
+      "url": "https://suttacentral.net/an3.100/pli/ms",
+      "rights": "古代正文定位及自撰白話；不重製現代譯文或註疏",
+      "support": "受報與修習條件、鹽塊與恆河、欠款先於取羊；13.3–15.7取羊例先窮人可受制裁、後富人或王臣難受制裁，接地獄／現法對照。18.1–4重申開場的受報措辭差別。",
+      "independence": "兩種不同早期傳承，非同一現代譯本；共同祖源與傳播依存未定，非兩份目擊記錄。",
+      "source_blob": "40402d907916869f15db56d5328314158df2ccfb",
+      "original_status_only": true
+    },
+    {
+      "claim_id": "C00-011-R9-01",
+      "id": "E00-MA11",
+      "text_key": "MA11",
+      "title": "《中阿含》第11經〈鹽喻經〉",
+      "source_kind": "SUTTA",
+      "source_qualification": "EARLY_TEXT",
+      "access_in_old_project": "PRIMARY_CHECKED",
+      "transmission_key": "sarvastivada-related",
+      "transmission_label": "《中阿含》說一切有部系傳承（通行文獻歸屬）",
+      "language": "漢譯",
+      "locator": "T01 no.26, 433a12–434a11；433a14–b12鹽；433b13–434a09取羊欠款",
+      "version": "CBETA xml-p5 8ebac86d00719479db5777dc6cd77ba111c3067a T/T01/T01n0026.xml，blob b663ce5abbfe76d84586569652780369f59a85af，2026-12-02實讀指定段",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T01n0026_p0433a12",
+      "rights": "古代正文定位及自撰白話；不重製現代譯文或註疏",
+      "support": "修身戒心慧、壽命短長、少水恆河；先取羊後欠款，433b13–c08取羊例的受報對應與巴利相反；開場兩個「隨人所作業則受其報」字面相同而結論不同，434a09現法受報輕微。",
+      "independence": "兩種不同早期傳承，非同一現代譯本；共同祖源與傳播依存未定，非兩份目擊記錄。",
+      "source_blob": "b663ce5abbfe76d84586569652780369f59a85af",
+      "original_status_only": true
+    }
+  ]
+}
