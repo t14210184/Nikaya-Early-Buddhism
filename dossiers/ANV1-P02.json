@@ -1,0 +1,905 @@
+{
+  "schema": 1,
+  "group_id": "ANV1-P02",
+  "book_ids": [
+    "PDF-AN3.39"
+  ],
+  "title_editorial_zh": "年輕、健康、活著，都不是理所當然",
+  "canonical_mappings": [
+    {
+      "book_id": "PDF-AN3.39",
+      "pdf_start": 176,
+      "pdf_end": 178,
+      "vagga": "Devadūtavagga",
+      "within_vagga_number": 9,
+      "pts_locator": "AN i 145–148",
+      "root_ids": [
+        "an3.39",
+        "ma117",
+        "ea22.8"
+      ],
+      "division": "原書編號與SC UID首尾相應；PTS頁碼為原書標示，未讀實體PTS本。",
+      "mapping_basis": "持有人Library version 1，讀PDF p176–178正文首尾及下一經標題；原始bytes無法materialize，未重算PDF SHA。",
+      "incipit_anchor": "an3.39:1.1",
+      "ending_anchor": "an3.39:12.4"
+    }
+  ],
+  "search_log": [
+    {
+      "date": "2026-12-06",
+      "database": "suttacentral/bilara-data",
+      "query": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.39_root-pli-ms.json",
+      "result": "固定版本古經正文已讀；來源只存指標及hash。",
+      "access": "FULLTEXT_CHECKED",
+      "next_step": "其他校本、梵藏犍陀羅、律及反證通道待查"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "cbeta-git/xml-p5",
+      "query": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml",
+      "result": "固定版本古經正文已讀；來源只存指標及hash。",
+      "access": "FULLTEXT_CHECKED",
+      "next_step": "其他校本、梵藏犍陀羅、律及反證通道待查"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "cbeta-git/xml-p5",
+      "query": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml",
+      "result": "固定版本古經正文已讀；來源只存指標及hash。",
+      "access": "FULLTEXT_CHECKED",
+      "next_step": "其他校本、梵藏犍陀羅、律及反證通道待查"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "持有人Library",
+      "query": "原書p176–178",
+      "result": "正文位置實讀；原始bytes未取得",
+      "access": "PAGE_TEXT_CHECKED_RAW_BYTES_BLOCKED",
+      "next_step": "重算PDF SHA及版面複核"
+    }
+  ],
+  "existing_r9_refs": [],
+  "rights": "公開Git只存原典指標、來源hash、獨立生成白話。無原書現代譯文、腳註或全文原典快照。",
+  "work_status": {
+    "research": "ALIGNING",
+    "translation": "DRAFT",
+    "review": "NEEDS_INDEPENDENT_REVIEW",
+    "publication": "RESEARCH_ONLY_NO_RELEASE",
+    "search_channels_complete": false
+  },
+  "witnesses": [
+    {
+      "witness_id": "AN3.39",
+      "source_kind": "SUTTA",
+      "title": "Sukhumālasutta",
+      "canonical_id": "an3.39",
+      "language": "pli",
+      "collection": "Aṅguttara Nikāya, Devadūtavagga",
+      "edition": "SuttaCentral Mahāsaṅgīti root",
+      "publisher_or_repo": "suttacentral/bilara-data",
+      "version_commit_or_edition": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "blob_or_hash": "82f27469f68beeceb89611ef2ac4e36fad02fa65",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.39_root-pli-ms.json",
+      "locator_start": "an3.39:1.1",
+      "locator_end": "an3.39:12.4",
+      "transmission_key": "theravada-pali",
+      "transmission_basis": "巴利尼柯耶上座部傳承；不是漢譯的現代譯本。共同祖源不明，非獨立目擊。",
+      "independence_status": "CONFIRMED",
+      "access": "FULLTEXT_CHECKED",
+      "extent": "讀回固定JSON含經首、正文、尾段與品末標記。",
+      "rights": "REFERENCE_ONLY：僅保存定位、雜湊和自譯，不再散布電子原典或現代譯文。",
+      "source_retrieved_at": "2026-12-06",
+      "quote_mode": "REFERENCE_ONLY",
+      "normalization": "各段依JSON鍵次序直接串接原字串，保留空格，UTF-8 SHA-256；不展開省略。",
+      "source_segment_ids": [
+        "an3.39:0.1",
+        "an3.39:0.2",
+        "an3.39:0.3",
+        "an3.39:1.1",
+        "an3.39:1.2",
+        "an3.39:1.3",
+        "an3.39:1.4",
+        "an3.39:1.5",
+        "an3.39:1.6",
+        "an3.39:2.1",
+        "an3.39:2.2",
+        "an3.39:2.3",
+        "an3.39:3.1",
+        "an3.39:3.2",
+        "an3.39:3.3",
+        "an3.39:3.4",
+        "an3.39:4.1",
+        "an3.39:4.2",
+        "an3.39:4.3",
+        "an3.39:5.1",
+        "an3.39:5.2",
+        "an3.39:5.3",
+        "an3.39:6.1",
+        "an3.39:6.2",
+        "an3.39:6.3",
+        "an3.39:6.4",
+        "an3.39:6.5",
+        "an3.39:6.6",
+        "an3.39:6.7",
+        "an3.39:6.8",
+        "an3.39:7.1",
+        "an3.39:7.2",
+        "an3.39:7.3",
+        "an3.39:8.1",
+        "an3.39:8.2",
+        "an3.39:8.3",
+        "an3.39:8.4",
+        "an3.39:9.1",
+        "an3.39:9.2",
+        "an3.39:9.3",
+        "an3.39:9.4",
+        "an3.39:10.1",
+        "an3.39:10.2",
+        "an3.39:10.3",
+        "an3.39:10.4",
+        "an3.39:11.1",
+        "an3.39:11.2",
+        "an3.39:11.3",
+        "an3.39:11.4",
+        "an3.39:12.1",
+        "an3.39:12.2",
+        "an3.39:12.3",
+        "an3.39:12.4",
+        "an3.39:12.5"
+      ]
+    },
+    {
+      "witness_id": "MA117",
+      "source_kind": "SUTTA",
+      "title": "中阿含第117經 柔軟經",
+      "canonical_id": "ma117",
+      "language": "lzh",
+      "collection": "中阿含經 T01 no.26",
+      "edition": "CBETA xml-p5 Taishō 正文",
+      "publisher_or_repo": "cbeta-git/xml-p5",
+      "version_commit_or_edition": "1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70",
+      "blob_or_hash": "c61671843a4c839c6ee61869eee69341ced8cab9",
+      "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml",
+      "locator_start": "T01.0607c04",
+      "locator_end": "T01.0608b01",
+      "transmission_key": "sarvastivada-related",
+      "transmission_basis": "中阿含漢譯通常歸說一切有部系，與巴利上座部傳承有別；不推定逐字歷史原話。",
+      "independence_status": "CONFIRMED",
+      "access": "FULLTEXT_CHECKED",
+      "extent": "固定XML從經首到經末，下一經起始為排他界；讀正文，不取校注與現代說明。",
+      "rights": "REFERENCE_ONLY：只存定位、雜湊與新自譯，不複製XML或校注。",
+      "source_retrieved_at": "2026-12-06",
+      "quote_mode": "REFERENCE_ONLY",
+      "normalization": "由起始lb至排他終止lb，刪除note、cb:mulu、head及XML標籤與換行，不改正文文字或標點；UTF-8 SHA-256。行可能跨句，語義支持以段落自譯界定。",
+      "source_segment_ids": [
+        "0607c04",
+        "0608b02"
+      ]
+    },
+    {
+      "witness_id": "EA22.8",
+      "source_kind": "SUTTA",
+      "title": "EA22.8",
+      "canonical_id": "ea22.8",
+      "language": "lzh",
+      "collection": "增壹阿含經 T02 no.125",
+      "edition": "CBETA xml-p5 Taishō 正文",
+      "publisher_or_repo": "cbeta-git/xml-p5",
+      "version_commit_or_edition": "1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70",
+      "blob_or_hash": "6bc3f3b222e27b50d6b5d5f0fc6f64989079b1ff",
+      "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml",
+      "locator_start": "T02.0608b16",
+      "locator_end": "T02.0608c02",
+      "transmission_key": "ekottarika-unresolved",
+      "transmission_basis": "增壹阿含部派歸屬未決，僅補充異文，不計入已確認的獨立支持。",
+      "independence_status": "UNRESOLVED",
+      "access": "FULLTEXT_CHECKED",
+      "extent": "固定XML從經首到經末，下一經起始為排他界；讀正文，不取校注與現代說明。",
+      "rights": "REFERENCE_ONLY：只存定位、雜湊與新自譯，不複製XML或校注。",
+      "source_retrieved_at": "2026-12-06",
+      "quote_mode": "REFERENCE_ONLY",
+      "normalization": "由起始lb至排他終止lb，刪除note、cb:mulu、head及XML標籤與換行，不改正文文字或標點；UTF-8 SHA-256。行可能跨句，語義支持以段落自譯界定。",
+      "source_segment_ids": [
+        "0608b16",
+        "0608c03"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ANV1-P02-U01",
+      "order": 1,
+      "claim_precise_zh": "佛陀回述昔日富裕舒適的生活，家中有花池、精緻服飾及遮蓋。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:1.1,an3.39:1.2,an3.39:1.3,an3.39:1.4,an3.39:1.5,an3.39:1.6",
+          "source_segment_ids": [
+            "an3.39:1.1",
+            "an3.39:1.2",
+            "an3.39:1.3",
+            "an3.39:1.4",
+            "an3.39:1.5",
+            "an3.39:1.6"
+          ],
+          "comparison_hash_sha256": "9e36ce9edfff4a05c71a0aae8e803012b16165e75c0d35a8317efcc30197b7b0",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "我極為嬌養；父宅池中分植三類蓮花，只為我；用迦尸檀香與衣物，日夜持白傘以隔冷熱草塵露。",
+          "relation": "SUBSTANTIAL",
+          "support": "佛陀回述昔日富裕舒適的生活，家中有花池、精緻服飾及遮蓋。",
+          "negative_or_missing": "池數、花色、衣料與香料產地、傘遮蔽項目不同。"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0607c06–0607c20(exclusive)",
+          "source_segment_ids": [
+            "0607c06",
+            "0607c20"
+          ],
+          "comparison_hash_sha256": "e2bc69cbcb67658022854e920c838b87b5faf707c7b6caaec54092b3f0cfc381",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "父家建季節宮殿和各色蓮池；精心照料，沐浴後塗赤檀香、換新衣，日夜持傘避露日曬。",
+          "relation": "SUBSTANTIAL",
+          "support": "佛陀回述昔日富裕舒適的生活，家中有花池、精緻服飾及遮蓋。",
+          "negative_or_missing": "池數、花色、衣料與香料產地、傘遮蔽項目不同。"
+        }
+      ],
+      "common_scope": "佛陀回述昔日富裕舒適的生活，家中有花池、精緻服飾及遮蓋。",
+      "variants": "池數、花色、衣料與香料產地、傘遮蔽項目不同。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "佛陀說：我以前過著非常優渥的生活。家裡特地為我準備種著蓮花的池子，有講究的衣服與香料，還有人替我撐傘，不讓我受到日曬或夜露。",
+      "translation_notes": "不把各傳承細節拼成同一宮廷史。",
+      "source_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:1.1,an3.39:1.2,an3.39:1.3,an3.39:1.4,an3.39:1.5,an3.39:1.6",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.39_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0607c06–0607c20(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P02-U02",
+      "order": 2,
+      "claim_precise_zh": "三座季節宮殿與長時間娛樂相應。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:2.1,an3.39:2.2",
+          "source_segment_ids": [
+            "an3.39:2.1",
+            "an3.39:2.2"
+          ],
+          "comparison_hash_sha256": "a1ed2d7aa194dbcc3f982a6e7eb58eeea5a866135f914d3cfe73c2605717659d",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "冬熱雨三宮；雨季四個月由無男性的樂隊娛樂，不下宮。",
+          "relation": "SUBSTANTIAL",
+          "support": "三座季節宮殿與長時間娛樂相應。",
+          "negative_or_missing": "巴利寒、熱、雨季；漢譯春夏冬，夏四月。"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0607c06–0607c29(exclusive)",
+          "source_segment_ids": [
+            "0607c06",
+            "0607c29"
+          ],
+          "comparison_hash_sha256": "b987d1c95f492bd9b92df269563808be1837153cbc5c1b43f9ec7e051509435b",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "春夏冬三殿；夏四月有女性伎樂，不曾下殿，出遊另有騎乘隨從。",
+          "relation": "SUBSTANTIAL",
+          "support": "三座季節宮殿與長時間娛樂相應。",
+          "negative_or_missing": "巴利寒、熱、雨季；漢譯春夏冬，夏四月。"
+        }
+      ],
+      "common_scope": "三座季節宮殿與長時間娛樂相應。",
+      "variants": "巴利寒、熱、雨季；漢譯春夏冬，夏四月。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "那時我有三座適合不同季節居住的宮殿。在其中一座，我曾四個月沒有下樓，由女性演奏娛樂。",
+      "translation_notes": "共同保留三宮、四月及女性演奏。",
+      "source_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:2.1,an3.39:2.2",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.39_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0607c06–0607c29(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P02-U03",
+      "order": 3,
+      "claim_precise_zh": "父家僕役飲食較一般人家優渥。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:2.3",
+          "source_segment_ids": [
+            "an3.39:2.3"
+          ],
+          "comparison_hash_sha256": "eb495fdbb5ff94b2b79ee0cdf97f0c39b41acadba85fdc3538feb28cc82fcc14",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "別家僕役吃碎米和酸粥，父家僕役吃好米與肉飯。",
+          "relation": "SUBSTANTIAL",
+          "support": "父家僕役飲食較一般人家優渥。",
+          "negative_or_missing": "兩本食物詳細列舉不同。"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0607c20–0607c25(exclusive)",
+          "source_segment_ids": [
+            "0607c20",
+            "0607c25"
+          ],
+          "comparison_hash_sha256": "ebc72833bc806515ac74825f51285bf9d13eae284c79097c7b02070c5fa9d5fc",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "別人家僕食粗糧；父家僕役有精米、佳餚等。",
+          "relation": "SUBSTANTIAL",
+          "support": "父家僕役飲食較一般人家優渥。",
+          "negative_or_missing": "兩本食物詳細列舉不同。"
+        }
+      ],
+      "common_scope": "父家僕役飲食較一般人家優渥。",
+      "variants": "兩本食物詳細列舉不同。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "連我家裡的僕人和工作的人，吃的東西都比一般人家的僕人好得多。",
+      "translation_notes": "不把肉食等單本項目寫為共同。",
+      "source_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:2.3",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.39_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0607c20–0607c25(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P02-U04",
+      "order": 4,
+      "claim_precise_zh": "自己亦不能免於老病，因此厭惡他人老病不合宜。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:3.1,an3.39:3.2,an3.39:3.3,an3.39:3.4",
+          "source_segment_ids": [
+            "an3.39:3.1",
+            "an3.39:3.2",
+            "an3.39:3.3",
+            "an3.39:3.4"
+          ],
+          "comparison_hash_sha256": "949ef007be2c1aa6d537ef277b887593e32654cf7e6f7b307fd8d57e3e32d2ed",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "富裕嬌養時反省：凡夫自身會老，見老者嫌惡而忘己；我亦會老，不宜如此。青春自滿完全捨去。",
+          "relation": "SUBSTANTIAL",
+          "support": "自己亦不能免於老病，因此厭惡他人老病不合宜。",
+          "negative_or_missing": "漢譯先病後老，並將老之反思連到壽命自滿；巴利連到青春。"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0608a09–0608a14(exclusive)",
+          "source_segment_ids": [
+            "0608a09",
+            "0608a14"
+          ],
+          "comparison_hash_sha256": "4cf14e116175ce797dbf701154bf3ff9fa1e179828b785b2ec4d7342ddd140fa",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "凡夫自有老法，見他老而厭惡；我亦不離老，不應如此；觀後因壽而貢高自滅。",
+          "relation": "SUBSTANTIAL",
+          "support": "自己亦不能免於老病，因此厭惡他人老病不合宜。",
+          "negative_or_missing": "漢譯先病後老，並將老之反思連到壽命自滿；巴利連到青春。"
+        }
+      ],
+      "common_scope": "自己亦不能免於老病，因此厭惡他人老病不合宜。",
+      "variants": "漢譯先病後老，並將老之反思連到壽命自滿；巴利連到青春。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "但我想到：一般人明明自己也會老，看到年老的人卻嫌棄，忘了自己也是如此。既然我也會老，又怎麼能嫌棄老人？",
+      "translation_notes": "不把自滿的精確對應硬統一。",
+      "source_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:3.1,an3.39:3.2,an3.39:3.3,an3.39:3.4",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.39_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0608a09–0608a14(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P02-U05",
+      "order": 5,
+      "claim_precise_zh": "對疾病同樣反省。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:4.1,an3.39:4.2,an3.39:4.3",
+          "source_segment_ids": [
+            "an3.39:4.1",
+            "an3.39:4.2",
+            "an3.39:4.3"
+          ],
+          "comparison_hash_sha256": "47e5ac325d4403a16713905526f46f1c2c80c2f6f1429be232434d8a044f8d24",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "凡夫自身會病卻嫌惡病人；我亦會病，不宜如此。健康自滿完全捨去。",
+          "relation": "SUBSTANTIAL",
+          "support": "對疾病同樣反省。",
+          "negative_or_missing": "漢譯病在老之前。"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0608a03–0608a09(exclusive)",
+          "source_segment_ids": [
+            "0608a03",
+            "0608a09"
+          ],
+          "comparison_hash_sha256": "63d1bab2c570c1703e8b53191bbbdb6ded0e3573e3a0b794a23dfa2448270812",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "凡夫自有病法而見病者厭惡；我亦有病法不應厭惡；因無病貢高自然消滅。",
+          "relation": "SUBSTANTIAL",
+          "support": "對疾病同樣反省。",
+          "negative_or_missing": "漢譯病在老之前。"
+        }
+      ],
+      "common_scope": "對疾病同樣反省。",
+      "variants": "漢譯病在老之前。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "我也想到：我自己並不能免於生病。如果看到病人就嫌棄他，忘了自己也可能生病，那是不恰當的。這樣反省，便不再因自己的健康而自滿。",
+      "translation_notes": "madā依此處義譯自滿，不是酒醉。",
+      "source_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:4.1,an3.39:4.2,an3.39:4.3",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.39_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0608a03–0608a09(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P02-U06",
+      "order": 6,
+      "claim_precise_zh": "死亡反思在巴利為散文，漢譯於偈中相應而非獨立同段。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:5.1,an3.39:5.2,an3.39:5.3",
+          "source_segment_ids": [
+            "an3.39:5.1",
+            "an3.39:5.2",
+            "an3.39:5.3"
+          ],
+          "comparison_hash_sha256": "121e60e49a378c49d83a608d449a90163fbd12f5627c674ad5133083a75013ae",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "自身必死卻嫌惡死者不合宜；對生命自滿完全捨去。",
+          "relation": "SINGLE",
+          "support": "死亡反思在巴利為散文，漢譯於偈中相應而非獨立同段。",
+          "negative_or_missing": "漢譯無同型獨立死亡散文；EA短篇只說死不可免。"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0608a20–0608a24(exclusive)",
+          "source_segment_ids": [
+            "0608a20",
+            "0608a24"
+          ],
+          "comparison_hash_sha256": "db5e69f1a4373a1d69c8bb9d30360b6c0256d04ec5be1e7afa38316f9a4ba914",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "偈將病、老、死並列，見他人而厭惡不當，自己亦如此。",
+          "relation": "PARTIAL",
+          "support": "死亡反思在巴利為散文，漢譯於偈中相應而非獨立同段。",
+          "negative_or_missing": "漢譯無同型獨立死亡散文；EA短篇只說死不可免。"
+        },
+        {
+          "witness_id": "EA22.8",
+          "locator": "T02.0608b16–0608c03(exclusive)",
+          "source_segment_ids": [
+            "0608b16",
+            "0608c03"
+          ],
+          "comparison_hash_sha256": "9c22322007819ae35cceca85c37cf348fa076e2df4b15b635dc49733ad4451b5",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "年少、無病、長壽可愛，但衰老、疾病、死亡不可免；應求不老不病不死。",
+          "relation": "PARTIAL",
+          "support": "死亡反思在巴利為散文，漢譯於偈中相應而非獨立同段。",
+          "negative_or_missing": "漢譯無同型獨立死亡散文；EA短篇只說死不可免。"
+        }
+      ],
+      "common_scope": "",
+      "variants": "漢譯無同型獨立死亡散文；EA短篇只說死不可免。",
+      "independence_evidence": "未確認共同語義或僅一傳承。",
+      "scope_status": "PENDING",
+      "scope_reason": "不得進共同候選。",
+      "reader_zh": null,
+      "translation_notes": "死亡共同義放U10，保留散文獨有格式。",
+      "source_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:5.1,an3.39:5.2,an3.39:5.3",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.39_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0608a20–0608a24(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA22.8",
+          "locator": "T02.0608b16–0608c03(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P02-U07",
+      "order": 7,
+      "claim_precise_zh": "青年、無病、壽命三種自滿皆能妨礙修行。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:6.1,an3.39:6.2,an3.39:6.3,an3.39:6.4,an3.39:6.5,an3.39:6.6,an3.39:6.7,an3.39:6.8",
+          "source_segment_ids": [
+            "an3.39:6.1",
+            "an3.39:6.2",
+            "an3.39:6.3",
+            "an3.39:6.4",
+            "an3.39:6.5",
+            "an3.39:6.6",
+            "an3.39:6.7",
+            "an3.39:6.8"
+          ],
+          "comparison_hash_sha256": "6492ab0b1234f6f93342e9a4b251105675fa6cdc91497bed4560effb0b482a57",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "三醉：青春、健康、生命。受它們支配，作身口意惡行，死後墮惡趣地獄；健康項原文略。",
+          "relation": "SUBSTANTIAL",
+          "support": "青年、無病、壽命三種自滿皆能妨礙修行。",
+          "negative_or_missing": "巴利具身口意惡行與死後地獄；漢譯說放逸及不行梵行；EA只說可愛不可得永遠。"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0608a14–0608a19(exclusive)",
+          "source_segment_ids": [
+            "0608a14",
+            "0608a19"
+          ],
+          "comparison_hash_sha256": "084da2db92f28e7b6aaebdb76d4d48ff1b242590c19d899840a3303d91cdd60b",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "因無病、少壯、長壽而貢高、豪貴、放逸，不行梵行。",
+          "relation": "SUBSTANTIAL",
+          "support": "青年、無病、壽命三種自滿皆能妨礙修行。",
+          "negative_or_missing": "巴利具身口意惡行與死後地獄；漢譯說放逸及不行梵行；EA只說可愛不可得永遠。"
+        },
+        {
+          "witness_id": "EA22.8",
+          "locator": "T02.0608b16–0608c03(exclusive)",
+          "source_segment_ids": [
+            "0608b16",
+            "0608c03"
+          ],
+          "comparison_hash_sha256": "9c22322007819ae35cceca85c37cf348fa076e2df4b15b635dc49733ad4451b5",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "少壯、無病、壽命可愛，但老病死不可免。",
+          "relation": "PARTIAL",
+          "support": "青年、無病、壽命三種自滿皆能妨礙修行。",
+          "negative_or_missing": "巴利具身口意惡行與死後地獄；漢譯說放逸及不行梵行；EA只說可愛不可得永遠。"
+        }
+      ],
+      "common_scope": "青年、無病、壽命三種自滿皆能妨礙修行。",
+      "variants": "巴利具身口意惡行與死後地獄；漢譯說放逸及不行梵行；EA只說可愛不可得永遠。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "佛陀指出，人有三種自滿：因為年輕而自滿，因為健康而自滿，因為活著而自滿。被這種自滿支配，就容易偏離應有的修行。",
+      "translation_notes": "共同不等於兩本都描述地獄。",
+      "source_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:6.1,an3.39:6.2,an3.39:6.3,an3.39:6.4,an3.39:6.5,an3.39:6.6,an3.39:6.7,an3.39:6.8",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.39_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0608a14–0608a19(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA22.8",
+          "locator": "T02.0608b16–0608c03(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P02-U08",
+      "order": 8,
+      "claim_precise_zh": "巴利明說出家者因自滿退回在家生活。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:7.1,an3.39:7.2,an3.39:7.3",
+          "source_segment_ids": [
+            "an3.39:7.1",
+            "an3.39:7.2",
+            "an3.39:7.3"
+          ],
+          "comparison_hash_sha256": "4f5c4862277d37cda58f9255529b81b6a205ac9ef6c87c8a26556794400cc3de",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "比丘受青春、健康、生命自滿支配，捨學返回較低生活；中項略。",
+          "relation": "SINGLE",
+          "support": "巴利明說出家者因自滿退回在家生活。",
+          "negative_or_missing": "MA只說不行梵行，未明載同一退戒動作。"
+        }
+      ],
+      "common_scope": "",
+      "variants": "MA只說不行梵行，未明載同一退戒動作。",
+      "independence_evidence": "未確認共同語義或僅一傳承。",
+      "scope_status": "PENDING",
+      "scope_reason": "不得進共同候選。",
+      "reader_zh": null,
+      "translation_notes": "不推為所有人應出家。",
+      "source_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:7.1,an3.39:7.2,an3.39:7.3",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.39_root-pli-ms.json"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P02-U09",
+      "order": 9,
+      "claim_precise_zh": "中阿含另有樹下初禪經驗。",
+      "witness_links": [
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0607c29–0608a04(exclusive)",
+          "source_segment_ids": [
+            "0607c29",
+            "0608a04"
+          ],
+          "comparison_hash_sha256": "4561a54f26edde0f90cbc06d6c8b961b55734e59b0b8c5e49ee6d7fbcdfb8803",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "憶童年樹下離欲惡不善法、有覺有觀、離生喜樂而入初禪。",
+          "relation": "SINGLE",
+          "support": "中阿含另有樹下初禪經驗。",
+          "negative_or_missing": "巴利此經未見。"
+        }
+      ],
+      "common_scope": "",
+      "variants": "巴利此經未見。",
+      "independence_evidence": "未確認共同語義或僅一傳承。",
+      "scope_status": "PENDING",
+      "scope_reason": "不得進共同候選。",
+      "reader_zh": null,
+      "translation_notes": "不拼合為共同成道傳記。",
+      "source_links": [
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0607c29–0608a04(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P02-U10",
+      "order": 10,
+      "claim_precise_zh": "偈頌共同指出自己也有老病死的性質，不宜厭惡他人。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:8.1,an3.39:8.2,an3.39:8.3,an3.39:8.4,an3.39:9.1,an3.39:9.2,an3.39:9.3,an3.39:9.4",
+          "source_segment_ids": [
+            "an3.39:8.1",
+            "an3.39:8.2",
+            "an3.39:8.3",
+            "an3.39:8.4",
+            "an3.39:9.1",
+            "an3.39:9.2",
+            "an3.39:9.3",
+            "an3.39:9.4"
+          ],
+          "comparison_hash_sha256": "d9dcad20d137df5fa746646d388297f5ac1dcaa6ab9ee1aca93b5214a2fadbd6",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "人自身有病老死之性，凡夫卻嫌惡同樣的生命；若我如此嫌惡，與我行止不相稱。",
+          "relation": "SUBSTANTIAL",
+          "support": "偈頌共同指出自己也有老病死的性質，不宜厭惡他人。",
+          "negative_or_missing": "偈文句式、病老順序略不同。"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0608a20–0608a24(exclusive)",
+          "source_segment_ids": [
+            "0608a20",
+            "0608a24"
+          ],
+          "comparison_hash_sha256": "db5e69f1a4373a1d69c8bb9d30360b6c0256d04ec5be1e7afa38316f9a4ba914",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "疾病、衰老、死亡自有此法；見他人而厭惡，自己亦如此，不應憎惡。",
+          "relation": "SUBSTANTIAL",
+          "support": "偈頌共同指出自己也有老病死的性質，不宜厭惡他人。",
+          "negative_or_missing": "偈文句式、病老順序略不同。"
+        }
+      ],
+      "common_scope": "偈頌共同指出自己也有老病死的性質，不宜厭惡他人。",
+      "variants": "偈文句式、病老順序略不同。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "佛陀又以偈頌提醒：病、老、死，本來就是我們也會遭遇的事。自己不能免於這些事，卻嫌棄遭遇它們的人，並不合宜。",
+      "translation_notes": "不是否定照護或預防疾病。",
+      "source_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:8.1,an3.39:8.2,an3.39:8.3,an3.39:8.4,an3.39:9.1,an3.39:9.2,an3.39:9.3,an3.39:9.4",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.39_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0608a20–0608a24(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P02-U11",
+      "order": 11,
+      "claim_precise_zh": "偈頌相應克服三自滿，見離欲的安穩。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:10.1,an3.39:10.2,an3.39:10.3,an3.39:10.4,an3.39:11.1,an3.39:11.2,an3.39:11.3,an3.39:11.4",
+          "source_segment_ids": [
+            "an3.39:10.1",
+            "an3.39:10.2",
+            "an3.39:10.3",
+            "an3.39:10.4",
+            "an3.39:11.1",
+            "an3.39:11.2",
+            "an3.39:11.3",
+            "an3.39:11.4"
+          ],
+          "comparison_hash_sha256": "178ed61d26fd19e29c0c7d0fa42c1a73a42226347000a5a9ff67d9ac8dccd61e",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "知無所依取的法，克服健康、青春、生命諸醉；見出離安穩，精進看見涅槃。",
+          "relation": "SUBSTANTIAL",
+          "support": "偈頌相應克服三自滿，見離欲的安穩。",
+          "negative_or_missing": "巴利明有無依取之法、努力見涅槃；漢譯解脫語不全同。"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0608a24–0608a29(exclusive)",
+          "source_segment_ids": [
+            "0608a24",
+            "0608a29"
+          ],
+          "comparison_hash_sha256": "9f2a924ca6c2d59abca3cfa6d6b1bae96019f9d39495f2702bc2ece12bd0bcb0",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "知法離生，斷無病少壯長壽之貢高，見無欲安隱，修清淨梵行。",
+          "relation": "SUBSTANTIAL",
+          "support": "偈頌相應克服三自滿，見離欲的安穩。",
+          "negative_or_missing": "巴利明有無依取之法、努力見涅槃；漢譯解脫語不全同。"
+        }
+      ],
+      "common_scope": "偈頌相應克服三自滿，見離欲的安穩。",
+      "variants": "巴利明有無依取之法、努力見涅槃；漢譯解脫語不全同。",
+      "independence_evidence": "兩個已確認不同傳承之正文支持限定語義；未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "限定共同內容之研究候選，未獨立審查。",
+      "reader_zh": "當我看清這些事，就逐漸遠離對年輕、健康和生命的自滿，看到不再被欲望牽著走的安穩。",
+      "translation_notes": "不把兩本不同解脫公式混為一談。",
+      "source_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:10.1,an3.39:10.2,an3.39:10.3,an3.39:10.4,an3.39:11.1,an3.39:11.2,an3.39:11.3,an3.39:11.4",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.39_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA117",
+          "locator": "T01.0608a24–0608a29(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P02-U12",
+      "order": 12,
+      "claim_precise_zh": "巴利偈頌末明說不再親近諸欲、不退轉，以梵行為歸。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:12.1,an3.39:12.2,an3.39:12.3,an3.39:12.4",
+          "source_segment_ids": [
+            "an3.39:12.1",
+            "an3.39:12.2",
+            "an3.39:12.3",
+            "an3.39:12.4"
+          ],
+          "comparison_hash_sha256": "79c9ce44ef53d0574e51fd54338d8990c86511675b3afc38e95527b55b207620",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "今不能再享諸欲，不退轉，以梵行為歸宿。",
+          "relation": "SINGLE",
+          "support": "巴利偈頌末明說不再親近諸欲、不退轉，以梵行為歸。",
+          "negative_or_missing": "漢譯僅相應於清淨梵行，非相同承諾與句式。"
+        }
+      ],
+      "common_scope": "",
+      "variants": "漢譯僅相應於清淨梵行，非相同承諾與句式。",
+      "independence_evidence": "未確認共同語義或僅一傳承。",
+      "scope_status": "PENDING",
+      "scope_reason": "不得進共同候選。",
+      "reader_zh": null,
+      "translation_notes": "共同候選不補結尾。",
+      "source_links": [
+        {
+          "witness_id": "AN3.39",
+          "locator": "an3.39:12.1,an3.39:12.2,an3.39:12.3,an3.39:12.4",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.39_root-pli-ms.json"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    }
+  ],
+  "story_structure": {
+    "speaker": "佛陀向比丘回述自身經驗",
+    "sequence": [
+      "U01–U03 富裕生活",
+      "U04–U06 衰老疾病死亡",
+      "U07–U09 三種自滿及後果",
+      "U10–U12 偈頌共同內容與差異"
+    ],
+    "pali_order": "池苑→衣物→三宮→老病死散文→三自滿→偈",
+    "chinese_order": "三宮→池苑衣物飲食→樹下初禪→病老散文→三自滿→偈；EA另為短篇",
+    "exclusive_scene": "中阿含樹下初禪、車騎等不併入巴利共同故事。"
+  },
+  "repetition_mapping": [
+    {
+      "source": "an3.39:6.6,7.2",
+      "status": "SOURCE_ELLIPSIS_NOT_EXPANDED",
+      "note": "原文略去健康自滿的重複內容，不自行補作逐字正文。"
+    }
+  ],
+  "reviews": [],
+  "coverage": {
+    "pali_body_segments": 50,
+    "pali_body_segments_covered": 50,
+    "paratext_separate": "0.*、經末編號另列；非共同正文。",
+    "chinese_body_extent": "T01.0607c04–T01.0608b01；T02.0608b16–T02.0608c02；全文已讀；跨行語句有重疊，Q須確認精確界線。"
+  }
+}
