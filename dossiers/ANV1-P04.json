@@ -1,0 +1,765 @@
+{
+  "schema": 1,
+  "group_id": "ANV1-P04",
+  "book_ids": [
+    "PDF-AN3.101"
+  ],
+  "title_editorial_zh": "像淘金一樣，一步步整理自己的心",
+  "canonical_mappings": [
+    {
+      "book_id": "PDF-AN3.101",
+      "pdf_start": 260,
+      "pdf_end": 263,
+      "vagga": "Loṇakapallavagga（鹽塊品）",
+      "within_vagga_number": 10,
+      "pts_locator": "AN i 253–256",
+      "root_ids": [
+        "an3.101",
+        "sa1246"
+      ],
+      "division": "原書獨立編號，與SC現行獨立UID同首尾；原書提示PTS分合差異，尚未直接讀取PTS紙本/校本。",
+      "mapping_basis": "持有人Library檔案 version 1 實際讀取PDF頁面文字，第260–264頁依前後經標題及正文首尾確認。檔案大小2267451與manifest一致；原始bytes materialize受限，未重算PDF SHA-256，非宣稱版面/PTS校本完全複核。",
+      "incipit_anchor": "an3.101:1.1",
+      "ending_anchor": "an3.101:8.2"
+    }
+  ],
+  "search_log": [
+    {
+      "date": "2026-12-06",
+      "database": "SuttaCentral bilara-data",
+      "query": "root/pli/ms/sutta/an/an3/an3.101_root-pli-ms.json",
+      "result": "實讀固定JSON完整經文",
+      "access": "FULLTEXT_CHECKED",
+      "next_step": "Ee/Ce/Se/Be異讀待查"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "CBETA xml-p5",
+      "query": "T02 no.99 0341b25–0342a02",
+      "result": "實讀固定XML正文；舊歷史commit無法取得，改用master固定SHA",
+      "access": "FULLTEXT_CHECKED",
+      "next_step": "SAT與其他版本待交叉校"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "持有人Library",
+      "query": "原書PDF p260–263",
+      "result": "索引頁面原文已讀；raw bytes materialize未授權",
+      "access": "PAGE_TEXT_CHECKED_RAW_BYTES_BLOCKED",
+      "next_step": "重算原書SHA與版面圖像核對"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "網路平行文本",
+      "query": "雜阿含 1246 金師 CBETA",
+      "result": "可定位漢譯；其他網頁只作尋址，不使用其現代譯解。",
+      "access": "DISCOVERY_ONLY",
+      "next_step": "Gāndhārī、梵、藏、各律、其他版本與反證通道尚未完成"
+    }
+  ],
+  "existing_r9_refs": [],
+  "rights": "公開Git只存原典指標、來源hash、獨立生成白話。無原書現代譯文、腳註或全文原典快照。",
+  "work_status": {
+    "research": "ALIGNING",
+    "translation": "DRAFT",
+    "review": "NEEDS_INDEPENDENT_REVIEW",
+    "publication": "RESEARCH_ONLY_NO_RELEASE",
+    "search_channels_complete": false
+  },
+  "witnesses": [
+    {
+      "witness_id": "AN3.101",
+      "source_kind": "SUTTA",
+      "title": "Paṁsudhovakasutta",
+      "canonical_id": "an3.101",
+      "language": "pli",
+      "collection": "Aṅguttara Nikāya, Loṇakapallavagga",
+      "edition": "SuttaCentral Mahāsaṅgīti root",
+      "publisher_or_repo": "suttacentral/bilara-data",
+      "version_commit_or_edition": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "blob_or_hash": "ea02c9a915f45c1020da5505c38f59e21320a1ab",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.101_root-pli-ms.json",
+      "locator_start": "an3.101:1.1",
+      "locator_end": "an3.101:8.2",
+      "transmission_key": "theravada-pali",
+      "transmission_basis": "巴利尼柯耶上座部傳承；不是漢譯的現代譯本。共同祖源不明，非獨立目擊。",
+      "independence_status": "CONFIRMED",
+      "access": "FULLTEXT_CHECKED",
+      "extent": "讀回固定JSON含經首、正文、尾段與品末標記。",
+      "rights": "REFERENCE_ONLY：僅保存定位、雜湊和自譯，不再散布電子原典或現代譯文。",
+      "source_retrieved_at": "2026-12-06",
+      "quote_mode": "REFERENCE_ONLY",
+      "normalization": "各段依JSON鍵次序直接串接原字串，保留空格，UTF-8 SHA-256；不展開省略。",
+      "source_segment_ids": [
+        "an3.101:0.1",
+        "an3.101:0.2",
+        "an3.101:0.3",
+        "an3.101:1.1",
+        "an3.101:1.2",
+        "an3.101:1.3",
+        "an3.101:1.4",
+        "an3.101:1.5",
+        "an3.101:1.6",
+        "an3.101:1.7",
+        "an3.101:1.8",
+        "an3.101:1.9",
+        "an3.101:1.10",
+        "an3.101:1.11",
+        "an3.101:1.12",
+        "an3.101:2.1",
+        "an3.101:2.2",
+        "an3.101:2.3",
+        "an3.101:2.4",
+        "an3.101:2.5",
+        "an3.101:2.6",
+        "an3.101:2.7",
+        "an3.101:2.8",
+        "an3.101:3.1",
+        "an3.101:3.2",
+        "an3.101:4.1",
+        "an3.101:4.2",
+        "an3.101:5.1",
+        "an3.101:5.2",
+        "an3.101:5.3",
+        "an3.101:5.4",
+        "an3.101:5.5",
+        "an3.101:5.6",
+        "an3.101:5.7",
+        "an3.101:5.8",
+        "an3.101:5.9",
+        "an3.101:5.10",
+        "an3.101:5.11",
+        "an3.101:5.12",
+        "an3.101:5.13",
+        "an3.101:5.14",
+        "an3.101:5.15",
+        "an3.101:5.16",
+        "an3.101:5.17",
+        "an3.101:5.18",
+        "an3.101:6.1",
+        "an3.101:6.2",
+        "an3.101:7.1",
+        "an3.101:7.2",
+        "an3.101:8.1",
+        "an3.101:8.2",
+        "an3.101:8.3"
+      ]
+    },
+    {
+      "witness_id": "SA1246",
+      "source_kind": "SUTTA",
+      "title": "雜阿含第1246經",
+      "canonical_id": "sa1246",
+      "language": "lzh",
+      "collection": "雜阿含經 卷47 T02 no.99",
+      "edition": "CBETA xml-p5 Taishō 正文",
+      "publisher_or_repo": "cbeta-git/xml-p5",
+      "version_commit_or_edition": "1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70",
+      "blob_or_hash": "e1696cfedb4a60109965403c6cbe0ef8b7eafbdd",
+      "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml",
+      "locator_start": "T02.0341b25",
+      "locator_end": "T02.0342a02",
+      "transmission_key": "sarvastivada-related",
+      "transmission_basis": "漢譯雜阿含通常歸說一切有部系傳承；與巴利上座部不同，譯出年代不是原文形成日期。部派內精確分支未定。",
+      "independence_status": "CONFIRMED",
+      "access": "FULLTEXT_CHECKED",
+      "extent": "固定XML從經首到經末，下一經起始為排他界；讀正文，不取校注與現代說明。",
+      "rights": "REFERENCE_ONLY：只存定位、雜湊與新自譯，不複製XML或校注。",
+      "source_retrieved_at": "2026-12-06",
+      "quote_mode": "REFERENCE_ONLY",
+      "normalization": "由起始lb至排他終止lb，刪除note、cb:mulu、head及XML標籤與換行，不改正文文字或標點；UTF-8 SHA-256。行可能跨句，語義支持以段落自譯界定。",
+      "source_segment_ids": [
+        "0341b25",
+        "0342a03"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ANV1-P04-U01",
+      "order": 1,
+      "claim_precise_zh": "淘洗由粗到細除雜質，最後餘金。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:1.1,an3.101:1.2,an3.101:1.3,an3.101:1.4,an3.101:1.5,an3.101:1.6,an3.101:1.7",
+          "source_segment_ids": [
+            "an3.101:1.1",
+            "an3.101:1.2",
+            "an3.101:1.3",
+            "an3.101:1.4",
+            "an3.101:1.5",
+            "an3.101:1.6",
+            "an3.101:1.7"
+          ],
+          "comparison_hash_sha256": "2180d9df34c9c080149edd9f26c8f921775e3da6636a8943f4d1381b0be194cc",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "淘金者或徒弟把混有塵土、沙、石礫的金料放在槽裡反覆沖洗；先除粗雜，再除小礫粗砂，最後除細沙和黑泥，留下金砂。",
+          "relation": "SUBSTANTIAL",
+          "support": "淘洗由粗到細除雜質，最後餘金。",
+          "negative_or_missing": "巴利稱金砂；漢譯另明說似金微垢。各級雜質名不完全同，僅取共有漸次。"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341b26–0341c03(exclusive)",
+          "source_segment_ids": [
+            "0341b26",
+            "0341c03"
+          ],
+          "comparison_hash_sha256": "626b69cb6576668207c03a11df5b195c14a272d0401f3be66161bf290f0db93b",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "把沙土堆入槽，加水沖走堅硬石塊；再沖掉粗砂，最後沖去細沙和黑土，金仍有類似金色的微垢。",
+          "relation": "SUBSTANTIAL",
+          "support": "淘洗由粗到細除雜質，最後餘金。",
+          "negative_or_missing": "巴利稱金砂；漢譯另明說似金微垢。各級雜質名不完全同，僅取共有漸次。"
+        }
+      ],
+      "common_scope": "淘洗由粗到細除雜質，最後餘金。",
+      "variants": "巴利稱金砂；漢譯另明說似金微垢。各級雜質名不完全同，僅取共有漸次。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "佛陀對出家修行的人說：好比淘金，先把含金的沙土放進槽裡，用水沖走大石塊，再把較粗的沙礫洗掉，接著洗去細沙和黑泥。留下的金料還需要進一步處理。",
+      "translation_notes": "非現代冶金操作指南；不把物質與煩惱作物理等同。",
+      "source_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:1.1,an3.101:1.2,an3.101:1.3,an3.101:1.4,an3.101:1.5,an3.101:1.6,an3.101:1.7",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.101_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341b26–0341c03(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P04-U02",
+      "order": 2,
+      "claim_precise_zh": "初煉仍脆且不易加工；反覆冶煉使金柔韌光澤、可作飾物。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:1.8,an3.101:1.9,an3.101:1.10,an3.101:1.11,an3.101:1.12",
+          "source_segment_ids": [
+            "an3.101:1.8",
+            "an3.101:1.9",
+            "an3.101:1.10",
+            "an3.101:1.11",
+            "an3.101:1.12"
+          ],
+          "comparison_hash_sha256": "e3107bef79c26def5e3b3a14bf9701a61bbc2c859065d6996bce7bc697d8541a",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "金匠或徒弟把金放進坩堝吹煉；殘渣未盡時不柔軟、不好加工、無光而易碎；續煉後才柔軟好加工、明亮不易碎，能做金飾。",
+          "relation": "SUBSTANTIAL",
+          "support": "初煉仍脆且不易加工；反覆冶煉使金柔韌光澤、可作飾物。",
+          "negative_or_missing": "漢譯說垢穢悉除後仍不軟，巴利說殘渣未盡；飾物種類不同。不能聲稱同樣殘渣狀態。"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c03–0341c08(exclusive)",
+          "source_segment_ids": [
+            "0341c03",
+            "0341c08"
+          ],
+          "comparison_hash_sha256": "55b5a3501cc7982ce4329d5624a4d78764f9295f30fed7caf8cbd75b4798210c",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "金匠鼓風加熱使金熔化去垢，仍不輕軟、不發光、屈伸易斷；續煉才柔軟、有光澤、不易斷，可任意做首飾。",
+          "relation": "SUBSTANTIAL",
+          "support": "初煉仍脆且不易加工；反覆冶煉使金柔韌光澤、可作飾物。",
+          "negative_or_missing": "漢譯說垢穢悉除後仍不軟，巴利說殘渣未盡；飾物種類不同。不能聲稱同樣殘渣狀態。"
+        }
+      ],
+      "common_scope": "初煉仍脆且不易加工；反覆冶煉使金柔韌光澤、可作飾物。",
+      "variants": "漢譯說垢穢悉除後仍不軟，巴利說殘渣未盡；飾物種類不同。不能聲稱同樣殘渣狀態。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "金匠把金料拿去熔煉。剛開始雖然已經除去不少雜質，金料仍然不夠柔軟，沒有光澤，彎折時容易斷裂。繼續提煉後，金料變得柔軟、有光澤，而且不容易斷，想做成各種飾物，就能拿來加工。",
+      "translation_notes": "共通僅初煉結果與續煉結果；不補未共有的飾品名。",
+      "source_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:1.8,an3.101:1.9,an3.101:1.10,an3.101:1.11,an3.101:1.12",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.101_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c03–0341c08(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P04-U03",
+      "order": 3,
+      "claim_precise_zh": "修心先去除粗重不善行。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:2.1",
+          "source_segment_ids": [
+            "an3.101:2.1"
+          ],
+          "comparison_hash_sha256": "525812240bf892f3ecddc59ee87b70d6aa9beabb2b551128b1b293dd166b6c34",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "修習更高層次心的出家人，先除身體、言語與心意的不善行。",
+          "relation": "SUBSTANTIAL",
+          "support": "修心先去除粗重不善行。",
+          "negative_or_missing": "漢譯另有煩惱纏與邪見；巴利列身口意；不把各清單拼合。"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c08–0341c10(exclusive)",
+          "source_segment_ids": [
+            "0341c08",
+            "0341c10"
+          ],
+          "comparison_hash_sha256": "6b383add05ab9d8fa9a93efd382b2fc41cd8a6ec3b4e18c23758ec9bc323731f",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "想淨化心的出家人漸除粗重煩惱、不善業與錯誤見解。",
+          "relation": "SUBSTANTIAL",
+          "support": "修心先去除粗重不善行。",
+          "negative_or_missing": "漢譯另有煩惱纏與邪見；巴利列身口意；不把各清單拼合。"
+        }
+      ],
+      "common_scope": "修心先去除粗重不善行。",
+      "variants": "漢譯另有煩惱纏與邪見；巴利列身口意；不把各清單拼合。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "同樣地，一個想把心修好的出家人，先要逐步改掉那些明顯的不善行為。",
+      "translation_notes": "「修心」對應adhicitta及淨心進向；對象仍是比丘。",
+      "source_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:2.1",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.101_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c08–0341c10(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P04-U04",
+      "order": 4,
+      "claim_precise_zh": "次除欲求、敵意、傷害之念。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:2.2",
+          "source_segment_ids": [
+            "an3.101:2.2"
+          ],
+          "comparison_hash_sha256": "dcca08ee2da706fdf3f4dcba4e54797a0fb1cccf6dc06a7204a7d2404a77b865",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "再去除對感官欲樂的念頭、惡意的念頭、想傷害的念頭。",
+          "relation": "SUBSTANTIAL",
+          "support": "次除欲求、敵意、傷害之念。",
+          "negative_or_missing": "兩本三項實質對應；漢譯明示每級譬喻。"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c10–0341c12(exclusive)",
+          "source_segment_ids": [
+            "0341c10",
+            "0341c12"
+          ],
+          "comparison_hash_sha256": "33dc06d98b6f41f5807c59f969bb019260b59da5f4b5bb1632c641558095af44",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "再除欲、恚、害的念頭，如洗去粗砂。",
+          "relation": "SUBSTANTIAL",
+          "support": "次除欲求、敵意、傷害之念。",
+          "negative_or_missing": "兩本三項實質對應；漢譯明示每級譬喻。"
+        }
+      ],
+      "common_scope": "次除欲求、敵意、傷害之念。",
+      "variants": "兩本三項實質對應；漢譯明示每級譬喻。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "接著，把心中追逐感官享受、對人懷有敵意、想傷害別人的念頭，逐步放下。",
+      "translation_notes": "欲覺非所有一般願望；害覺非只行動。",
+      "source_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:2.2",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.101_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c10–0341c12(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P04-U05",
+      "order": 5,
+      "claim_precise_zh": "親族相關念頭屬更細干擾；其餘清單有異。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:2.3",
+          "source_segment_ids": [
+            "an3.101:2.3"
+          ],
+          "comparison_hash_sha256": "f0ba78fc3042761b0342d6f0122876d8dd1611131ebde8e5e31fc9a39787dea5",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "再除想到親族、地方國土、與不被輕視相關的念頭。",
+          "relation": "SUBSTANTIAL",
+          "support": "親族相關念頭屬更細干擾；其餘清單有異。",
+          "negative_or_missing": "janapada與人眾未必等義；anavaññatti與生天不能對齊。"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c11–0341c14(exclusive)",
+          "source_segment_ids": [
+            "0341c11",
+            "0341c14"
+          ],
+          "comparison_hash_sha256": "92ac36dda82dba621cab662c0cf1709eb1fc20daead529f1f5a75a3fa5eb1493",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "再除想到親里、人群、升天的念頭。",
+          "relation": "SUBSTANTIAL",
+          "support": "親族相關念頭屬更細干擾；其餘清單有異。",
+          "negative_or_missing": "janapada與人眾未必等義；anavaññatti與生天不能對齊。"
+        }
+      ],
+      "common_scope": "親族相關念頭屬更細干擾；其餘清單有異。",
+      "variants": "janapada與人眾未必等義；anavaññatti與生天不能對齊。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "更細微的干擾，例如一再想到自己的親友，也要逐步放下。",
+      "translation_notes": "僅保留親族項，不說其他細念皆共有；不將親友本身說成罪惡。",
+      "source_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:2.3",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.101_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c11–0341c14(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P04-U06",
+      "order": 6,
+      "claim_precise_zh": "法相關思念的描述不同。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:2.4",
+          "source_segment_ids": [
+            "an3.101:2.4"
+          ],
+          "comparison_hash_sha256": "79a1260bb168deae64c48a20c0256c941ca27931d16f867a389b4a0c0c3acebb",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "之後只剩與法相關的念頭。",
+          "relation": "PARTIAL",
+          "support": "法相關思念的描述不同。",
+          "negative_or_missing": "巴利只說剩下，漢譯明說除滅；不以漢補巴利。"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c14–0341c16(exclusive)",
+          "source_segment_ids": [
+            "0341c14",
+            "0341c16"
+          ],
+          "comparison_hash_sha256": "fd3fe767cd2bb52b8e886205bad4cbdda2d76c66128deb69d5460467876607bb",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "連善法的念頭也要思惟去除，使心清淨。",
+          "relation": "PARTIAL",
+          "support": "法相關思念的描述不同。",
+          "negative_or_missing": "巴利只說剩下，漢譯明說除滅；不以漢補巴利。"
+        }
+      ],
+      "common_scope": null,
+      "variants": "巴利只說剩下，漢譯明說除滅；不以漢補巴利。",
+      "independence_evidence": "差異/證據不足保留研究層。",
+      "scope_status": "PENDING",
+      "scope_reason": "未證明此處可共同合成，保留待查。",
+      "reader_zh": null,
+      "translation_notes": "PENDING，不能據此主張一律停止思考善法。",
+      "source_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:2.4",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.101_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c14–0341c16(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P04-U07",
+      "order": 7,
+      "claim_precise_zh": "仰賴刻意維持的定尚未安穩、精妙。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:2.5",
+          "source_segment_ids": [
+            "an3.101:2.5"
+          ],
+          "comparison_hash_sha256": "8e54e3caa7814da4c2209f04cdeae941639a7806229f595aabfdc634ec86eeef",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "這樣的專注尚不寧靜、不精妙、未由止息得來、未達心專一，需要刻意壓制維持。",
+          "relation": "SUBSTANTIAL",
+          "support": "仰賴刻意維持的定尚未安穩、精妙。",
+          "negative_or_missing": "池水堤岸譬喻、漢譯盡漏語句及巴利詳細定義不全部共有。"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c16–0341c21(exclusive)",
+          "source_segment_ids": [
+            "0341c16",
+            "0341c21"
+          ],
+          "comparison_hash_sha256": "ebc457def7b68d6ebb7afbc9ef7780d69fa5b7df4c0ef159730fb5b53e6db8fa",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "定由有行支撐，像池水受岸圍住，未得到寂靜精妙與息樂、盡漏。",
+          "relation": "SUBSTANTIAL",
+          "support": "仰賴刻意維持的定尚未安穩、精妙。",
+          "negative_or_missing": "池水堤岸譬喻、漢譯盡漏語句及巴利詳細定義不全部共有。"
+        }
+      ],
+      "common_scope": "仰賴刻意維持的定尚未安穩、精妙。",
+      "variants": "池水堤岸譬喻、漢譯盡漏語句及巴利詳細定義不全部共有。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "剛開始，即使心已經能專注，還得費力維持；這時心並沒有真正安靜，也還不夠穩定。",
+      "translation_notes": "不解為強制停止想法；只保留有行所持/刻意維持的共同。",
+      "source_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:2.5",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.101_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c16–0341c21(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P04-U08",
+      "order": 8,
+      "claim_precise_zh": "心可自然安住，寂靜、專一，不靠勉強維持。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:2.6,an3.101:2.7",
+          "source_segment_ids": [
+            "an3.101:2.6",
+            "an3.101:2.7"
+          ],
+          "comparison_hash_sha256": "7776c1ff1e20ff9062963f040ddb7e56211d8878c3edc1b4b7dce9aed1a1b923",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "有時心在內部安住、沉靜、專一、集中；這樣的定寂靜精妙，由止息而得，不靠刻意壓制。",
+          "relation": "SUBSTANTIAL",
+          "support": "心可自然安住，寂靜、專一，不靠勉強維持。",
+          "negative_or_missing": "金匠比喻位置不同；漢譯提盡漏，巴利在後文列最後願求，不把即刻盡漏作共有。"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c20–0341c25(exclusive)",
+          "source_segment_ids": [
+            "0341c20",
+            "0341c25"
+          ],
+          "comparison_hash_sha256": "e74e8e3789b79097aa3ba269d568b0b7461918afd9b18573a1db9cee6e13f56b",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "再進一步得定，不靠有行支撐，寂靜精妙、息樂、一心一意。",
+          "relation": "SUBSTANTIAL",
+          "support": "心可自然安住，寂靜、專一，不靠勉強維持。",
+          "negative_or_missing": "金匠比喻位置不同；漢譯提盡漏，巴利在後文列最後願求，不把即刻盡漏作共有。"
+        }
+      ],
+      "common_scope": "心可自然安住，寂靜、專一，不靠勉強維持。",
+      "variants": "金匠比喻位置不同；漢譯提盡漏，巴利在後文列最後願求，不把即刻盡漏作共有。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "到了後來，心能安靜下來，安住而專一，不再需要勉強壓著它。這時的專注，就像已經煉得柔軟、可加工的金子。",
+      "translation_notes": "saṅkhāra此處按維持定的刻意作用，非泛指所有行。",
+      "source_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:2.6,an3.101:2.7",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.101_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c20–0341c25(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P04-U09",
+      "order": 9,
+      "claim_precise_zh": "安定心可用於欲求親自證知的事項。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:2.8",
+          "source_segment_ids": [
+            "an3.101:2.8"
+          ],
+          "comparison_hash_sha256": "e2cb126965b7a18f3cd9b2af64afd5eaf68187d591afd6338429e72288344019",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "心若轉向應由直接知識親證之法，在相應條件具足時能親自作證。",
+          "relation": "SUBSTANTIAL",
+          "support": "安定心可用於欲求親自證知的事項。",
+          "negative_or_missing": "漢譯具體禪級與巴利條件句非一一等值；條件句巴利明列，漢譯以定的狀態為前提。"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c24–0342a02(exclusive)",
+          "source_segment_ids": [
+            "0341c24",
+            "0342a02"
+          ],
+          "comparison_hash_sha256": "7e721dbbad0c73ab44ce83b75a05ef0981cf9404bc3d524d7d158324925b005a",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "離覺觀乃至二、三、四禪，清淨柔軟不動；在諸入處，欲求作證皆能得證。",
+          "relation": "SUBSTANTIAL",
+          "support": "安定心可用於欲求親自證知的事項。",
+          "negative_or_missing": "漢譯具體禪級與巴利條件句非一一等值；條件句巴利明列，漢譯以定的狀態為前提。"
+        }
+      ],
+      "common_scope": "安定心可用於欲求親自證知的事項。",
+      "variants": "漢譯具體禪級與巴利條件句非一一等值；條件句巴利明列，漢譯以定的狀態為前提。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "經文把進一步修成的心比作可隨用途加工的金料：在具備相應條件時，能把心用於所要親自證知的事。",
+      "translation_notes": "宗教性成就不是科學證明；不承諾人人可實現任何願望。",
+      "source_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:2.8",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.101_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1246",
+          "locator": "T02.0341c24–0342a02(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P04-U10",
+      "order": 10,
+      "claim_precise_zh": "六種特殊知識/能力詳列只見此次巴利對讀。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:3.1,an3.101:3.2,an3.101:4.1,an3.101:4.2,an3.101:5.1,an3.101:5.2,an3.101:5.3,an3.101:5.4,an3.101:5.5,an3.101:5.6,an3.101:5.7,an3.101:5.8,an3.101:5.9,an3.101:5.10,an3.101:5.11,an3.101:5.12,an3.101:5.13,an3.101:5.14,an3.101:5.15,an3.101:5.16,an3.101:5.17,an3.101:5.18,an3.101:6.1,an3.101:6.2,an3.101:7.1,an3.101:7.2,an3.101:8.1,an3.101:8.2",
+          "source_segment_ids": [
+            "an3.101:3.1",
+            "an3.101:3.2",
+            "an3.101:4.1",
+            "an3.101:4.2",
+            "an3.101:5.1",
+            "an3.101:5.2",
+            "an3.101:5.3",
+            "an3.101:5.4",
+            "an3.101:5.5",
+            "an3.101:5.6",
+            "an3.101:5.7",
+            "an3.101:5.8",
+            "an3.101:5.9",
+            "an3.101:5.10",
+            "an3.101:5.11",
+            "an3.101:5.12",
+            "an3.101:5.13",
+            "an3.101:5.14",
+            "an3.101:5.15",
+            "an3.101:5.16",
+            "an3.101:5.17",
+            "an3.101:5.18",
+            "an3.101:6.1",
+            "an3.101:6.2",
+            "an3.101:7.1",
+            "an3.101:7.2",
+            "an3.101:8.1",
+            "an3.101:8.2"
+          ],
+          "comparison_hash_sha256": "0ab55e46c66317adbbbd5bad060e6ab4dcdd031476820903be2b91b61c0d856d",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "巴利逐項敘述神變、特殊聽覺、知他心、憶前生、見眾生生死及業的去向、滅漏解脫，均以相應條件具足為限制。",
+          "relation": "PARTIAL",
+          "support": "六種特殊知識/能力詳列只見此次巴利對讀。",
+          "negative_or_missing": "漢譯本經結尾只有欲求作證概述，未逐項列六者；不能以相近語彙補成共同清單。"
+        }
+      ],
+      "common_scope": null,
+      "variants": "漢譯本經結尾只有欲求作證概述，未逐項列六者；不能以相近語彙補成共同清單。",
+      "independence_evidence": "差異/證據不足保留研究層。",
+      "scope_status": "PENDING",
+      "scope_reason": "未證明此處可共同合成，保留待查。",
+      "reader_zh": null,
+      "translation_notes": "PENDING；不展開、非客觀事實證明。",
+      "source_links": [
+        {
+          "witness_id": "AN3.101",
+          "locator": "an3.101:3.1,an3.101:3.2,an3.101:4.1,an3.101:4.2,an3.101:5.1,an3.101:5.2,an3.101:5.3,an3.101:5.4,an3.101:5.5,an3.101:5.6,an3.101:5.7,an3.101:5.8,an3.101:5.9,an3.101:5.10,an3.101:5.11,an3.101:5.12,an3.101:5.13,an3.101:5.14,an3.101:5.15,an3.101:5.16,an3.101:5.17,an3.101:5.18,an3.101:6.1,an3.101:6.2,an3.101:7.1,an3.101:7.2,an3.101:8.1,an3.101:8.2",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.101_root-pli-ms.json"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    }
+  ],
+  "story_structure": {
+    "speaker": "佛陀向比丘說",
+    "sequence": [
+      "U01–U02 淘洗冶煉",
+      "U03–U06 粗細心念",
+      "U07–U08 定的轉變",
+      "U09 可親證",
+      "U10 巴利詳列、隔離"
+    ],
+    "pali_order": "1.1–1.12 → 2.1–2.8 → 3.1–8.2",
+    "chinese_order": "341b25–341c07 → 341c08–16 → 341c16–29 → 342a01–02；漢譯有場景及結尾，巴利無相應。",
+    "exclusive_scene": "王舍城金師住處、聽眾歡喜奉行；只在漢譯，未入候選。"
+  },
+  "repetition_mapping": [
+    {
+      "source": "an3.101",
+      "status": "NO_EDITORIAL_EXPANSION",
+      "note": "六種能力段各原文已有，不以漢譯概述擴寫；不將重複結語省略當漢譯原句。"
+    }
+  ],
+  "reviews": [],
+  "coverage": {
+    "pali_body_segments": 48,
+    "pali_body_segments_covered": 48,
+    "paratext_separate": "0.* 與經末編號/品偈非共同正文",
+    "chinese_body_extent": "T02.0341b25–0342a02；起首/末尾已讀，分句可能跨行；Q須確認行交界及語義完整性。"
+  }
+}

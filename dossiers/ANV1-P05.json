@@ -1,0 +1,624 @@
+{
+  "schema": 1,
+  "group_id": "ANV1-P05",
+  "book_ids": [
+    "PDF-AN3.102"
+  ],
+  "title_editorial_zh": "修心也需要懂得調整，就像金匠掌握火候",
+  "canonical_mappings": [
+    {
+      "book_id": "PDF-AN3.102",
+      "pdf_start": 263,
+      "pdf_end": 264,
+      "vagga": "Loṇakapallavagga（鹽塊品）",
+      "within_vagga_number": 11,
+      "pts_locator": "AN i 256–258",
+      "root_ids": [
+        "an3.102",
+        "sa1247"
+      ],
+      "division": "原書獨立編號，與SC現行獨立UID同首尾；原書提示PTS分合差異，尚未直接讀取PTS紙本/校本。",
+      "mapping_basis": "持有人Library檔案 version 1 實際讀取PDF頁面文字，第260–264頁依前後經標題及正文首尾確認。檔案大小2267451與manifest一致；原始bytes materialize受限，未重算PDF SHA-256，非宣稱版面/PTS校本完全複核。",
+      "incipit_anchor": "an3.102:1.1",
+      "ending_anchor": "an3.102:4.6"
+    }
+  ],
+  "search_log": [
+    {
+      "date": "2026-12-06",
+      "database": "SuttaCentral bilara-data",
+      "query": "root/pli/ms/sutta/an/an3/an3.102_root-pli-ms.json",
+      "result": "實讀固定JSON完整經文",
+      "access": "FULLTEXT_CHECKED",
+      "next_step": "Ee/Ce/Se/Be異讀待查"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "CBETA xml-p5",
+      "query": "T02 no.99 0342a03–0342a21",
+      "result": "實讀固定XML正文；舊歷史commit無法取得，改用master固定SHA",
+      "access": "FULLTEXT_CHECKED",
+      "next_step": "SAT與其他版本待交叉校"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "持有人Library",
+      "query": "原書PDF p263–264",
+      "result": "索引頁面原文已讀；raw bytes materialize未授權",
+      "access": "PAGE_TEXT_CHECKED_RAW_BYTES_BLOCKED",
+      "next_step": "重算原書SHA與版面圖像核對"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "網路平行文本",
+      "query": "雜阿含 1247 金師 CBETA",
+      "result": "可定位漢譯；其他網頁只作尋址，不使用其現代譯解。",
+      "access": "DISCOVERY_ONLY",
+      "next_step": "Gāndhārī、梵、藏、各律、其他版本與反證通道尚未完成"
+    }
+  ],
+  "existing_r9_refs": [],
+  "rights": "公開Git只存原典指標、來源hash、獨立生成白話。無原書現代譯文、腳註或全文原典快照。",
+  "work_status": {
+    "research": "ALIGNING",
+    "translation": "DRAFT",
+    "review": "NEEDS_INDEPENDENT_REVIEW",
+    "publication": "RESEARCH_ONLY_NO_RELEASE",
+    "search_channels_complete": false
+  },
+  "witnesses": [
+    {
+      "witness_id": "AN3.102",
+      "source_kind": "SUTTA",
+      "title": "Nimittasutta",
+      "canonical_id": "an3.102",
+      "language": "pli",
+      "collection": "Aṅguttara Nikāya, Loṇakapallavagga",
+      "edition": "SuttaCentral Mahāsaṅgīti root",
+      "publisher_or_repo": "suttacentral/bilara-data",
+      "version_commit_or_edition": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "blob_or_hash": "28132bfd7c2b3509e7e7f2dd42f68d2a272783ae",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.102_root-pli-ms.json",
+      "locator_start": "an3.102:1.1",
+      "locator_end": "an3.102:4.6",
+      "transmission_key": "theravada-pali",
+      "transmission_basis": "巴利尼柯耶上座部傳承；不是漢譯的現代譯本。共同祖源不明，非獨立目擊。",
+      "independence_status": "CONFIRMED",
+      "access": "FULLTEXT_CHECKED",
+      "extent": "讀回固定JSON含經首、正文、尾段與品末標記。",
+      "rights": "REFERENCE_ONLY：僅保存定位、雜湊和自譯，不再散布電子原典或現代譯文。",
+      "source_retrieved_at": "2026-12-06",
+      "quote_mode": "REFERENCE_ONLY",
+      "normalization": "各段依JSON鍵次序直接串接原字串，保留空格，UTF-8 SHA-256；不展開省略。",
+      "source_segment_ids": [
+        "an3.102:0.1",
+        "an3.102:0.2",
+        "an3.102:0.3",
+        "an3.102:1.1",
+        "an3.102:1.2",
+        "an3.102:1.3",
+        "an3.102:1.4",
+        "an3.102:1.5",
+        "an3.102:1.6",
+        "an3.102:2.1",
+        "an3.102:2.2",
+        "an3.102:2.3",
+        "an3.102:2.4",
+        "an3.102:2.5",
+        "an3.102:2.6",
+        "an3.102:3.1",
+        "an3.102:3.2",
+        "an3.102:3.3",
+        "an3.102:3.4",
+        "an3.102:3.5",
+        "an3.102:3.6",
+        "an3.102:3.7",
+        "an3.102:4.1",
+        "an3.102:4.2",
+        "an3.102:4.3",
+        "an3.102:4.4",
+        "an3.102:4.5",
+        "an3.102:4.6",
+        "an3.102:4.7",
+        "an3.102:4.8",
+        "an3.102:5.0",
+        "an3.102:5.1",
+        "an3.102:5.2",
+        "an3.102:5.3",
+        "an3.102:5.4",
+        "an3.102:5.5"
+      ]
+    },
+    {
+      "witness_id": "SA1247",
+      "source_kind": "SUTTA",
+      "title": "雜阿含第1247經",
+      "canonical_id": "sa1247",
+      "language": "lzh",
+      "collection": "雜阿含經 卷47 T02 no.99",
+      "edition": "CBETA xml-p5 Taishō 正文",
+      "publisher_or_repo": "cbeta-git/xml-p5",
+      "version_commit_or_edition": "1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70",
+      "blob_or_hash": "e1696cfedb4a60109965403c6cbe0ef8b7eafbdd",
+      "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml",
+      "locator_start": "T02.0342a03",
+      "locator_end": "T02.0342a21",
+      "transmission_key": "sarvastivada-related",
+      "transmission_basis": "漢譯雜阿含通常歸說一切有部系傳承；與巴利上座部不同，譯出年代不是原文形成日期。部派內精確分支未定。",
+      "independence_status": "CONFIRMED",
+      "access": "FULLTEXT_CHECKED",
+      "extent": "固定XML從經首到經末，下一經起始為排他界；讀正文，不取校注與現代說明。",
+      "rights": "REFERENCE_ONLY：只存定位、雜湊與新自譯，不複製XML或校注。",
+      "source_retrieved_at": "2026-12-06",
+      "quote_mode": "REFERENCE_ONLY",
+      "normalization": "由起始lb至排他終止lb，刪除note、cb:mulu、head及XML標籤與換行，不改正文文字或標點；UTF-8 SHA-256。行可能跨句，語義支持以段落自譯界定。",
+      "source_segment_ids": [
+        "0342a03",
+        "0342a22"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ANV1-P05-U01",
+      "order": 1,
+      "claim_precise_zh": "出家修心者應適時注意安定、振作、平衡三方面。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:1.1,an3.102:1.2",
+          "source_segment_ids": [
+            "an3.102:1.1",
+            "an3.102:1.2"
+          ],
+          "comparison_hash_sha256": "3eb692c9b94db0e19a9519748e8b2118be5bc0594209519a1df13f8ce0d031fd",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "修習更高層次心的出家人要不時留意三種面向：專注、提振、平衡。",
+          "relation": "SUBSTANTIAL",
+          "support": "出家修心者應適時注意安定、振作、平衡三方面。",
+          "negative_or_missing": "samādhi與止相、paggaha與舉相、upekkhā與捨相依本經功能對應。"
+        },
+        {
+          "witness_id": "SA1247",
+          "locator": "T02.0342a04–0342a07(exclusive)",
+          "source_segment_ids": [
+            "0342a04",
+            "0342a07"
+          ],
+          "comparison_hash_sha256": "3cc1c51e67d666cb7bfff65665a0d414ab6f326373ce88ed936e8ce226bd5581",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "應專心用功，隨時思惟止相、舉相、捨相。",
+          "relation": "SUBSTANTIAL",
+          "support": "出家修心者應適時注意安定、振作、平衡三方面。",
+          "negative_or_missing": "samādhi與止相、paggaha與舉相、upekkhā與捨相依本經功能對應。"
+        }
+      ],
+      "common_scope": "出家修心者應適時注意安定、振作、平衡三方面。",
+      "variants": "samādhi與止相、paggaha與舉相、upekkhā與捨相依本經功能對應。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "佛陀對出家修行的人說：在練習把心修好的過程中，要懂得適時讓心安定、適時提振精神，也要適時讓心保持平衡。",
+      "translation_notes": "nimitta依這段的功能譯成所留意的面向，不引入後代禪相理論。",
+      "source_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:1.1,an3.102:1.2",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.102_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1247",
+          "locator": "T02.0342a04–0342a07(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P05-U02",
+      "order": 2,
+      "claim_precise_zh": "只用一種方式各有弊端：低沉、躁動、不利於定與滅漏。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:1.3,an3.102:1.4,an3.102:1.5",
+          "source_segment_ids": [
+            "an3.102:1.3",
+            "an3.102:1.4",
+            "an3.102:1.5"
+          ],
+          "comparison_hash_sha256": "a13c7447ec50b594844ca7f3883cb1629df170be7b798c9d86fc5dd2a5716d97",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "一味注意專注可能趨向懈怠；一味提振可能趨向躁動；一味平衡可能無法適當集中，以滅除諸漏。",
+          "relation": "SUBSTANTIAL",
+          "support": "只用一種方式各有弊端：低沉、躁動、不利於定與滅漏。",
+          "negative_or_missing": "巴利明列可能性；漢譯語氣直接。共同候選保留較不絕對的模態；不把捨解作放任或冷漠。"
+        },
+        {
+          "witness_id": "SA1247",
+          "locator": "T02.0342a06–0342a10(exclusive)",
+          "source_segment_ids": [
+            "0342a06",
+            "0342a10"
+          ],
+          "comparison_hash_sha256": "3f7ec7f474b3b2450c5c4bc19590d242a24f0a2d920a60fe692f7e69ddf38a21",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "一味思惟止相，心下劣；一味舉相，掉亂；一味捨相，不能正定、盡諸有漏。",
+          "relation": "SUBSTANTIAL",
+          "support": "只用一種方式各有弊端：低沉、躁動、不利於定與滅漏。",
+          "negative_or_missing": "巴利明列可能性；漢譯語氣直接。共同候選保留較不絕對的模態；不把捨解作放任或冷漠。"
+        }
+      ],
+      "common_scope": "只用一種方式各有弊端：低沉、躁動、不利於定與滅漏。",
+      "variants": "巴利明列可能性；漢譯語氣直接。共同候選保留較不絕對的模態；不把捨解作放任或冷漠。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "如果一味只讓心安定，心可能變得低沉、失去活力。如果只是不斷提振精神，心可能變得躁動不安。如果只讓心保持平衡，也可能無法達到足以徹底去除內心煩惱的專注。",
+      "translation_notes": "āsava／有漏此處暫譯持續造成束縛的內心煩惱；非所有情緒。",
+      "source_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:1.3,an3.102:1.4,an3.102:1.5",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.102_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1247",
+          "locator": "T02.0342a06–0342a10(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P05-U03",
+      "order": 3,
+      "claim_precise_zh": "適時調整三面向，心適當安定以滅漏。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:1.6",
+          "source_segment_ids": [
+            "an3.102:1.6"
+          ],
+          "comparison_hash_sha256": "d67784d339dab07782cb62b3cc91d94a3eedb930920c29140ac387814181bde0",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "適時注意三面向，心柔軟、可用、明亮、不易破壞，適當集中以滅漏。",
+          "relation": "SUBSTANTIAL",
+          "support": "適時調整三面向，心適當安定以滅漏。",
+          "negative_or_missing": "巴利柔軟明亮等心的形容詞此處漢譯未列；不強填。漢譯說盡漏、巴利目的語。"
+        },
+        {
+          "witness_id": "SA1247",
+          "locator": "T02.0342a10–0342a12(exclusive)",
+          "source_segment_ids": [
+            "0342a10",
+            "0342a12"
+          ],
+          "comparison_hash_sha256": "c8979e0f2d26cb9e7d5b6d717f6f78c0f8763b528f246170e78832ad0e1edae1",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "隨時思惟三相，心得正定，盡諸有漏。",
+          "relation": "SUBSTANTIAL",
+          "support": "適時調整三面向，心適當安定以滅漏。",
+          "negative_or_missing": "巴利柔軟明亮等心的形容詞此處漢譯未列；不強填。漢譯說盡漏、巴利目的語。"
+        }
+      ],
+      "common_scope": "適時調整三面向，心適當安定以滅漏。",
+      "variants": "巴利柔軟明亮等心的形容詞此處漢譯未列；不強填。漢譯說盡漏、巴利目的語。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "適時運用這三種方式，心就能好好安定下來，朝著徹底去除煩惱的方向修習。",
+      "translation_notes": "保留終點方向，不宣稱單次練習必然滅漏。",
+      "source_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:1.6",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.102_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1247",
+          "locator": "T02.0342a10–0342a12(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P05-U04",
+      "order": 4,
+      "claim_precise_zh": "金匠加熱金料，適時鼓風、灑水、暫不操作。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:2.1",
+          "source_segment_ids": [
+            "an3.102:2.1"
+          ],
+          "comparison_hash_sha256": "176a7ceced380f051352d88d605975d1f093a3429cc4b175d43c065dba5dc333",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "金匠或徒弟裝爐、點火，以鉗取金投入爐口，適時吹火、灑水、觀察。",
+          "relation": "SUBSTANTIAL",
+          "support": "金匠加熱金料，適時鼓風、灑水、暫不操作。",
+          "negative_or_missing": "巴利有建爐、點火、鉗子，漢譯無；漢譯說俱捨，巴利說旁觀。"
+        },
+        {
+          "witness_id": "SA1247",
+          "locator": "T02.0342a11–0342a14(exclusive)",
+          "source_segment_ids": [
+            "0342a11",
+            "0342a14"
+          ],
+          "comparison_hash_sha256": "48ed2efceb9346dfb8040add051540d28632281253a8accaef57971387257586",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "熟練金匠或徒弟把生金置爐增火，適時扇風箱、灑水、兩者皆停止。",
+          "relation": "SUBSTANTIAL",
+          "support": "金匠加熱金料，適時鼓風、灑水、暫不操作。",
+          "negative_or_missing": "巴利有建爐、點火、鉗子，漢譯無；漢譯說俱捨，巴利說旁觀。"
+        }
+      ],
+      "common_scope": "金匠加熱金料，適時鼓風、灑水、暫不操作。",
+      "variants": "巴利有建爐、點火、鉗子，漢譯無；漢譯說俱捨，巴利說旁觀。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "就像熟練的金匠或學徒煉金，把金料放進爐子裡加熱。有時用風箱把火吹旺，有時灑水降溫，有時兩種動作都先停下來。",
+      "translation_notes": "風箱/灑水降溫按譬喻；不是現代實際冶金指令。",
+      "source_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:2.1",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.102_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1247",
+          "locator": "T02.0342a11–0342a14(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P05-U05",
+      "order": 5,
+      "claim_precise_zh": "只鼓風會燒壞，只灑水會冷卻/變硬，只旁觀煉不成。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:2.2,an3.102:2.3,an3.102:2.4",
+          "source_segment_ids": [
+            "an3.102:2.2",
+            "an3.102:2.3",
+            "an3.102:2.4"
+          ],
+          "comparison_hash_sha256": "d869a5059a896878e9bd9f04b9b7d35443aaef723eeb53fdc120591f64b46132",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "只吹火可能燒掉金，只灑水可能令金冷卻，只旁觀可能不達適當成熟。",
+          "relation": "SUBSTANTIAL",
+          "support": "只鼓風會燒壞，只灑水會冷卻/變硬，只旁觀煉不成。",
+          "negative_or_missing": "冷卻／堅硬為兩本表述；「無法繼續煉」是本句語境下的結果，不補特定溫度。"
+        },
+        {
+          "witness_id": "SA1247",
+          "locator": "T02.0342a13–0342a17(exclusive)",
+          "source_segment_ids": [
+            "0342a13",
+            "0342a17"
+          ],
+          "comparison_hash_sha256": "7678542c54db02144d4b6446bc7ae8aa29b63b4e6ae7802a2e9764212987d784",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "只鼓風金會焦盡，只灑水金變堅硬，只兩捨金不熟而無用。",
+          "relation": "SUBSTANTIAL",
+          "support": "只鼓風會燒壞，只灑水會冷卻/變硬，只旁觀煉不成。",
+          "negative_or_missing": "冷卻／堅硬為兩本表述；「無法繼續煉」是本句語境下的結果，不補特定溫度。"
+        }
+      ],
+      "common_scope": "只鼓風會燒壞，只灑水會冷卻/變硬，只旁觀煉不成。",
+      "variants": "冷卻／堅硬為兩本表述；「無法繼續煉」是本句語境下的結果，不補特定溫度。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "如果一直把火吹旺，金料可能被燒壞；如果一味灑水，金料可能冷下來，無法繼續煉；如果始終不去調整，金料也煉不好，不能拿來使用。",
+      "translation_notes": "保留三個不同條件和結果。",
+      "source_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:2.2,an3.102:2.3,an3.102:2.4",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.102_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1247",
+          "locator": "T02.0342a13–0342a17(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P05-U06",
+      "order": 6,
+      "claim_precise_zh": "適時交替處理，使金料適於加工。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:2.5,an3.102:2.6",
+          "source_segment_ids": [
+            "an3.102:2.5",
+            "an3.102:2.6"
+          ],
+          "comparison_hash_sha256": "8109d410ac43891fc72b984bccf932013672482adec0cd86760cdbe15da77cdd",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "適時吹火、灑水、旁觀，金柔軟可加工、明亮而不脆，可作多種飾物。",
+          "relation": "SUBSTANTIAL",
+          "support": "適時交替處理，使金料適於加工。",
+          "negative_or_missing": "飾物明細與性質清單巴利特有於此經；不列為漢譯共有。"
+        },
+        {
+          "witness_id": "SA1247",
+          "locator": "T02.0342a16–0342a19(exclusive)",
+          "source_segment_ids": [
+            "0342a16",
+            "0342a19"
+          ],
+          "comparison_hash_sha256": "c62bdb0c05b0d4bb58d90f95b6310892db3b539ca50274c71b3e6a32a9c2a329",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "適時鼓風、灑水、兩者皆放下，金料得到合適調整，可依用途使用。",
+          "relation": "SUBSTANTIAL",
+          "support": "適時交替處理，使金料適於加工。",
+          "negative_or_missing": "飾物明細與性質清單巴利特有於此經；不列為漢譯共有。"
+        }
+      ],
+      "common_scope": "適時交替處理，使金料適於加工。",
+      "variants": "飾物明細與性質清單巴利特有於此經；不列為漢譯共有。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "所以金匠要掌握時機，該鼓風就鼓風，該灑水就灑水，該停手觀察就停手。這樣煉出的金料，才適合拿來做所需要的東西。",
+      "translation_notes": "「掌握時機」對應kālena kālaṁ及隨時。",
+      "source_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:2.5,an3.102:2.6",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.102_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1247",
+          "locator": "T02.0342a16–0342a19(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P05-U07",
+      "order": 7,
+      "claim_precise_zh": "譬喻回扣：三方面適時運用，指向定及滅漏。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:3.1,an3.102:3.2,an3.102:3.3,an3.102:3.4,an3.102:3.5,an3.102:3.6",
+          "source_segment_ids": [
+            "an3.102:3.1",
+            "an3.102:3.2",
+            "an3.102:3.3",
+            "an3.102:3.4",
+            "an3.102:3.5",
+            "an3.102:3.6"
+          ],
+          "comparison_hash_sha256": "a35c9380b53061ea1680c111d781518d01763fb8c1f935ab9161b75651899b4c",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "重述三面向、偏用的三種問題及適時運用所得的適當定。",
+          "relation": "SUBSTANTIAL",
+          "support": "譬喻回扣：三方面適時運用，指向定及滅漏。",
+          "negative_or_missing": "巴利重述整個條件式，漢譯簡短回扣；候選重述共通指令而不假稱漢譯逐字重複。"
+        },
+        {
+          "witness_id": "SA1247",
+          "locator": "T02.0342a18–0342a21(exclusive)",
+          "source_segment_ids": [
+            "0342a18",
+            "0342a21"
+          ],
+          "comparison_hash_sha256": "37e9ff8c1b8b3bb1dae432ba9a86ac1014b118af1a94ce71e1ca1403e75cd621",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "出家人專心用功，時時留意三相，直到漏盡。",
+          "relation": "SUBSTANTIAL",
+          "support": "譬喻回扣：三方面適時運用，指向定及滅漏。",
+          "negative_or_missing": "巴利重述整個條件式，漢譯簡短回扣；候選重述共通指令而不假稱漢譯逐字重複。"
+        }
+      ],
+      "common_scope": "譬喻回扣：三方面適時運用，指向定及滅漏。",
+      "variants": "巴利重述整個條件式，漢譯簡短回扣；候選重述共通指令而不假稱漢譯逐字重複。",
+      "independence_evidence": "不同傳承正文相應；不證明歷史逐字原話。",
+      "scope_status": "CORE",
+      "scope_reason": "兩條已實讀相應古經正文支持此限定共同命題；候選，未獨立審查。",
+      "reader_zh": "修心也是如此。持續練習，依當時的狀況調整：讓心安定、把精神提振起來，或讓心保持平衡，朝著徹底去除煩惱的方向前進。",
+      "translation_notes": "前文U02保留三項條件；此處為明示共通回扣，非逐字展開。",
+      "source_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:3.1,an3.102:3.2,an3.102:3.3,an3.102:3.4,an3.102:3.5,an3.102:3.6",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.102_root-pli-ms.json"
+        },
+        {
+          "witness_id": "SA1247",
+          "locator": "T02.0342a18–0342a21(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0099.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P05-U08",
+      "order": 8,
+      "claim_precise_zh": "巴利另有直接證知及六種能力省略模板。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:3.7,an3.102:4.1,an3.102:4.2,an3.102:4.3,an3.102:4.4,an3.102:4.5,an3.102:4.6",
+          "source_segment_ids": [
+            "an3.102:3.7",
+            "an3.102:4.1",
+            "an3.102:4.2",
+            "an3.102:4.3",
+            "an3.102:4.4",
+            "an3.102:4.5",
+            "an3.102:4.6"
+          ],
+          "comparison_hash_sha256": "4fada398d49f275adea374f01432c4417f6523ac1813584882e76b884f41f2b9",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "巴利說心轉向應親證的法，具條件可作證；接六種特殊知識的省略標記及滅漏解脫句。",
+          "relation": "PARTIAL",
+          "support": "巴利另有直接證知及六種能力省略模板。",
+          "negative_or_missing": "漢譯本經結尾只回到三相及漏盡，沒有對應能力詳列；原文已有…pe…與展開提示。"
+        }
+      ],
+      "common_scope": null,
+      "variants": "漢譯本經結尾只回到三相及漏盡，沒有對應能力詳列；原文已有…pe…與展開提示。",
+      "independence_evidence": "差異/證據不足保留研究層。",
+      "scope_status": "PENDING",
+      "scope_reason": "未證明此處可共同合成，保留待查。",
+      "reader_zh": null,
+      "translation_notes": "不自行展開六項，不作超自然事實主張。",
+      "source_links": [
+        {
+          "witness_id": "AN3.102",
+          "locator": "an3.102:3.7,an3.102:4.1,an3.102:4.2,an3.102:4.3,an3.102:4.4,an3.102:4.5,an3.102:4.6",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.102_root-pli-ms.json"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    }
+  ],
+  "story_structure": {
+    "speaker": "佛陀向比丘說",
+    "sequence": [
+      "U01–U03 三面向及偏用風險",
+      "U04–U06 煉金譬喻",
+      "U07 回扣",
+      "U08 巴利獨有後段"
+    ],
+    "pali_order": "1.1–1.6 → 2.1–2.6 → 3.1–3.7 → 4.1–4.6",
+    "chinese_order": "342a03–04 場景 → 342a04–11 三相 → 342a11–18 煉金 → 342a18–21 回扣及經末",
+    "exclusive_scene": "漢譯王舍城迦蘭陀竹園及歡喜奉行結尾未寫入共同候選。"
+  },
+  "repetition_mapping": [
+    {
+      "source": "an3.102:1.1–1.6 / 3.1–3.6",
+      "status": "REPEATED_IN_SOURCE",
+      "note": "巴利開頭和譬喻後重複；漢譯結尾簡述。候選U07回扣，不冒稱逐字全文。"
+    },
+    {
+      "source": "an3.102:4.1–4.6",
+      "status": "SOURCE_ELLIPSIS_NOT_EXPANDED",
+      "note": "…pe…、cha abhiññā vitthāretabbā及4.3/4.4空鍵保留定位，沒有展開；不進主線。"
+    }
+  ],
+  "reviews": [],
+  "coverage": {
+    "pali_body_segments": 25,
+    "pali_body_segments_covered": 25,
+    "paratext_separate": "0.* 與經末編號/品偈非共同正文",
+    "chinese_body_extent": "T02.0342a03–0342a21；起首/末尾已讀，分句可能跨行；Q須確認行交界及語義完整性。"
+  }
+}
