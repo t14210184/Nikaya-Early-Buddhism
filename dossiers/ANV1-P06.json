@@ -1,0 +1,1726 @@
+{
+  "schema": 1,
+  "group_id": "ANV1-P06",
+  "book_ids": [
+    "PDF-AN3.36"
+  ],
+  "title_editorial_zh": "看見老、病、死，不要再把善行往後拖",
+  "canonical_mappings": [
+    {
+      "book_id": "PDF-AN3.36",
+      "pdf_start": 170,
+      "pdf_end": 173,
+      "vagga": "Devadūtavagga",
+      "within_vagga_number": 6,
+      "pts_locator": "AN i 138–142",
+      "root_ids": [
+        "an3.36",
+        "ma64",
+        "ea32.4",
+        "t43"
+      ],
+      "division": "原書與SC UID首尾相應；PTS頁界由原書標記暫定，未讀實體PTS版。",
+      "mapping_basis": "持有人Library version 1 實讀PDF p170–173經首、末及下一經標題；原始bytes不可materialize，未重算SHA。",
+      "incipit_anchor": "an3.36:1.1",
+      "ending_anchor": "an3.36:22.4"
+    }
+  ],
+  "search_log": [
+    {
+      "date": "2026-12-06",
+      "database": "suttacentral/bilara-data",
+      "query": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json",
+      "result": "固定版本古經正文實讀；原文只存指標及hash",
+      "access": "FULLTEXT_CHECKED",
+      "next_step": "其他校本、梵藏犍陀羅、律、反證通道待查"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "cbeta-git/xml-p5",
+      "query": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml",
+      "result": "固定版本古經正文實讀；原文只存指標及hash",
+      "access": "FULLTEXT_CHECKED",
+      "next_step": "其他校本、梵藏犍陀羅、律、反證通道待查"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "cbeta-git/xml-p5",
+      "query": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml",
+      "result": "固定版本古經正文實讀；原文只存指標及hash",
+      "access": "FULLTEXT_CHECKED",
+      "next_step": "其他校本、梵藏犍陀羅、律、反證通道待查"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "cbeta-git/xml-p5",
+      "query": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0043.xml",
+      "result": "固定版本古經正文實讀；原文只存指標及hash",
+      "access": "FULLTEXT_CHECKED",
+      "next_step": "其他校本、梵藏犍陀羅、律、反證通道待查"
+    },
+    {
+      "date": "2026-12-06",
+      "database": "持有人Library",
+      "query": "p170–173",
+      "result": "原書頁碼定位；原始bytes未取得",
+      "access": "PAGE_TEXT_CHECKED_RAW_BYTES_BLOCKED",
+      "next_step": "重算原書SHA及PTS實本複核"
+    }
+  ],
+  "existing_r9_refs": [],
+  "rights": "公開Git只存原典指標、來源hash、獨立生成白話。無原書現代譯文、腳註或全文原典快照。",
+  "work_status": {
+    "research": "ALIGNING",
+    "translation": "DRAFT",
+    "review": "NEEDS_INDEPENDENT_REVIEW",
+    "publication": "RESEARCH_ONLY_NO_RELEASE",
+    "search_channels_complete": false
+  },
+  "witnesses": [
+    {
+      "witness_id": "AN3.36",
+      "source_kind": "SUTTA",
+      "title": "Devadūtasutta",
+      "canonical_id": "an3.36",
+      "language": "pli",
+      "collection": "Aṅguttara Nikāya, Devadūtavagga",
+      "edition": "SuttaCentral Mahāsaṅgīti root",
+      "publisher_or_repo": "suttacentral/bilara-data",
+      "version_commit_or_edition": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "blob_or_hash": "1ed193c618033aa662911f5e18066f89c8a887bb",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json",
+      "locator_start": "an3.36:1.1",
+      "locator_end": "an3.36:22.4",
+      "transmission_key": "theravada-pali",
+      "transmission_basis": "巴利尼柯耶上座部傳承；不是漢譯的現代譯本。共同祖源不明，非獨立目擊。",
+      "independence_status": "CONFIRMED",
+      "access": "FULLTEXT_CHECKED",
+      "extent": "讀回固定JSON含經首、正文、尾段與品末標記。",
+      "rights": "REFERENCE_ONLY：僅保存定位、雜湊和自譯，不再散布電子原典或現代譯文。",
+      "source_retrieved_at": "2026-12-06",
+      "quote_mode": "REFERENCE_ONLY",
+      "normalization": "各段依JSON鍵次序直接串接原字串，保留空格，UTF-8 SHA-256；不展開省略。",
+      "source_segment_ids": [
+        "an3.36:0.1",
+        "an3.36:0.2",
+        "an3.36:0.3",
+        "an3.36:1.1",
+        "an3.36:1.2",
+        "an3.36:1.3",
+        "an3.36:1.4",
+        "an3.36:1.5",
+        "an3.36:1.6",
+        "an3.36:1.7",
+        "an3.36:2.1",
+        "an3.36:2.2",
+        "an3.36:2.3",
+        "an3.36:2.4",
+        "an3.36:3.1",
+        "an3.36:3.2",
+        "an3.36:3.3",
+        "an3.36:3.4",
+        "an3.36:4.1",
+        "an3.36:4.2",
+        "an3.36:4.3",
+        "an3.36:4.4",
+        "an3.36:4.5",
+        "an3.36:5.1",
+        "an3.36:5.2",
+        "an3.36:5.3",
+        "an3.36:5.4",
+        "an3.36:5.5",
+        "an3.36:6.1",
+        "an3.36:6.2",
+        "an3.36:6.3",
+        "an3.36:6.4",
+        "an3.36:6.5",
+        "an3.36:6.6",
+        "an3.36:6.7",
+        "an3.36:6.8",
+        "an3.36:7.1",
+        "an3.36:7.2",
+        "an3.36:7.3",
+        "an3.36:7.4",
+        "an3.36:7.5",
+        "an3.36:8.1",
+        "an3.36:8.2",
+        "an3.36:8.3",
+        "an3.36:8.4",
+        "an3.36:8.5",
+        "an3.36:9.1",
+        "an3.36:9.2",
+        "an3.36:9.3",
+        "an3.36:9.4",
+        "an3.36:10.1",
+        "an3.36:10.2",
+        "an3.36:10.3",
+        "an3.36:10.4",
+        "an3.36:11.1",
+        "an3.36:11.2",
+        "an3.36:11.3",
+        "an3.36:11.4",
+        "an3.36:11.5",
+        "an3.36:12.1",
+        "an3.36:12.2",
+        "an3.36:12.3",
+        "an3.36:12.4",
+        "an3.36:12.5",
+        "an3.36:13.1",
+        "an3.36:13.2",
+        "an3.36:13.3",
+        "an3.36:13.4",
+        "an3.36:14.1",
+        "an3.36:14.2",
+        "an3.36:15.1",
+        "an3.36:15.2",
+        "an3.36:15.3",
+        "an3.36:15.4",
+        "an3.36:15.5",
+        "an3.36:15.6",
+        "an3.36:15.7",
+        "an3.36:15.8",
+        "an3.36:16.1",
+        "an3.36:16.2",
+        "an3.36:16.3",
+        "an3.36:16.4",
+        "an3.36:17.1",
+        "an3.36:17.2",
+        "an3.36:17.3",
+        "an3.36:17.4",
+        "an3.36:18.1",
+        "an3.36:18.2",
+        "an3.36:18.3",
+        "an3.36:18.4",
+        "an3.36:18.5",
+        "an3.36:19.1",
+        "an3.36:19.2",
+        "an3.36:19.3",
+        "an3.36:19.4",
+        "an3.36:20.1",
+        "an3.36:20.2",
+        "an3.36:20.3",
+        "an3.36:20.4",
+        "an3.36:21.1",
+        "an3.36:21.2",
+        "an3.36:21.3",
+        "an3.36:21.4",
+        "an3.36:22.1",
+        "an3.36:22.2",
+        "an3.36:22.3",
+        "an3.36:22.4",
+        "an3.36:22.5"
+      ]
+    },
+    {
+      "witness_id": "MA64",
+      "source_kind": "SUTTA",
+      "title": "中阿含64 天使經",
+      "canonical_id": "ma64",
+      "language": "lzh",
+      "collection": "T01 no.0026",
+      "edition": "CBETA xml-p5 Taishō 正文",
+      "publisher_or_repo": "cbeta-git/xml-p5",
+      "version_commit_or_edition": "1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70",
+      "blob_or_hash": "c61671843a4c839c6ee61869eee69341ced8cab9",
+      "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml",
+      "locator_start": "T01.0503a21",
+      "locator_end": "T01.0506a27",
+      "transmission_key": "sarvastivada-related",
+      "transmission_basis": "中阿含通常歸說一切有部系；與巴利上座部傳承有別。",
+      "independence_status": "CONFIRMED",
+      "access": "FULLTEXT_CHECKED",
+      "extent": "實讀固定XML經首至經末，下個經題/卷末為排他界。",
+      "rights": "REFERENCE_ONLY：只存定位、雜湊與新自譯，不複製XML或校注。",
+      "source_retrieved_at": "2026-12-06",
+      "quote_mode": "REFERENCE_ONLY",
+      "normalization": "由起始lb至排他終止lb，刪除note、cb:mulu、head及XML標籤與換行，不改正文文字或標點；UTF-8 SHA-256。行可能跨句，語義支持以段落自譯界定。",
+      "source_segment_ids": [
+        "0503a21",
+        "0506a28"
+      ]
+    },
+    {
+      "witness_id": "EA32.4",
+      "source_kind": "SUTTA",
+      "title": "增壹阿含32.4",
+      "canonical_id": "ea32.4",
+      "language": "lzh",
+      "collection": "T02 no.0125",
+      "edition": "CBETA xml-p5 Taishō 正文",
+      "publisher_or_repo": "cbeta-git/xml-p5",
+      "version_commit_or_edition": "1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70",
+      "blob_or_hash": "6bc3f3b222e27b50d6b5d5f0fc6f64989079b1ff",
+      "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml",
+      "locator_start": "T02.0674b16",
+      "locator_end": "T02.0676b27",
+      "transmission_key": "ekottarika-unresolved",
+      "transmission_basis": "增壹阿含部派歸屬未決；不作已確認獨立傳承計數。",
+      "independence_status": "UNRESOLVED",
+      "access": "FULLTEXT_CHECKED",
+      "extent": "實讀固定XML經首至經末，下個經題/卷末為排他界。",
+      "rights": "REFERENCE_ONLY：只存定位、雜湊與新自譯，不複製XML或校注。",
+      "source_retrieved_at": "2026-12-06",
+      "quote_mode": "REFERENCE_ONLY",
+      "normalization": "由起始lb至排他終止lb，刪除note、cb:mulu、head及XML標籤與換行，不改正文文字或標點；UTF-8 SHA-256。行可能跨句，語義支持以段落自譯界定。",
+      "source_segment_ids": [
+        "0674b16",
+        "0676b28"
+      ]
+    },
+    {
+      "witness_id": "T43",
+      "source_kind": "SUTTA",
+      "title": "閻羅王五天使者經",
+      "canonical_id": "t43",
+      "language": "lzh",
+      "collection": "T01 no.0043",
+      "edition": "CBETA xml-p5 Taishō 正文",
+      "publisher_or_repo": "cbeta-git/xml-p5",
+      "version_commit_or_edition": "1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70",
+      "blob_or_hash": "72a3d5da7ce9a08439517101d269ddd34f98303a",
+      "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0043.xml",
+      "locator_start": "T01.0828b12",
+      "locator_end": "T01.0829b01",
+      "transmission_key": "t43-unresolved",
+      "transmission_basis": "慧簡譯，與中阿含近，獨立性未確定，不額外計數。",
+      "independence_status": "UNRESOLVED",
+      "access": "FULLTEXT_CHECKED",
+      "extent": "實讀固定XML 828b12至829b01正文；829b02末題為排他界。",
+      "rights": "REFERENCE_ONLY：只存定位、雜湊與新自譯，不複製XML或校注。",
+      "source_retrieved_at": "2026-12-06",
+      "quote_mode": "REFERENCE_ONLY",
+      "normalization": "由起始lb至排他終止lb，刪除note、cb:mulu、head及XML標籤與換行，不改正文文字或標點；UTF-8 SHA-256。行可能跨句，語義支持以段落自譯界定。",
+      "source_segment_ids": [
+        "0828b12",
+        "0829b02"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "ANV1-P06-U01",
+      "order": 1,
+      "claim_precise_zh": "身口意惡行與死後至閻王的宗教敘事。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:1.1,an3.36:1.2,an3.36:1.3,an3.36:1.4,an3.36:1.5,an3.36:1.6,an3.36:1.7",
+          "source_segment_ids": [
+            "an3.36:1.1",
+            "an3.36:1.2",
+            "an3.36:1.3",
+            "an3.36:1.4",
+            "an3.36:1.5",
+            "an3.36:1.6",
+            "an3.36:1.7"
+          ],
+          "comparison_hash_sha256": "8183a89147abd7f5bfbacf8b5a759d0778dea074105bdbe9ba30dd01b42ecfc7",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "有三天使；身口意惡行，命終生獄；獄卒帶到閻王，指不敬父母修行人長者，求罰。",
+          "relation": "SUBSTANTIAL",
+          "support": "身口意惡行與死後至閻王的宗教敘事。",
+          "negative_or_missing": "MA、EA、T43先天眼與諸趣，巴利直接三使。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0503a24–0503b01(exclusive)",
+          "source_segment_ids": [
+            "0503a24",
+            "0503b01"
+          ],
+          "comparison_hash_sha256": "7459b0ae14acc93eb1ed11bd1634af62ef7d01d299c174ab2177766957e1e51e",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "天眼見隨業往來；身口意惡行等死後入獄。",
+          "relation": "SUBSTANTIAL",
+          "support": "身口意惡行與死後至閻王的宗教敘事。",
+          "negative_or_missing": "MA、EA、T43先天眼與諸趣，巴利直接三使。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0503c23–0503c29(exclusive)",
+          "source_segment_ids": [
+            "0503c23",
+            "0503c29"
+          ],
+          "comparison_hash_sha256": "fe9d770615d0a46714ea38b3297d839a0f6e6666cc8c57cbb9e3079f4d7ac0c8",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "不孝父母不敬沙門梵志，不作福不畏後罪，命終至閻王，王使呈罪。",
+          "relation": "SUBSTANTIAL",
+          "support": "身口意惡行與死後至閻王的宗教敘事。",
+          "negative_or_missing": "MA、EA、T43先天眼與諸趣，巴利直接三使。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0674b19–0674c05(exclusive)",
+          "source_segment_ids": [
+            "0674b19",
+            "0674c05"
+          ],
+          "comparison_hash_sha256": "1fa4b298c103aa35c023a622f1526f3a621a3d16dfc1fee75bd4c6b863876dae",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "天眼觀諸趣，惡行者墮獄，獄卒呈閻王。",
+          "relation": "PARTIAL",
+          "support": "身口意惡行與死後至閻王的宗教敘事。",
+          "negative_or_missing": "MA、EA、T43先天眼與諸趣，巴利直接三使。"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0828b15–0828c12(exclusive)",
+          "source_segment_ids": [
+            "0828b15",
+            "0828c12"
+          ],
+          "comparison_hash_sha256": "bf5649844acf3b6dc5616ceea2698986893153c26bfd8f2f1bc2ea6d0686ba28",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "天眼見善惡道，不孝不敬至閻王，獄主呈罪。",
+          "relation": "PARTIAL",
+          "support": "身口意惡行與死後至閻王的宗教敘事。",
+          "negative_or_missing": "MA、EA、T43先天眼與諸趣，巴利直接三使。"
+        }
+      ],
+      "common_scope": "身口意惡行與死後至閻王的宗教敘事。",
+      "variants": "MA、EA、T43先天眼與諸趣，巴利直接三使。",
+      "independence_evidence": "兩個不同已確認傳承支持限定共同義，未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "共同語義研究候選，未獨立審查。",
+      "reader_zh": "佛陀以一則關於死後報應的故事教導弟子：有人生前在行為、言語和心念上做了不善的事，死後落入地獄，被帶到閻王面前。",
+      "translation_notes": "宗教敘事，非證實死後事實。",
+      "source_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:1.1,an3.36:1.2,an3.36:1.3,an3.36:1.4,an3.36:1.5,an3.36:1.6,an3.36:1.7",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0503a24–0503b01(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0503c23–0503c29(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0674b19–0674c05(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0828b15–0828c12(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0043.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P06-U02",
+      "order": 2,
+      "claim_precise_zh": "老年警示：自己也會老，應行善。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:2.1,an3.36:2.2,an3.36:2.3,an3.36:2.4,an3.36:3.1,an3.36:3.2,an3.36:3.3,an3.36:3.4,an3.36:4.1,an3.36:4.2,an3.36:4.3,an3.36:4.4,an3.36:4.5",
+          "source_segment_ids": [
+            "an3.36:2.1",
+            "an3.36:2.2",
+            "an3.36:2.3",
+            "an3.36:2.4",
+            "an3.36:3.1",
+            "an3.36:3.2",
+            "an3.36:3.3",
+            "an3.36:3.4",
+            "an3.36:4.1",
+            "an3.36:4.2",
+            "an3.36:4.3",
+            "an3.36:4.4",
+            "an3.36:4.5"
+          ],
+          "comparison_hash_sha256": "bd003a8292dfa9c6cc134e11dfb4f3cd8fedbd51f513589a075176498c716813",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "問第一使，不知；問80、90、100歲男女衰老白髮缺齒拄杖者，答見；應念己老行身口意善，答不能放逸。",
+          "relation": "SUBSTANTIAL",
+          "support": "老年警示：自己也會老，應行善。",
+          "negative_or_missing": "巴利老第一使，漢譯第二使，年齡形容異。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504a13–0504a22(exclusive)",
+          "source_segment_ids": [
+            "0504a13",
+            "0504a22"
+          ],
+          "comparison_hash_sha256": "49018eb51ce0d8bb0ea88d1a00d9f88ec98db7969aae832c2dead0044d1a19ff",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第二使年耆白髮齒落曲步拄杖者；應念己有老法，行妙身口意。",
+          "relation": "SUBSTANTIAL",
+          "support": "老年警示：自己也會老，應行善。",
+          "negative_or_missing": "巴利老第一使，漢譯第二使，年齡形容異。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0674c16–0674c26(exclusive)",
+          "source_segment_ids": [
+            "0674c16",
+            "0674c26"
+          ],
+          "comparison_hash_sha256": "6e1da208491c394ba26098deceb21f72c78284aa7f0451850c02f1efaf4dfe40",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第二使見老者，當自知老法修善。",
+          "relation": "PARTIAL",
+          "support": "老年警示：自己也會老，應行善。",
+          "negative_or_missing": "巴利老第一使，漢譯第二使，年齡形容異。"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0828c22–0829a02(exclusive)",
+          "source_segment_ids": [
+            "0828c22",
+            "0829a02"
+          ],
+          "comparison_hash_sha256": "55d99bf3819100bad94bf9b630fabe57cddd1957360f48b20d4a7053c15a29fe",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第二使白髮落齒羸瘦拄杖；強壯時應為善。",
+          "relation": "PARTIAL",
+          "support": "老年警示：自己也會老，應行善。",
+          "negative_or_missing": "巴利老第一使，漢譯第二使，年齡形容異。"
+        }
+      ],
+      "common_scope": "老年警示：自己也會老，應行善。",
+      "variants": "巴利老第一使，漢譯第二使，年齡形容異。",
+      "independence_evidence": "兩個不同已確認傳承支持限定共同義，未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "共同語義研究候選，未獨立審查。",
+      "reader_zh": "閻王問：你在人間時，難道沒有見過年老、頭髮變白、牙齒掉落、彎著身體拄杖走路的人？那人答說見過。閻王追問：你自己也不能免於衰老，為什麼沒有想到，應當趁現在好好約束行為、言語和心念，去做善事？",
+      "translation_notes": "不是所有老年人都如此。",
+      "source_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:2.1,an3.36:2.2,an3.36:2.3,an3.36:2.4,an3.36:3.1,an3.36:3.2,an3.36:3.3,an3.36:3.4,an3.36:4.1,an3.36:4.2,an3.36:4.3,an3.36:4.4,an3.36:4.5",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504a13–0504a22(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0674c16–0674c26(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0828c22–0829a02(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0043.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P06-U03",
+      "order": 3,
+      "claim_precise_zh": "老的問答：己作己受。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:5.1,an3.36:5.2,an3.36:5.3,an3.36:5.4,an3.36:5.5",
+          "source_segment_ids": [
+            "an3.36:5.1",
+            "an3.36:5.2",
+            "an3.36:5.3",
+            "an3.36:5.4",
+            "an3.36:5.5"
+          ],
+          "comparison_hash_sha256": "c02ce07ed062866982c898c9d51fc86496a99b8839bf0ee17db2426442fb4cca",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "放逸未作身口意善；惡業非父母兄弟姊妹朋友親族天神沙門梵志造，己作己受。",
+          "relation": "SUBSTANTIAL",
+          "support": "老的問答：己作己受。",
+          "negative_or_missing": "人物清單異。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504a21–0504a26(exclusive)",
+          "source_segment_ids": [
+            "0504a21",
+            "0504a26"
+          ],
+          "comparison_hash_sha256": "caee02932675c590f60bdf8541c261383ad6580d72221a21404768a8fabf8ab8",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "放逸受治；非父母王天沙門梵志造，自己作受報。",
+          "relation": "SUBSTANTIAL",
+          "support": "老的問答：己作己受。",
+          "negative_or_missing": "人物清單異。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0674c22–0674c27(exclusive)",
+          "source_segment_ids": [
+            "0674c22",
+            "0674c27"
+          ],
+          "comparison_hash_sha256": "968b59f42f560aedd0f2dcea1411244be66efebd4b6bc64260ddbd41fa58b6d7",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "自造自受，非父母王大臣人民所作。",
+          "relation": "PARTIAL",
+          "support": "老的問答：己作己受。",
+          "negative_or_missing": "人物清單異。"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0828c27–0829a02(exclusive)",
+          "source_segment_ids": [
+            "0828c27",
+            "0829a02"
+          ],
+          "comparison_hash_sha256": "09a98fd29e84eabdabe9713bd5c9d49ca1a37585fbdfb9eae20f115b700426c4",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "非父母君天沙門道人過，罪自作自受。",
+          "relation": "PARTIAL",
+          "support": "老的問答：己作己受。",
+          "negative_or_missing": "人物清單異。"
+        }
+      ],
+      "common_scope": "老的問答：己作己受。",
+      "variants": "人物清單異。",
+      "independence_evidence": "兩個不同已確認傳承支持限定共同義，未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "共同語義研究候選，未獨立審查。",
+      "reader_zh": "閻王說：你沒有留意這個警示，放任自己沒有好好行善。你的惡事不是父母、天神或其他修行人替你做的，而是你自己做的；依這則故事，你得承受自己行為的後果。",
+      "translation_notes": "不推為所有苦難均受害人自己造成。",
+      "source_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:5.1,an3.36:5.2,an3.36:5.3,an3.36:5.4,an3.36:5.5",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504a21–0504a26(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0674c22–0674c27(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0828c27–0829a02(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0043.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P06-U04",
+      "order": 4,
+      "claim_precise_zh": "病警示：不免病，應行身口意善。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:6.1,an3.36:6.2,an3.36:6.3,an3.36:6.4,an3.36:6.5,an3.36:6.6,an3.36:6.7,an3.36:6.8,an3.36:7.1,an3.36:7.2,an3.36:7.3,an3.36:7.4,an3.36:7.5",
+          "source_segment_ids": [
+            "an3.36:6.1",
+            "an3.36:6.2",
+            "an3.36:6.3",
+            "an3.36:6.4",
+            "an3.36:6.5",
+            "an3.36:6.6",
+            "an3.36:6.7",
+            "an3.36:6.8",
+            "an3.36:7.1",
+            "an3.36:7.2",
+            "an3.36:7.3",
+            "an3.36:7.4",
+            "an3.36:7.5"
+          ],
+          "comparison_hash_sha256": "98c41c09e850f16b57b491395972ab20af6f2b25fbc1b954b64a92d3912664e9",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第二使見重病男女臥己便溺、由人扶起安臥；己亦有病法，應作善，答不能放逸。",
+          "relation": "SUBSTANTIAL",
+          "support": "病警示：不免病，應行身口意善。",
+          "negative_or_missing": "巴利病第二使；漢譯第三使；照護、病狀不同。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504a25–0504b05(exclusive)",
+          "source_segment_ids": [
+            "0504a25",
+            "0504b05"
+          ],
+          "comparison_hash_sha256": "f567e5a02feb37f33e0ace75c7b2760a47fd533807b9e566d854a09bc8007187",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第三使，病篤坐臥床榻地、重苦；己不離病，行身口意善。",
+          "relation": "SUBSTANTIAL",
+          "support": "病警示：不免病，應行身口意善。",
+          "negative_or_missing": "巴利病第二使；漢譯第三使；照護、病狀不同。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0674c27–0675a05(exclusive)",
+          "source_segment_ids": [
+            "0674c27",
+            "0675a05"
+          ],
+          "comparison_hash_sha256": "179546fe285a46bfb2869908e539130fa90d01bea43203420e231979158820ce",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第三使見病人不能自起，己不免病。",
+          "relation": "PARTIAL",
+          "support": "病警示：不免病，應行身口意善。",
+          "negative_or_missing": "巴利病第二使；漢譯第三使；照護、病狀不同。"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0829a02–0829a10(exclusive)",
+          "source_segment_ids": [
+            "0829a02",
+            "0829a10"
+          ],
+          "comparison_hash_sha256": "4449b2ffe4f25ad768855b3b04a5b7654632d358b3b347816e8a0c7d491c7565",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第三使病苦坐起不安；趁健為善。",
+          "relation": "PARTIAL",
+          "support": "病警示：不免病，應行身口意善。",
+          "negative_or_missing": "巴利病第二使；漢譯第三使；照護、病狀不同。"
+        }
+      ],
+      "common_scope": "病警示：不免病，應行身口意善。",
+      "variants": "巴利病第二使；漢譯第三使；照護、病狀不同。",
+      "independence_evidence": "兩個不同已確認傳承支持限定共同義，未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "共同語義研究候選，未獨立審查。",
+      "reader_zh": "閻王接著問：你沒有見過疾病嚴重、身體痛苦的人嗎？那人答說見過。閻王問：你也不能免於疾病，怎麼沒有想到把握現在，讓自己的行為、言語和心念朝向善？",
+      "translation_notes": "不把疾病本身等同過錯。",
+      "source_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:6.1,an3.36:6.2,an3.36:6.3,an3.36:6.4,an3.36:6.5,an3.36:6.6,an3.36:6.7,an3.36:6.8,an3.36:7.1,an3.36:7.2,an3.36:7.3,an3.36:7.4,an3.36:7.5",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504a25–0504b05(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0674c27–0675a05(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0829a02–0829a10(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0043.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P06-U05",
+      "order": 5,
+      "claim_precise_zh": "病的審問：己作己受。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:8.1,an3.36:8.2,an3.36:8.3,an3.36:8.4,an3.36:8.5",
+          "source_segment_ids": [
+            "an3.36:8.1",
+            "an3.36:8.2",
+            "an3.36:8.3",
+            "an3.36:8.4",
+            "an3.36:8.5"
+          ],
+          "comparison_hash_sha256": "0cbb68f363c6558c634d799e93d912fb7e7a86322aa06391d46ebaf1eead9607",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "放逸未行三善，非父母等作，自己惡業自己受報。",
+          "relation": "SUBSTANTIAL",
+          "support": "病的審問：己作己受。",
+          "negative_or_missing": "回應詞及清單有異。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504b05–0504b10(exclusive)",
+          "source_segment_ids": [
+            "0504b05",
+            "0504b10"
+          ],
+          "comparison_hash_sha256": "0f768f3b0ead9f09182f4ac144387b08ab1f199bcb19d3373b2b4a189b14e1e3",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "放逸受治，自作自受，非父母王天沙門梵志作。",
+          "relation": "SUBSTANTIAL",
+          "support": "病的審問：己作己受。",
+          "negative_or_missing": "回應詞及清單有異。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0675a03–0675a06(exclusive)",
+          "source_segment_ids": [
+            "0675a03",
+            "0675a06"
+          ],
+          "comparison_hash_sha256": "2d78fffeee1d5d65de62cf2f43d5e96cc71754f0a82667691e7fd5030ed4cf54",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "愚惑不解受治，非父母國王大臣作。",
+          "relation": "PARTIAL",
+          "support": "病的審問：己作己受。",
+          "negative_or_missing": "回應詞及清單有異。"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0829a07–0829a11(exclusive)",
+          "source_segment_ids": [
+            "0829a07",
+            "0829a11"
+          ],
+          "comparison_hash_sha256": "26fd02f65ba6f37231d706909f25265ac356962e6acf59b4288ea2847fe05262",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "非他人過，自作受。",
+          "relation": "PARTIAL",
+          "support": "病的審問：己作己受。",
+          "negative_or_missing": "回應詞及清單有異。"
+        }
+      ],
+      "common_scope": "病的審問：己作己受。",
+      "variants": "回應詞及清單有異。",
+      "independence_evidence": "兩個不同已確認傳承支持限定共同義，未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "共同語義研究候選，未獨立審查。",
+      "reader_zh": "閻王再一次指出，先前放任自己所做的不善行為，不是父母或別人替他做的；行為的後果要由自己承受。",
+      "translation_notes": "非醫療因果解釋。",
+      "source_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:8.1,an3.36:8.2,an3.36:8.3,an3.36:8.4,an3.36:8.5",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504b05–0504b10(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0675a03–0675a06(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0829a07–0829a11(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0043.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P06-U06",
+      "order": 6,
+      "claim_precise_zh": "死警示：己必死，趁生行善。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:9.1,an3.36:9.2,an3.36:9.3,an3.36:9.4,an3.36:10.1,an3.36:10.2,an3.36:10.3,an3.36:10.4,an3.36:11.1,an3.36:11.2,an3.36:11.3,an3.36:11.4,an3.36:11.5",
+          "source_segment_ids": [
+            "an3.36:9.1",
+            "an3.36:9.2",
+            "an3.36:9.3",
+            "an3.36:9.4",
+            "an3.36:10.1",
+            "an3.36:10.2",
+            "an3.36:10.3",
+            "an3.36:10.4",
+            "an3.36:11.1",
+            "an3.36:11.2",
+            "an3.36:11.3",
+            "an3.36:11.4",
+            "an3.36:11.5"
+          ],
+          "comparison_hash_sha256": "69cab4e3d4fb0d13b2c2515bde9cca001e4a47c5540fc47a3b9a1adcde4345c2",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第三使，見死一至三日腫脹青瘀腐敗男女；己亦有死法應作三善，答不能放逸。",
+          "relation": "SUBSTANTIAL",
+          "support": "死警示：己必死，趁生行善。",
+          "negative_or_missing": "巴利第三使，漢譯第四使；日數及屍體處置有別。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504b10–0504b18(exclusive)",
+          "source_segment_ids": [
+            "0504b10",
+            "0504b18"
+          ],
+          "comparison_hash_sha256": "6d6a751a9b127e9532936f8fcc4f0872bfb3748f99637e629adf2983329ad8d0",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第四使死一至七日、鳥獸食火燒土埋腐壞；己不離死，應行善。",
+          "relation": "SUBSTANTIAL",
+          "support": "死警示：己必死，趁生行善。",
+          "negative_or_missing": "巴利第三使，漢譯第四使；日數及屍體處置有別。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0675a06–0675a14(exclusive)",
+          "source_segment_ids": [
+            "0675a06",
+            "0675a14"
+          ],
+          "comparison_hash_sha256": "ed152bf63a2afa1cfff4625e6e69baa3f469f0f9e31fb07f1c10a1d6deccaa16",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第四使死者無情想親人哭，己不免死。",
+          "relation": "PARTIAL",
+          "support": "死警示：己必死，趁生行善。",
+          "negative_or_missing": "巴利第三使，漢譯第四使；日數及屍體處置有別。"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0829a11–0829a20(exclusive)",
+          "source_segment_ids": [
+            "0829a11",
+            "0829a20"
+          ],
+          "comparison_hash_sha256": "d6ed6c769a0aba34b2d1e6db7304ed5bda20058a260f10e145b6411bb9f4bc41",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第四使見屍敗壞，己必死，在世應為善。",
+          "relation": "PARTIAL",
+          "support": "死警示：己必死，趁生行善。",
+          "negative_or_missing": "巴利第三使，漢譯第四使；日數及屍體處置有別。"
+        }
+      ],
+      "common_scope": "死警示：己必死，趁生行善。",
+      "variants": "巴利第三使，漢譯第四使；日數及屍體處置有別。",
+      "independence_evidence": "兩個不同已確認傳承支持限定共同義，未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "共同語義研究候選，未獨立審查。",
+      "reader_zh": "閻王又問：你在人間時沒有見過死去的人嗎？那人答說見過。閻王追問：你也不能逃過死亡，為什麼沒有想到把握活著的日子，在行為、言語、心念上行善？",
+      "translation_notes": "不拼合殯葬習俗。",
+      "source_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:9.1,an3.36:9.2,an3.36:9.3,an3.36:9.4,an3.36:10.1,an3.36:10.2,an3.36:10.3,an3.36:10.4,an3.36:11.1,an3.36:11.2,an3.36:11.3,an3.36:11.4,an3.36:11.5",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504b10–0504b18(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0675a06–0675a14(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0829a11–0829a20(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0043.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P06-U07",
+      "order": 7,
+      "claim_precise_zh": "死的審問：己作己受。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:12.1,an3.36:12.2,an3.36:12.3,an3.36:12.4,an3.36:12.5",
+          "source_segment_ids": [
+            "an3.36:12.1",
+            "an3.36:12.2",
+            "an3.36:12.3",
+            "an3.36:12.4",
+            "an3.36:12.5"
+          ],
+          "comparison_hash_sha256": "dd1d35e6b3160850d6f3494e3be79c5ca9b68e863e515916472a9bee6fe94fa5",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "放逸未行善；自己作惡自己受報，非父母親友等。",
+          "relation": "SUBSTANTIAL",
+          "support": "死的審問：己作己受。",
+          "negative_or_missing": "漢譯人物清單異。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504b18–0504b23(exclusive)",
+          "source_segment_ids": [
+            "0504b18",
+            "0504b23"
+          ],
+          "comparison_hash_sha256": "887845e4b6d32ebf1038ee2e1adbd18b27ebf74b8f45951a357fe987aa98b8d1",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "放逸受治，非父母王天沙門梵志作，自作受報。",
+          "relation": "SUBSTANTIAL",
+          "support": "死的審問：己作己受。",
+          "negative_or_missing": "漢譯人物清單異。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0675a11–0675a15(exclusive)",
+          "source_segment_ids": [
+            "0675a11",
+            "0675a15"
+          ],
+          "comparison_hash_sha256": "246442b6e3933037f972f8ad63aca51e485965d38d7f09ac27bfbf2e1a4118e6",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "不覺此法，自作自受。",
+          "relation": "PARTIAL",
+          "support": "死的審問：己作己受。",
+          "negative_or_missing": "漢譯人物清單異。"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0829a16–0829a20(exclusive)",
+          "source_segment_ids": [
+            "0829a16",
+            "0829a20"
+          ],
+          "comparison_hash_sha256": "0b643ba0cc8850dcfadae658f099eeded7dfc8f449ed13b9abd9ea1515105d06",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "自己作惡自己受。",
+          "relation": "PARTIAL",
+          "support": "死的審問：己作己受。",
+          "negative_or_missing": "漢譯人物清單異。"
+        }
+      ],
+      "common_scope": "死的審問：己作己受。",
+      "variants": "漢譯人物清單異。",
+      "independence_evidence": "兩個不同已確認傳承支持限定共同義，未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "共同語義研究候選，未獨立審查。",
+      "reader_zh": "閻王仍以同樣的道理回答：由自己放任、做出的不善行為，不能歸給別人，自己得承擔後果。",
+      "translation_notes": "保留反覆回扣。",
+      "source_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:12.1,an3.36:12.2,an3.36:12.3,an3.36:12.4,an3.36:12.5",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504b18–0504b23(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0675a11–0675a15(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0829a16–0829a20(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0043.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P06-U08",
+      "order": 8,
+      "claim_precise_zh": "漢譯另列出生、見罪犯受刑兩使。",
+      "witness_links": [
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0503c29–0504a13(exclusive)",
+          "source_segment_ids": [
+            "0503c29",
+            "0504a13"
+          ],
+          "comparison_hash_sha256": "5f46199d539527749e722eac63b8d04a633eb611c7af290c938f1c86062817cb",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第一使見嬰孩不能自理，念生法而行善。",
+          "relation": "SINGLE",
+          "support": "漢譯另列出生、見罪犯受刑兩使。",
+          "negative_or_missing": "AN3.36只有老病死，MA/EA/T43五使。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504b22–0504c13(exclusive)",
+          "source_segment_ids": [
+            "0504b22",
+            "0504c13"
+          ],
+          "comparison_hash_sha256": "e32f5d8d84a2e9ca788337404b4c2d468921358e9aae9d8fa506f82f0dde7cc0",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第五使見王法治罪，覺不善法、自受其報。",
+          "relation": "SINGLE",
+          "support": "漢譯另列出生、見罪犯受刑兩使。",
+          "negative_or_missing": "AN3.36只有老病死，MA/EA/T43五使。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0674c05–0674c16(exclusive)",
+          "source_segment_ids": [
+            "0674c05",
+            "0674c16"
+          ],
+          "comparison_hash_sha256": "ba815d68e31d8613f9e7350bce4a60ab08731c9b5bfec9bfb609f92c16962e60",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第一使出生。",
+          "relation": "PARTIAL",
+          "support": "漢譯另列出生、見罪犯受刑兩使。",
+          "negative_or_missing": "AN3.36只有老病死，MA/EA/T43五使。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0675a14–0675a29(exclusive)",
+          "source_segment_ids": [
+            "0675a14",
+            "0675a29"
+          ],
+          "comparison_hash_sha256": "b0c5c5cfe659195a376203608dcc898e3e2a2e95ddeeba9dcaa487ffe4e0c26c",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第五使見盜者受刑。",
+          "relation": "PARTIAL",
+          "support": "漢譯另列出生、見罪犯受刑兩使。",
+          "negative_or_missing": "AN3.36只有老病死，MA/EA/T43五使。"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0828c12–0828c22(exclusive)",
+          "source_segment_ids": [
+            "0828c12",
+            "0828c22"
+          ],
+          "comparison_hash_sha256": "a6a7152baf2907a1a71f9f9d900ab50911912ebd32c0e3e960e49e6bce7a2932",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第一使嬰孩。",
+          "relation": "PARTIAL",
+          "support": "漢譯另列出生、見罪犯受刑兩使。",
+          "negative_or_missing": "AN3.36只有老病死，MA/EA/T43五使。"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0829a20–0829b02(exclusive)",
+          "source_segment_ids": [
+            "0829a20",
+            "0829b02"
+          ],
+          "comparison_hash_sha256": "4c0fd4780e916d5a73e08813e9547f8b0c27df2ea1fa005b343593786c93e98b",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "第五使見惡人受刑，何不守善。",
+          "relation": "PARTIAL",
+          "support": "漢譯另列出生、見罪犯受刑兩使。",
+          "negative_or_missing": "AN3.36只有老病死，MA/EA/T43五使。"
+        }
+      ],
+      "common_scope": "",
+      "variants": "AN3.36只有老病死，MA/EA/T43五使。",
+      "independence_evidence": "僅一傳承或尚無共同證據。",
+      "scope_status": "PENDING",
+      "scope_reason": "不進共同候選。",
+      "reader_zh": null,
+      "translation_notes": "不為巴利加兩使。",
+      "source_links": [
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0503c29–0504a13(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504b22–0504c13(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0674c05–0674c16(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0675a14–0675a29(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0828c12–0828c22(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0043.xml"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0829a20–0829b02(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0043.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P06-U09",
+      "order": 9,
+      "claim_precise_zh": "獄中受苦及惡業未盡不得終止。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:13.1,an3.36:13.2,an3.36:13.3,an3.36:13.4,an3.36:14.1,an3.36:14.2,an3.36:15.1,an3.36:15.2,an3.36:15.3,an3.36:15.4,an3.36:15.5,an3.36:15.6,an3.36:15.7,an3.36:15.8",
+          "source_segment_ids": [
+            "an3.36:13.1",
+            "an3.36:13.2",
+            "an3.36:13.3",
+            "an3.36:13.4",
+            "an3.36:14.1",
+            "an3.36:14.2",
+            "an3.36:15.1",
+            "an3.36:15.2",
+            "an3.36:15.3",
+            "an3.36:15.4",
+            "an3.36:15.5",
+            "an3.36:15.6",
+            "an3.36:15.7",
+            "an3.36:15.8"
+          ],
+          "comparison_hash_sha256": "7f15040a70d2e73a01bffa871294caa162b3958ced9efffa4c9c9f716387ecce",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "閻王問畢默然，獄卒施五重拘束、斧斫、倒懸、熱地車行、火山、熱鍋等；未盡惡業不得死；投入大獄。",
+          "relation": "SUBSTANTIAL",
+          "support": "獄中受苦及惡業未盡不得終止。",
+          "negative_or_missing": "巴利多種刑具次序，MA不同，EA部分對應；T43止第五使。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504c12–0504c15(exclusive)",
+          "source_segment_ids": [
+            "0504c12",
+            "0504c15"
+          ],
+          "comparison_hash_sha256": "b976cc658fe6f11046e1b5a04d9461b5d7e7785c09775d1ceea4af223f0977c8",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "問畢付獄卒入四門大獄。",
+          "relation": "SUBSTANTIAL",
+          "support": "獄中受苦及惡業未盡不得終止。",
+          "negative_or_missing": "巴利多種刑具次序，MA不同，EA部分對應；T43止第五使。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504c23–0505a04(exclusive)",
+          "source_segment_ids": [
+            "0504c23",
+            "0505a04"
+          ],
+          "comparison_hash_sha256": "f177cd4310c52489ac508778b3e76ae05efc62b91a7808e57d735c0d0c86c6fc",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "開閉門，受極重苦，惡業未盡不得死。",
+          "relation": "SUBSTANTIAL",
+          "support": "獄中受苦及惡業未盡不得終止。",
+          "negative_or_missing": "巴利多種刑具次序，MA不同，EA部分對應；T43止第五使。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0675b14–0675c18(exclusive)",
+          "source_segment_ids": [
+            "0675b14",
+            "0675c18"
+          ],
+          "comparison_hash_sha256": "dd33e9dc492f63cdf0dcf1f4c7a239db8c198ef71d89b6fb3003e88fc79d10d6",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "多刑痛，惡業未滅不得脫；有斧、火山、五釘、鑊等。",
+          "relation": "PARTIAL",
+          "support": "獄中受苦及惡業未盡不得終止。",
+          "negative_or_missing": "巴利多種刑具次序，MA不同，EA部分對應；T43止第五使。"
+        }
+      ],
+      "common_scope": "獄中受苦及惡業未盡不得終止。",
+      "variants": "巴利多種刑具次序，MA不同，EA部分對應；T43止第五使。",
+      "independence_evidence": "兩個不同已確認傳承支持限定共同義，未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "共同語義研究候選，未獨立審查。",
+      "reader_zh": "故事接著描述，這人被帶往地獄，承受極其深重的苦痛。經中一再說，在他自己所做的不善業尚未消盡以前，這些苦痛不會結束。",
+      "translation_notes": "只取共同受苦、業盡條件，不拼刑具。",
+      "source_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:13.1,an3.36:13.2,an3.36:13.3,an3.36:13.4,an3.36:14.1,an3.36:14.2,an3.36:15.1,an3.36:15.2,an3.36:15.3,an3.36:15.4,an3.36:15.5,an3.36:15.6,an3.36:15.7,an3.36:15.8",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504c12–0504c15(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504c23–0505a04(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0675b14–0675c18(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P06-U10",
+      "order": 10,
+      "claim_precise_zh": "四門、鐵壁鐵頂鐵地與烈火。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:16.1,an3.36:16.2,an3.36:16.3,an3.36:16.4,an3.36:17.1,an3.36:17.2,an3.36:17.3,an3.36:17.4",
+          "source_segment_ids": [
+            "an3.36:16.1",
+            "an3.36:16.2",
+            "an3.36:16.3",
+            "an3.36:16.4",
+            "an3.36:17.1",
+            "an3.36:17.2",
+            "an3.36:17.3",
+            "an3.36:17.4"
+          ],
+          "comparison_hash_sha256": "95026a0ab0f95a27184867b1142b617f09da0503abfe4ca350bd18d76b274129",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "四角四門，鐵圍鐵覆，鐵地燃火，周遍百由旬。",
+          "relation": "SUBSTANTIAL",
+          "support": "四門、鐵壁鐵頂鐵地與烈火。",
+          "negative_or_missing": "巴利百由旬，MA深無量由延，EA百由旬與四柱等。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504c14–0504c23(exclusive)",
+          "source_segment_ids": [
+            "0504c14",
+            "0504c23"
+          ],
+          "comparison_hash_sha256": "140c995a515ab737fc8a4deae85eca5dc568d035c448a73bc95f2ca805064aa4",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "四柱四門方壁、鐵垣覆地鐵火，深無量由延。",
+          "relation": "SUBSTANTIAL",
+          "support": "四門、鐵壁鐵頂鐵地與烈火。",
+          "negative_or_missing": "巴利百由旬，MA深無量由延，EA百由旬與四柱等。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0675b01–0675b14(exclusive)",
+          "source_segment_ids": [
+            "0675b01",
+            "0675b14"
+          ],
+          "comparison_hash_sha256": "ca74ffe6bb2bd067eb2ff8ed7ecbfe0b56f3c24163798447fd4d0426aa0601c7",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "四門鐵城鐵地鐵籠，烈火百由旬等。",
+          "relation": "PARTIAL",
+          "support": "四門、鐵壁鐵頂鐵地與烈火。",
+          "negative_or_missing": "巴利百由旬，MA深無量由延，EA百由旬與四柱等。"
+        }
+      ],
+      "common_scope": "四門、鐵壁鐵頂鐵地與烈火。",
+      "variants": "巴利百由旬，MA深無量由延，EA百由旬與四柱等。",
+      "independence_evidence": "兩個不同已確認傳承支持限定共同義，未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "共同語義研究候選，未獨立審查。",
+      "reader_zh": "這則故事把大地獄描寫成四方有四個門的地方，四周是鐵牆，上面覆著鐵，地面也是鐵，烈火在其中燃燒。",
+      "translation_notes": "非地理實測。",
+      "source_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:16.1,an3.36:16.2,an3.36:16.3,an3.36:16.4,an3.36:17.1,an3.36:17.2,an3.36:17.3,an3.36:17.4",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0504c14–0504c23(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0675b01–0675b14(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P06-U11",
+      "order": 11,
+      "claim_precise_zh": "MA/EA另有次級地獄、再入與其他去向。",
+      "witness_links": [
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0505a04–0506a04(exclusive)",
+          "source_segment_ids": [
+            "0505a04",
+            "0506a04"
+          ],
+          "comparison_hash_sha256": "5eb58c3cbc3d4d0e20862f7414a3c93c3f946ef8706b53c1d765c020dedc7667",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "峰巖、糞屎、鐵鍱林、劍樹、灰河等；飢渴苦；業不盡復返，盡則或他趣；善惡行報比較。",
+          "relation": "SINGLE",
+          "support": "MA/EA另有次級地獄、再入與其他去向。",
+          "negative_or_missing": "AN3.36未載相同連續歷程；T43無後半。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0675c18–0676b20(exclusive)",
+          "source_segment_ids": [
+            "0675c18",
+            "0676b20"
+          ],
+          "comparison_hash_sha256": "9ae8cf419fe6c94f4e6c58eafcb66a7d1e3afa0dcdbc6f0c2ef421a1157165ca",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "開閉門、山壓、熱灰、刀劍、沸屎等與飢渴、再入；閻王說身口意不淨。",
+          "relation": "PARTIAL",
+          "support": "MA/EA另有次級地獄、再入與其他去向。",
+          "negative_or_missing": "AN3.36未載相同連續歷程；T43無後半。"
+        }
+      ],
+      "common_scope": "",
+      "variants": "AN3.36未載相同連續歷程；T43無後半。",
+      "independence_evidence": "僅一傳承或尚無共同證據。",
+      "scope_status": "PENDING",
+      "scope_reason": "不進共同候選。",
+      "reader_zh": null,
+      "translation_notes": "不以MN130等未核文本補入。",
+      "source_links": [
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0505a04–0506a04(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0675c18–0676b20(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P06-U12",
+      "order": 12,
+      "claim_precise_zh": "閻王願得人身修習佛法。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:18.1,an3.36:18.2,an3.36:18.3,an3.36:18.4,an3.36:18.5",
+          "source_segment_ids": [
+            "an3.36:18.1",
+            "an3.36:18.2",
+            "an3.36:18.3",
+            "an3.36:18.4",
+            "an3.36:18.5"
+          ],
+          "comparison_hash_sha256": "1032049da92086ac17d8702b5a839c9f82f9f54da612c75242f6bec3f80540ea",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "閻王見惡行受苦，願得人身，佛出世，親近聽法知義；佛稱自知自見非聞他人。",
+          "relation": "SUBSTANTIAL",
+          "support": "閻王願得人身修習佛法。",
+          "negative_or_missing": "巴利願佛出世、親近聽法理解；MA願富裕家出家解脫、EA願出家。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0506a04–0506a18(exclusive)",
+          "source_segment_ids": [
+            "0506a04",
+            "0506a18"
+          ],
+          "comparison_hash_sha256": "b5a3e4624c285732ddce1417071e65acfce08c047fe8f8cf0ae389c9c4c2c78e",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "願命終生富家，信如來正法律出家，現法自證解脫。",
+          "relation": "SUBSTANTIAL",
+          "support": "閻王願得人身修習佛法。",
+          "negative_or_missing": "巴利願佛出世、親近聽法理解；MA願富裕家出家解脫、EA願出家。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0676b20–0676b24(exclusive)",
+          "source_segment_ids": [
+            "0676b20",
+            "0676b24"
+          ],
+          "comparison_hash_sha256": "94df22e42acdb45f9b47c09293d02bdac757218c26af405ba8e56169cbc72352",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "願脫難生人出家學道。",
+          "relation": "PARTIAL",
+          "support": "閻王願得人身修習佛法。",
+          "negative_or_missing": "巴利願佛出世、親近聽法理解；MA願富裕家出家解脫、EA願出家。"
+        }
+      ],
+      "common_scope": "閻王願得人身修習佛法。",
+      "variants": "巴利願佛出世、親近聽法理解；MA願富裕家出家解脫、EA願出家。",
+      "independence_evidence": "兩個不同已確認傳承支持限定共同義，未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "共同語義研究候選，未獨立審查。",
+      "reader_zh": "故事還說，閻王自己也希望有一天能出生為人，遇到佛陀的教法，實際走上修行的道路。",
+      "translation_notes": "保留共同願望，不稱史實。",
+      "source_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:18.1,an3.36:18.2,an3.36:18.3,an3.36:18.4,an3.36:18.5",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0506a04–0506a18(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0676b20–0676b24(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P06-U13",
+      "order": 13,
+      "claim_precise_zh": "偈頌共勸不放逸。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:19.1,an3.36:19.2,an3.36:19.3,an3.36:19.4,an3.36:20.1,an3.36:20.2,an3.36:20.3,an3.36:20.4",
+          "source_segment_ids": [
+            "an3.36:19.1",
+            "an3.36:19.2",
+            "an3.36:19.3",
+            "an3.36:19.4",
+            "an3.36:20.1",
+            "an3.36:20.2",
+            "an3.36:20.3",
+            "an3.36:20.4"
+          ],
+          "comparison_hash_sha256": "8139982db911fdea32e7e9d0f4f9e0c28e826941bed96c8dbf2495f26cf99455",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "受天使警醒仍放逸者長久悲憂入劣趣；善人警醒於聖法不放逸。",
+          "relation": "SUBSTANTIAL",
+          "support": "偈頌共勸不放逸。",
+          "negative_or_missing": "MA同型偈；EA結尾三業五結五根，T43無偈。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0506a18–0506a22(exclusive)",
+          "source_segment_ids": [
+            "0506a18",
+            "0506a22"
+          ],
+          "comparison_hash_sha256": "2f62e1bb86fbfb5b4657debe7e0f10797d5c2bb1d3afb17d53a2ceaed34ceaa3",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "天使訶仍放逸，長夜憂戚；上人受訶不復放逸，善說聖法。",
+          "relation": "SUBSTANTIAL",
+          "support": "偈頌共勸不放逸。",
+          "negative_or_missing": "MA同型偈；EA結尾三業五結五根，T43無偈。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0676b23–0676b28(exclusive)",
+          "source_segment_ids": [
+            "0676b23",
+            "0676b28"
+          ],
+          "comparison_hash_sha256": "a402d508f4a1f7f1714e25fcc502f13d48b439512190d2b4ae64afd79c7a3f47",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "今得人身出家，勸三業清淨滅五結修五根。",
+          "relation": "PARTIAL",
+          "support": "偈頌共勸不放逸。",
+          "negative_or_missing": "MA同型偈；EA結尾三業五結五根，T43無偈。"
+        }
+      ],
+      "common_scope": "偈頌共勸不放逸。",
+      "variants": "MA同型偈；EA結尾三業五結五根，T43無偈。",
+      "independence_evidence": "兩個不同已確認傳承支持限定共同義，未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "共同語義研究候選，未獨立審查。",
+      "reader_zh": "佛陀最後用偈頌提醒：即使看見這些警示，仍然放任自己的人，會長久承受憂苦。善於反省的人看見警示後，便不再輕忽應該做的事。",
+      "translation_notes": "不是恐嚇。",
+      "source_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:19.1,an3.36:19.2,an3.36:19.3,an3.36:19.4,an3.36:20.1,an3.36:20.2,an3.36:20.3,an3.36:20.4",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0506a18–0506a22(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0676b23–0676b28(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P06-U14",
+      "order": 14,
+      "claim_precise_zh": "不執取與離生死苦及怖畏相連。",
+      "witness_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:21.1,an3.36:21.2,an3.36:21.3,an3.36:21.4,an3.36:22.1,an3.36:22.2,an3.36:22.3,an3.36:22.4",
+          "source_segment_ids": [
+            "an3.36:21.1",
+            "an3.36:21.2",
+            "an3.36:21.3",
+            "an3.36:21.4",
+            "an3.36:22.1",
+            "an3.36:22.2",
+            "an3.36:22.3",
+            "an3.36:22.4"
+          ],
+          "comparison_hash_sha256": "4d64f7f93f29e9b0782b4b9a581f0af53405515a95528e39d493421e11bb49c3",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "見執取與生死生起之險，不取而解脫、生死盡；不放逸安樂現法清涼，超怖畏怨害及苦。",
+          "relation": "SUBSTANTIAL",
+          "support": "不執取與離生死苦及怖畏相連。",
+          "negative_or_missing": "巴利不執取解脫、現法清涼；MA無受滅、現法滅度等，不逐字等同。"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0506a22–0506a27(exclusive)",
+          "source_segment_ids": [
+            "0506a22",
+            "0506a27"
+          ],
+          "comparison_hash_sha256": "054d7c59a306c59fee1a194899b1f3129b984ba0d57a394f1a2111a98c7a29aa",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "見受怖，願生老盡，無受滅無餘，安隱樂現法滅度，度恐怖。",
+          "relation": "SUBSTANTIAL",
+          "support": "不執取與離生死苦及怖畏相連。",
+          "negative_or_missing": "巴利不執取解脫、現法清涼；MA無受滅、現法滅度等，不逐字等同。"
+        }
+      ],
+      "common_scope": "不執取與離生死苦及怖畏相連。",
+      "variants": "巴利不執取解脫、現法清涼；MA無受滅、現法滅度等，不逐字等同。",
+      "independence_evidence": "兩個不同已確認傳承支持限定共同義，未獨立Q。",
+      "scope_status": "CORE",
+      "scope_reason": "共同語義研究候選，未獨立審查。",
+      "reader_zh": "經文指出，看出執取所帶來的危險，不再被它束縛，就能走向生死之苦的止息，遠離怖畏。",
+      "translation_notes": "不將無受譯作沒有感受。",
+      "source_links": [
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:21.1,an3.36:21.2,an3.36:21.3,an3.36:21.4,an3.36:22.1,an3.36:22.2,an3.36:22.3,an3.36:22.4",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json"
+        },
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0506a22–0506a27(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    },
+    {
+      "unit_id": "ANV1-P06-U15",
+      "order": 15,
+      "claim_precise_zh": "漢譯天眼譬喻與巴利自見聲明不等同。",
+      "witness_links": [
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0503a24–0503c23(exclusive)",
+          "source_segment_ids": [
+            "0503a24",
+            "0503c23"
+          ],
+          "comparison_hash_sha256": "d74c8f5e79d3e47c80fe17492f5918ad83724f02a3ed340c9b3a6e81dfc28140",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "雨泡雨滴琉璃珠屋門高樓譬喻觀生死善惡趣。",
+          "relation": "SINGLE",
+          "support": "漢譯天眼譬喻與巴利自見聲明不等同。",
+          "negative_or_missing": "MA、EA、T43天眼譬喻異；巴利18.5自見自知。"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0674b16–0674c02(exclusive)",
+          "source_segment_ids": [
+            "0674b16",
+            "0674c02"
+          ],
+          "comparison_hash_sha256": "78208b511475c50595f63f8fc3ed5f3f27afafc553d31e9e203fe5318e665f58",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "雙門屋舍譬喻，天眼觀死生五趣。",
+          "relation": "PARTIAL",
+          "support": "漢譯天眼譬喻與巴利自見聲明不等同。",
+          "negative_or_missing": "MA、EA、T43天眼譬喻異；巴利18.5自見自知。"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0828b15–0828c06(exclusive)",
+          "source_segment_ids": [
+            "0828b15",
+            "0828c06"
+          ],
+          "comparison_hash_sha256": "665ba362b038822ccc39f53a20c03a599dea3a15bebb030a1225189ea96cda7e",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "水泡琉璃珠宮門高樓譬喻生死。",
+          "relation": "PARTIAL",
+          "support": "漢譯天眼譬喻與巴利自見聲明不等同。",
+          "negative_or_missing": "MA、EA、T43天眼譬喻異；巴利18.5自見自知。"
+        },
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:18.5",
+          "source_segment_ids": [
+            "an3.36:18.5"
+          ],
+          "comparison_hash_sha256": "0ebef73359e0be4d49857245233c2a1718d5813542aeae6845bbb73d90d575b0",
+          "quote_mode": "REFERENCE_ONLY",
+          "translation_zh": "佛所說自知自見，非聞其他沙門梵志。",
+          "relation": "PARTIAL",
+          "support": "漢譯天眼譬喻與巴利自見聲明不等同。",
+          "negative_or_missing": "MA、EA、T43天眼譬喻異；巴利18.5自見自知。"
+        }
+      ],
+      "common_scope": "",
+      "variants": "MA、EA、T43天眼譬喻異；巴利18.5自見自知。",
+      "independence_evidence": "僅一傳承或尚無共同證據。",
+      "scope_status": "PENDING",
+      "scope_reason": "不進共同候選。",
+      "reader_zh": null,
+      "translation_notes": "不冒稱同一神通段。",
+      "source_links": [
+        {
+          "witness_id": "MA64",
+          "locator": "T01.0503a24–0503c23(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0026.xml"
+        },
+        {
+          "witness_id": "EA32.4",
+          "locator": "T02.0674b16–0674c02(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T02/T02n0125.xml"
+        },
+        {
+          "witness_id": "T43",
+          "locator": "T01.0828b15–0828c06(exclusive)",
+          "url": "https://github.com/cbeta-git/xml-p5/blob/1756c865ed6e2def8f3ca9f12f5a4ed3a9c17a70/T/T01/T01n0043.xml"
+        },
+        {
+          "witness_id": "AN3.36",
+          "locator": "an3.36:18.5",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.36_root-pli-ms.json"
+        }
+      ],
+      "review_result": "NEEDS_INDEPENDENT_REVIEW"
+    }
+  ],
+  "story_structure": {
+    "speaker": "佛陀向比丘說閻王審問的宗教故事",
+    "sequence": [
+      "惡行與閻王",
+      "老病死共同警示",
+      "行為責任",
+      "四門鐵獄與受報終止",
+      "閻王願及偈頌"
+    ],
+    "pali_order": "三使→老→病→死→刑苦→四門獄→閻王願→偈",
+    "chinese_order": "MA天眼譬喻→五使生老病死人間刑罰→四門其他地獄→閻王願→偈；EA相類；T43結於第五使",
+    "exclusive_scene": "三與五不混為同一數；T43無地獄歷程。"
+  },
+  "repetition_mapping": [
+    {
+      "source": "an3.36:2–12",
+      "status": "SOURCE_REPETITION",
+      "note": "三次審問保留各共同問答，不將漢譯五使冒充巴利三使。"
+    }
+  ],
+  "reviews": [],
+  "coverage": {
+    "pali_body_segments": 104,
+    "pali_body_segments_covered": 104,
+    "paratext_separate": "0.*、經末編號及品偈不屬共同正文。",
+    "chinese_body_extent": "T01.0503a21–T01.0506a27；T02.0674b16–T02.0676b27；T01.0828b12–T01.0829b01；行界可重疊，Q需逐句核驗。"
+  }
+}
